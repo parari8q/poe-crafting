@@ -126,3 +126,8 @@ td { padding: 6px 4px; border-bottom: 1px solid #241e18; vertical-align: middle;
 .t-S { background: #7fd34e; } .t-A { background: #e0d24a; } .t-B { background: #e09a4a; } .t-F { background: #d9534a; } .t-DEAD { background: #5a4a8a; color: #fff; }
 .card.short { opacity: .75; }
 .stars { color: var(--gold); letter-spacing: 1px; }
+.sec { margin: 14px 0 6px; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+.drop { display: block; border: 1px dashed var(--gold); border-radius: 8px; padding: 16px; text-align: center; cursor: pointer; color: var(--text); margin-bottom: 8px; }
+.drop.over { background: #2a2219; }
+.drop small { color: var(--muted); }
+.item-preview { max-width: 100%; max-height: 220px; display: block; margin: 6px auto; border-radius: 6px; }

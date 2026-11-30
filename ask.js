@@ -14,35 +14,42 @@ Gdy pytam o craft: podaj metodę krok po kroku (baza, item level, czym craftowa�
 
   const line = (i) => `${i.name}: ${i.chaos} c`;
 
-  function build(question, full) {
+  const DEFAULT_Q = "Chcę scraftować taki item (te same albo podobne mody). Jak zrobić to najtaniej? Podaj metodę krok po kroku, szanse i koszt, i porównaj z kupnem gotowego.";
+
+  function build(question, full, item) {
+    item = item || "";
+    question = question || (item ? DEFAULT_Q : "");
+    const itemBlock = item ? `\n\nItem (tekst ze screena, może zawierać błędy odczytu):\n${item}` : "";
     const d = window.poeState && window.poeState.data;
-    if (!d) return `${INTRO}\n\nPytanie: ${question}`;
-    const q = question.toLowerCase();
+    if (!d) return `${INTRO}${itemBlock}\n\nPytanie: ${question}`;
+    const q = (question + " " + item).toLowerCase();
     // przedmioty wspomniane w pytaniu (po nazwie albo jej ostatnim słowie, np. "Scorn")
     const mentioned = d.items.filter((i) => {
       const n = i.name.toLowerCase();
       const last = n.split(" ").pop();
-      return q.includes(n) || (last.length >= 4 && q.includes(last));
+      const word = (w) => new RegExp("(^|[^a-z])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "([^a-z]|$)").test(q);
+      return q.includes(n) || (last.length >= 4 && word(last));
     });
     const core = d.items.filter((i) => CORE.includes(i.id));
     const list = full ? d.items : [...new Map([...core, ...mentioned].map((i) => [i.id, i])).values()];
     return `${INTRO}
 
 Liga: ${d.league}. 1 Divine Orb = ${d.divine} c. Ceny z poe.ninja (${d.updated}):
-${list.map(line).join("\n")}
+${list.map(line).join("\n")}${itemBlock}
 
 Pytanie: ${question}`;
   }
 
   async function ask() {
     const question = $("askInput").value.trim();
-    if (!question) { $("askInput").focus(); return; }
-    const full = build(question, true);
-    let short = build(question, false);
+    const item = window.poeItemText ? window.poeItemText() : "";
+    if (!question && !item) { $("askInput").focus(); return; }
+    const full = build(question, true, item);
+    let short = build(question, false, item);
     let copied = false;
     try { await navigator.clipboard.writeText(full); copied = true; } catch (e) {}
     let url = "https://claude.ai/new?q=" + encodeURIComponent(short);
-    if (url.length > MAX_URL) url = "https://claude.ai/new?q=" + encodeURIComponent(build(question, false).slice(0, 3000));
+    if (url.length > MAX_URL) url = "https://claude.ai/new?q=" + encodeURIComponent(short.slice(0, 3000));
     window.open(url, "_blank", "noopener");
     const msg = $("askMsg");
     msg.hidden = false;

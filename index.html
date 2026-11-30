@@ -34,8 +34,18 @@
 
   <section id="chat" class="panel">
     <h2>Zapytaj w Claude</h2>
-    <p class="cat">Wpisz pytanie o craft, koszt albo strategię. Apka dołoży aktualne ceny z poe.ninja i otworzy Claude z gotowym pytaniem (w ramach twojej subskrypcji, bez dodatkowych kosztów).</p>
-    <textarea id="askInput" class="ask-input" rows="4" placeholder="Np. jak tanio zrobić rękawice z life i 2x res?"></textarea>
+    <p class="cat">Wrzuć screena itemu albo wpisz pytanie o craft, koszt czy strategię. Apka dołoży aktualne ceny z poe.ninja i otworzy Claude z gotowym pytaniem (w ramach twojej subskrypcji, bez dodatkowych kosztów).</p>
+    <h4 class="sec">Item, który chcesz scraftować</h4>
+    <label id="itemDrop" class="drop">
+      <input id="itemFile" type="file" accept="image/*" hidden>
+      <span>📷 <b>Wrzuć screena itemu</b><br><small>albo przeciągnij go tutaj, albo wklej Ctrl+V. Możesz też w grze najechać na item, wcisnąć Ctrl+C i wkleić tekst niżej.</small></span>
+    </label>
+    <img id="itemPreview" class="item-preview" alt="" hidden>
+    <p id="itemStatus" class="cat" hidden></p>
+    <textarea id="itemText" class="ask-input" rows="6" placeholder="Tu pojawi się tekst itemu ze screena (możesz go poprawić) albo wklej tekst z gry."></textarea>
+    <div class="chat-tools" style="text-align:right"><button id="itemClear" class="link">Wyczyść item</button></div>
+    <h4 class="sec">Pytanie (opcjonalne)</h4>
+    <textarea id="askInput" class="ask-input" rows="3" placeholder="Np. jak to zrobić najtaniej? Bez pytania apka zapyta o najtańszy sposób na taki item."></textarea>
     <div class="ask-chips">
       <button class="chip ask">Jak tanio zrobić rękawice z life i 2x res?</button>
       <button class="chip ask">Którą esencję teraz najbardziej opłaca się farmić?</button>
@@ -68,7 +78,7 @@
     <ol class="roadmap">
       <li class="done"><b>Ceny walut</b>: automatycznie z poe.ninja co godzinę, bieżąca liga.</li>
       <li class="done"><b>Strategie farmienia</b>: trudność, build, potrzebne rzeczy, wskazówki i ceny kluczowych przedmiotów na żywo.</li>
-      <li class="done"><b>Pomocnik craftowania</b>: przycisk „Zapytaj w Claude” z aktualnymi cenami w pytaniu.</li>
+      <li class="done"><b>Pomocnik craftowania</b>: screen itemu albo tekst z gry → pytanie do Claude z aktualnymi cenami.</li>
       <li><b>Kalkulator szans</b>: baza + item level + wybrane mody → szansa na próbę, średnia liczba prób i koszt (dane modów z RePoE).</li>
       <li><b>Poradnik metod</b>: porównanie metod (chaos, alteracje, esencje, fossile, harvest…) dla danego celu i wybór najtańszej.</li>
       <li><b>Dobre strategie</b>: koszt craftu vs cena gotowego itemu → crafty, które się opłacają.</li>
@@ -84,6 +94,7 @@
 </div>
 
 <script src="app.js"></script>
+<script src="item.js"></script>
 <script src="ask.js"></script>
 </body>
 </html>

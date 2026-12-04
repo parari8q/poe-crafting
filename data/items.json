@@ -629,6 +629,126 @@
 }
 ]
 },
+"Whispering Essence of Woe": {
+"desc": "Upgrades a normal item to rare with one guaranteed property",
+"use": "Right click this item then left click a normal item to apply it.",
+"stack": 10,
+"level": 1,
+"essence": [
+{
+"mod": "(2-4)% increased maximum Energy Shield",
+"slots": [
+"Amulet"
+]
+},
+{
+"mod": "+(1-3) to maximum Energy Shield",
+"slots": [
+"Belt",
+"Ring"
+]
+},
+{
+"mod": "+(3-5) to maximum Energy Shield",
+"slots": [
+"Body Armour",
+"Boots",
+"Gloves",
+"Helmet",
+"Shield"
+]
+},
+{
+"mod": "(18-34)% increased Spell Damage",
+"slots": [
+"Bow",
+"Staff",
+"Two Hand Axe",
+"Two Hand Mace",
+"Two Hand Sword"
+]
+},
+{
+"mod": "(10-19)% increased Spell Damage",
+"slots": [
+"Claw",
+"Dagger",
+"One Hand Axe",
+"One Hand Mace",
+"One Hand Sword",
+"Sceptre",
+"Thrusting One Hand Sword",
+"Wand"
+]
+},
+{
+"mod": "(5-10)% increased Damage with Bow Skills",
+"slots": [
+"Quiver"
+]
+}
+]
+},
+"Muttering Essence of Woe": {
+"desc": "Upgrades a normal item to rare with one guaranteed property",
+"use": "Right click this item then left click a normal item to apply it.",
+"stack": 10,
+"level": 10,
+"essence": [
+{
+"mod": "(5-7)% increased maximum Energy Shield",
+"slots": [
+"Amulet"
+]
+},
+{
+"mod": "+(4-8) to maximum Energy Shield",
+"slots": [
+"Belt",
+"Ring"
+]
+},
+{
+"mod": "+(6-11) to maximum Energy Shield",
+"slots": [
+"Body Armour",
+"Boots",
+"Gloves",
+"Helmet",
+"Shield"
+]
+},
+{
+"mod": "(35-52)% increased Spell Damage",
+"slots": [
+"Bow",
+"Staff",
+"Two Hand Axe",
+"Two Hand Mace",
+"Two Hand Sword"
+]
+},
+{
+"mod": "(20-29)% increased Spell Damage",
+"slots": [
+"Claw",
+"Dagger",
+"One Hand Axe",
+"One Hand Mace",
+"One Hand Sword",
+"Sceptre",
+"Thrusting One Hand Sword",
+"Wand"
+]
+},
+{
+"mod": "(11-20)% increased Damage with Bow Skills",
+"slots": [
+"Quiver"
+]
+}
+]
+},
 "Weeping Essence of Woe": {
 "desc": "Upgrades a normal item to rare with one guaranteed property",
 "use": "Right click this item then left click a normal item to apply it.",
@@ -1054,33 +1174,34 @@
 }
 ]
 },
-"Wailing Essence of Greed": {
+"Muttering Essence of Greed": {
 "desc": "Upgrades a normal item to rare with one guaranteed property",
 "use": "Right click this item then left click a normal item to apply it.",
 "stack": 10,
-"level": 42,
+"level": 10,
 "essence": [
 {
-"mod": "Regenerate (16.1-24) Life per second",
+"mod": "Regenerate (2.1-8) Life per second",
 "slots": [
 "Amulet",
 "Ring"
 ]
 },
 {
-"mod": "(20-23)% increased Flask Life Recovery rate",
+"mod": "(12-15)% increased Flask Life Recovery rate",
 "slots": [
 "Belt"
 ]
 },
 {
-"mod": "+(100-114) to maximum Life",
+"mod": "+(40-54) to maximum Life",
 "slots": [
-"Body Armour"
+"Body Armour",
+"Shield"
 ]
 },
 {
-"mod": "+(46-60) to maximum Life",
+"mod": "+(15-30) to maximum Life",
 "slots": [
 "Boots",
 "Gloves",
@@ -1088,7 +1209,7 @@
 ]
 },
 {
-"mod": "(2.9-3.2)% of Physical Attack Damage Leeched as Life",
+"mod": "(2.3-2.4)% of Physical Attack Damage Leeched as Life",
 "slots": [
 "Bow",
 "Claw",
@@ -1106,15 +1227,9 @@
 ]
 },
 {
-"mod": "(0.8-1)% of Physical Attack Damage Leeched as Life",
+"mod": "(0.6-0.8)% of Physical Attack Damage Leeched as Life",
 "slots": [
 "Quiver"
-]
-},
-{
-"mod": "+(85-99) to maximum Life",
-"slots": [
-"Shield"
 ]
 }
 ]
@@ -1314,6 +1429,56 @@
 }
 ]
 },
+"Whispering Essence of Contempt": {
+"desc": "Upgrades a normal item to rare with one guaranteed property",
+"use": "Right click this item then left click a normal item to apply it.",
+"stack": 10,
+"level": 1,
+"essence": [
+{
+"mod": "Adds 1 to 2 Physical Damage to Attacks",
+"slots": [
+"Amulet",
+"Gloves",
+"Quiver",
+"Ring"
+]
+},
+{
+"mod": "Reflects (1-4) Physical Damage to Melee Attackers",
+"slots": [
+"Belt",
+"Body Armour",
+"Boots",
+"Helmet",
+"Shield"
+]
+},
+{
+"mod": "Adds 2 to (4-5) Physical Damage",
+"slots": [
+"Bow",
+"Staff",
+"Two Hand Axe",
+"Two Hand Mace",
+"Two Hand Sword"
+]
+},
+{
+"mod": "Adds 1 to (2-3) Physical Damage",
+"slots": [
+"Claw",
+"Dagger",
+"One Hand Axe",
+"One Hand Mace",
+"One Hand Sword",
+"Sceptre",
+"Thrusting One Hand Sword",
+"Wand"
+]
+}
+]
+},
 "Weeping Essence of Contempt": {
 "desc": "Upgrades a normal item to rare with one guaranteed property",
 "use": "Right click this item then left click a normal item to apply it.",
@@ -1365,66 +1530,6 @@
 "mod": "Adds (3-4) to (6-7) Physical Damage to Attacks",
 "slots": [
 "Gloves"
-]
-}
-]
-},
-"Wailing Essence of Contempt": {
-"desc": "Upgrades a normal item to rare with one guaranteed property",
-"use": "Right click this item then left click a normal item to apply it.",
-"stack": 10,
-"level": 42,
-"essence": [
-{
-"mod": "Adds (6-9) to (13-15) Physical Damage to Attacks",
-"slots": [
-"Amulet",
-"Quiver"
-]
-},
-{
-"mod": "Reflects (25-50) Physical Damage to Melee Attackers",
-"slots": [
-"Belt",
-"Body Armour",
-"Boots",
-"Helmet",
-"Shield"
-]
-},
-{
-"mod": "Adds (13-17) to (28-32) Physical Damage",
-"slots": [
-"Bow",
-"Staff",
-"Two Hand Axe",
-"Two Hand Mace",
-"Two Hand Sword"
-]
-},
-{
-"mod": "Adds (8-12) to (17-20) Physical Damage",
-"slots": [
-"Claw",
-"Dagger",
-"One Hand Axe",
-"One Hand Mace",
-"One Hand Sword",
-"Sceptre",
-"Thrusting One Hand Sword",
-"Wand"
-]
-},
-{
-"mod": "Adds (3-5) to (7-8) Physical Damage to Attacks",
-"slots": [
-"Gloves"
-]
-},
-{
-"mod": "Adds (5-7) to (11-12) Physical Damage to Attacks",
-"slots": [
-"Ring"
 ]
 }
 ]
@@ -1609,6 +1714,51 @@
 }
 ]
 },
+"Weeping Essence of Sorrow": {
+"desc": "Upgrades a normal item to rare with one guaranteed property",
+"use": "Right click this item then left click a normal item to apply it.",
+"stack": 10,
+"level": 26,
+"essence": [
+{
+"mod": "+(18-22) to Dexterity",
+"slots": [
+"Amulet",
+"Belt",
+"Body Armour",
+"Boots",
+"Gloves",
+"Helmet",
+"Quiver",
+"Ring",
+"Shield"
+]
+},
+{
+"mod": "Damage Penetrates (7-8)% Cold Resistance",
+"slots": [
+"Bow",
+"Staff",
+"Two Hand Axe",
+"Two Hand Mace",
+"Two Hand Sword"
+]
+},
+{
+"mod": "Damage Penetrates 4% Cold Resistance",
+"slots": [
+"Claw",
+"Dagger",
+"One Hand Axe",
+"One Hand Mace",
+"One Hand Sword",
+"Sceptre",
+"Thrusting One Hand Sword",
+"Wand"
+]
+}
+]
+},
 "Screaming Essence of Sorrow": {
 "desc": "Upgrades a normal item to rare or reforges a rare item, guaranteeing one property",
 "use": "Right click this item then left click a normal or rare item to apply it.",
@@ -1731,6 +1881,56 @@
 },
 {
 "mod": "Damage Penetrates 8% Cold Resistance",
+"slots": [
+"Claw",
+"Dagger",
+"One Hand Axe",
+"One Hand Mace",
+"One Hand Sword",
+"Sceptre",
+"Thrusting One Hand Sword",
+"Wand"
+]
+}
+]
+},
+"Weeping Essence of Anger": {
+"desc": "Upgrades a normal item to rare with one guaranteed property",
+"use": "Right click this item then left click a normal item to apply it.",
+"stack": 10,
+"level": 26,
+"essence": [
+{
+"mod": "(15-18)% increased Fire Damage",
+"slots": [
+"Amulet",
+"Ring"
+]
+},
+{
+"mod": "+(18-23)% to Fire Resistance",
+"slots": [
+"Belt",
+"Body Armour",
+"Boots",
+"Gloves",
+"Helmet",
+"Quiver",
+"Shield"
+]
+},
+{
+"mod": "Adds (32-44) to (65-76) Fire Damage",
+"slots": [
+"Bow",
+"Staff",
+"Two Hand Axe",
+"Two Hand Mace",
+"Two Hand Sword"
+]
+},
+{
+"mod": "Adds (17-24) to (35-41) Fire Damage",
 "slots": [
 "Claw",
 "Dagger",
@@ -1894,21 +2094,21 @@
 }
 ]
 },
-"Weeping Essence of Torment": {
+"Wailing Essence of Torment": {
 "desc": "Upgrades a normal item to rare with one guaranteed property",
 "use": "Right click this item then left click a normal item to apply it.",
 "stack": 10,
-"level": 26,
+"level": 42,
 "essence": [
 {
-"mod": "Adds (1-2) to (27-28) Lightning Damage to Attacks",
+"mod": "Adds (1-4) to (40-43) Lightning Damage to Attacks",
 "slots": [
 "Amulet",
 "Ring"
 ]
 },
 {
-"mod": "(39-42)% chance to Avoid being Shocked",
+"mod": "(43-46)% chance to Avoid being Shocked",
 "slots": [
 "Belt",
 "Boots",
@@ -1916,14 +2116,14 @@
 ]
 },
 {
-"mod": "(5-6)% chance to Avoid Lightning Damage from Hits",
+"mod": "(6-7)% chance to Avoid Lightning Damage from Hits",
 "slots": [
 "Body Armour",
 "Shield"
 ]
 },
 {
-"mod": "Adds (3-8) to (96-103) Lightning Damage to Spells",
+"mod": "Adds (5-15) to (186-196) Lightning Damage to Spells",
 "slots": [
 "Bow",
 "Staff",
@@ -1933,7 +2133,7 @@
 ]
 },
 {
-"mod": "Adds (1-4) to (52-54) Lightning Damage to Spells",
+"mod": "Adds (2-8) to (99-104) Lightning Damage to Spells",
 "slots": [
 "Claw",
 "Dagger",
@@ -1946,13 +2146,13 @@
 ]
 },
 {
-"mod": "Adds 1 to (14-15) Lightning Damage to Attacks",
+"mod": "Adds (1-2) to (22-23) Lightning Damage to Attacks",
 "slots": [
 "Gloves"
 ]
 },
 {
-"mod": "Adds (2-3) to (35-40) Lightning Damage to Attacks",
+"mod": "Adds (2-5) to (56-62) Lightning Damage to Attacks",
 "slots": [
 "Quiver"
 ]
@@ -2209,14 +2409,14 @@
 }
 ]
 },
-"Wailing Essence of Fear": {
+"Weeping Essence of Fear": {
 "desc": "Upgrades a normal item to rare with one guaranteed property",
 "use": "Right click this item then left click a normal item to apply it.",
 "stack": 10,
-"level": 42,
+"level": 26,
 "essence": [
 {
-"mod": "Minions have (19-21)% increased Movement Speed",
+"mod": "Minions have (16-18)% increased Movement Speed",
 "slots": [
 "Amulet",
 "Quiver",
@@ -2224,7 +2424,7 @@
 ]
 },
 {
-"mod": "Minions have (19-21)% increased maximum Life",
+"mod": "Minions have (16-18)% increased maximum Life",
 "slots": [
 "Belt",
 "Body Armour",
@@ -2233,7 +2433,7 @@
 ]
 },
 {
-"mod": "Minions deal (60-84)% increased Damage",
+"mod": "Minions deal (45-59)% increased Damage",
 "slots": [
 "Bow",
 "Staff",
@@ -2243,7 +2443,7 @@
 ]
 },
 {
-"mod": "Minions deal (40-54)% increased Damage",
+"mod": "Minions deal (30-39)% increased Damage",
 "slots": [
 "Claw",
 "Dagger",
@@ -2256,7 +2456,7 @@
 ]
 },
 {
-"mod": "Minions deal (19-21)% increased Damage",
+"mod": "Minions deal (16-18)% increased Damage",
 "slots": [
 "Gloves",
 "Helmet"
@@ -2425,71 +2625,6 @@
 "slots": [
 "Gloves",
 "Helmet"
-]
-}
-]
-},
-"Wailing Essence of Suffering": {
-"desc": "Upgrades a normal item to rare with one guaranteed property",
-"use": "Right click this item then left click a normal item to apply it.",
-"stack": 10,
-"level": 42,
-"essence": [
-{
-"mod": "Adds (10-13) to (20-24) Cold Damage to Attacks",
-"slots": [
-"Amulet",
-"Ring"
-]
-},
-{
-"mod": "(43-46)% chance to Avoid being Frozen",
-"slots": [
-"Belt",
-"Boots",
-"Helmet"
-]
-},
-{
-"mod": "(6-7)% chance to Avoid Cold Damage from Hits",
-"slots": [
-"Body Armour",
-"Shield"
-]
-},
-{
-"mod": "Adds (44-59) to (88-101) Cold Damage to Spells",
-"slots": [
-"Bow",
-"Staff",
-"Two Hand Axe",
-"Two Hand Mace",
-"Two Hand Sword"
-]
-},
-{
-"mod": "Adds (24-31) to (47-54) Cold Damage to Spells",
-"slots": [
-"Claw",
-"Dagger",
-"One Hand Axe",
-"One Hand Mace",
-"One Hand Sword",
-"Sceptre",
-"Thrusting One Hand Sword",
-"Wand"
-]
-},
-{
-"mod": "Adds (5-7) to (10-12) Cold Damage to Attacks",
-"slots": [
-"Gloves"
-]
-},
-{
-"mod": "Adds (15-20) to (30-35) Cold Damage to Attacks",
-"slots": [
-"Quiver"
 ]
 }
 ]
@@ -2685,96 +2820,6 @@
 "mod": "Adds (36-50) to (74-86) Cold Damage to Attacks",
 "slots": [
 "Quiver"
-]
-}
-]
-},
-"Weeping Essence of Rage": {
-"desc": "Upgrades a normal item to rare with one guaranteed property",
-"use": "Right click this item then left click a normal item to apply it.",
-"stack": 10,
-"level": 26,
-"essence": [
-{
-"mod": "+(18-22) to Strength",
-"slots": [
-"Amulet",
-"Belt",
-"Body Armour",
-"Boots",
-"Gloves",
-"Helmet",
-"Quiver",
-"Ring",
-"Shield"
-]
-},
-{
-"mod": "Damage Penetrates (7-8)% Fire Resistance",
-"slots": [
-"Bow",
-"Staff",
-"Two Hand Axe",
-"Two Hand Mace",
-"Two Hand Sword"
-]
-},
-{
-"mod": "Damage Penetrates 4% Fire Resistance",
-"slots": [
-"Claw",
-"Dagger",
-"One Hand Axe",
-"One Hand Mace",
-"One Hand Sword",
-"Sceptre",
-"Thrusting One Hand Sword",
-"Wand"
-]
-}
-]
-},
-"Wailing Essence of Rage": {
-"desc": "Upgrades a normal item to rare with one guaranteed property",
-"use": "Right click this item then left click a normal item to apply it.",
-"stack": 10,
-"level": 42,
-"essence": [
-{
-"mod": "+(28-32) to Strength",
-"slots": [
-"Amulet",
-"Belt",
-"Body Armour",
-"Boots",
-"Gloves",
-"Helmet",
-"Quiver",
-"Ring",
-"Shield"
-]
-},
-{
-"mod": "Damage Penetrates (9-10)% Fire Resistance",
-"slots": [
-"Bow",
-"Staff",
-"Two Hand Axe",
-"Two Hand Mace",
-"Two Hand Sword"
-]
-},
-{
-"mod": "Damage Penetrates 5% Fire Resistance",
-"slots": [
-"Claw",
-"Dagger",
-"One Hand Axe",
-"One Hand Mace",
-"One Hand Sword",
-"Sceptre",
-"Thrusting One Hand Sword",
-"Wand"
 ]
 }
 ]
@@ -3114,126 +3159,6 @@
 }
 ]
 },
-"Weeping Essence of Doubt": {
-"desc": "Upgrades a normal item to rare with one guaranteed property",
-"use": "Right click this item then left click a normal item to apply it.",
-"stack": 10,
-"level": 26,
-"essence": [
-{
-"mod": "(14-18)% increased Evasion Rating",
-"slots": [
-"Amulet"
-]
-},
-{
-"mod": "+(36-60) to Evasion Rating",
-"slots": [
-"Belt",
-"Ring"
-]
-},
-{
-"mod": "+(64-82) to Evasion Rating",
-"slots": [
-"Body Armour",
-"Boots",
-"Gloves",
-"Helmet",
-"Shield"
-]
-},
-{
-"mod": "+(131-215) to Accuracy Rating",
-"slots": [
-"Bow",
-"Claw",
-"Dagger",
-"One Hand Axe",
-"One Hand Mace",
-"One Hand Sword",
-"Sceptre",
-"Staff",
-"Thrusting One Hand Sword",
-"Two Hand Axe",
-"Two Hand Mace",
-"Two Hand Sword",
-"Wand"
-]
-},
-{
-"mod": "+(100-165) to Accuracy Rating",
-"slots": [
-"Quiver"
-]
-}
-]
-},
-"Wailing Essence of Doubt": {
-"desc": "Upgrades a normal item to rare with one guaranteed property",
-"use": "Right click this item then left click a normal item to apply it.",
-"stack": 10,
-"level": 42,
-"essence": [
-{
-"mod": "(19-23)% increased Evasion Rating",
-"slots": [
-"Amulet"
-]
-},
-{
-"mod": "+(61-80) to Evasion Rating",
-"slots": [
-"Belt",
-"Ring"
-]
-},
-{
-"mod": "+(102-120) to Evasion Rating",
-"slots": [
-"Body Armour",
-"Helmet"
-]
-},
-{
-"mod": "+(81-90) to Evasion Rating",
-"slots": [
-"Boots",
-"Gloves"
-]
-},
-{
-"mod": "+(216-325) to Accuracy Rating",
-"slots": [
-"Bow",
-"Claw",
-"Dagger",
-"One Hand Axe",
-"One Hand Mace",
-"One Hand Sword",
-"Sceptre",
-"Staff",
-"Thrusting One Hand Sword",
-"Two Hand Axe",
-"Two Hand Mace",
-"Two Hand Sword",
-"Wand"
-]
-},
-{
-"mod": "+(166-250) to Accuracy Rating",
-"slots": [
-"Quiver"
-]
-},
-{
-"mod": "+(121-150) to Evasion Rating",
-"slots": [
-"Shield"
-]
-}
-]
-},
 "Screaming Essence of Doubt": {
 "desc": "Upgrades a normal item to rare or reforges a rare item, guaranteeing one property",
 "use": "Right click this item then left click a normal or rare item to apply it.",
@@ -3444,71 +3369,6 @@
 }
 ]
 },
-"Wailing Essence of Anguish": {
-"desc": "Upgrades a normal item to rare with one guaranteed property",
-"use": "Right click this item then left click a normal item to apply it.",
-"stack": 10,
-"level": 42,
-"essence": [
-{
-"mod": "Adds (11-15) to (23-27) Fire Damage to Attacks",
-"slots": [
-"Amulet",
-"Ring"
-]
-},
-{
-"mod": "(43-46)% chance to Avoid being Ignited",
-"slots": [
-"Belt",
-"Boots",
-"Helmet"
-]
-},
-{
-"mod": "(6-7)% chance to Avoid Fire Damage from Hits",
-"slots": [
-"Body Armour",
-"Shield"
-]
-},
-{
-"mod": "Adds (48-65) to (96-113) Fire Damage to Spells",
-"slots": [
-"Bow",
-"Staff",
-"Two Hand Axe",
-"Two Hand Mace",
-"Two Hand Sword"
-]
-},
-{
-"mod": "Adds (28-39) to (57-67) Fire Damage to Spells",
-"slots": [
-"Claw",
-"Dagger",
-"One Hand Axe",
-"One Hand Mace",
-"One Hand Sword",
-"Sceptre",
-"Thrusting One Hand Sword",
-"Wand"
-]
-},
-{
-"mod": "Adds (5-7) to (11-13) Fire Damage to Attacks",
-"slots": [
-"Gloves"
-]
-},
-{
-"mod": "Adds (17-22) to (33-38) Fire Damage to Attacks",
-"slots": [
-"Quiver"
-]
-}
-]
-},
 "Screaming Essence of Anguish": {
 "desc": "Upgrades a normal item to rare or reforges a rare item, guaranteeing one property",
 "use": "Right click this item then left click a normal or rare item to apply it.",
@@ -3704,6 +3564,71 @@
 }
 ]
 },
+"Wailing Essence of Loathing": {
+"desc": "Upgrades a normal item to rare with one guaranteed property",
+"use": "Right click this item then left click a normal item to apply it.",
+"stack": 10,
+"level": 42,
+"essence": [
+{
+"mod": "(25-29)% increased Global Critical Strike Chance",
+"slots": [
+"Amulet",
+"Quiver"
+]
+},
+{
+"mod": "(21-25)% increased Stun Duration on Enemies",
+"slots": [
+"Belt"
+]
+},
+{
+"mod": "(3-4)% increased Mana Reservation Efficiency of Skills",
+"slots": [
+"Body Armour",
+"Helmet"
+]
+},
+{
+"mod": "(16-20)% chance to Avoid Elemental Ailments",
+"slots": [
+"Boots"
+]
+},
+{
+"mod": "(20-24)% increased Critical Strike Chance",
+"slots": [
+"Bow",
+"Claw",
+"Dagger",
+"One Hand Axe",
+"One Hand Mace",
+"One Hand Sword",
+"Sceptre",
+"Staff",
+"Thrusting One Hand Sword",
+"Two Hand Axe",
+"Two Hand Mace",
+"Two Hand Sword",
+"Wand"
+]
+},
+{
+"mod": "(15-17)% increased Global Critical Strike Chance",
+"slots": [
+"Gloves",
+"Ring"
+]
+},
+{
+"mod": "(52-57)% increased Chance to Block",
+"slots": [
+"Shield"
+]
+}
+]
+},
 "Screaming Essence of Loathing": {
 "desc": "Upgrades a normal item to rare or reforges a rare item, guaranteeing one property",
 "use": "Right click this item then left click a normal or rare item to apply it.",
@@ -3895,6 +3820,51 @@
 "mod": "(70-75)% increased Chance to Block",
 "slots": [
 "Shield"
+]
+}
+]
+},
+"Wailing Essence of Spite": {
+"desc": "Upgrades a normal item to rare with one guaranteed property",
+"use": "Right click this item then left click a normal item to apply it.",
+"stack": 10,
+"level": 42,
+"essence": [
+{
+"mod": "+(28-32) to Intelligence",
+"slots": [
+"Amulet",
+"Belt",
+"Body Armour",
+"Boots",
+"Gloves",
+"Helmet",
+"Quiver",
+"Ring",
+"Shield"
+]
+},
+{
+"mod": "Damage Penetrates (9-10)% Lightning Resistance",
+"slots": [
+"Bow",
+"Staff",
+"Two Hand Axe",
+"Two Hand Mace",
+"Two Hand Sword"
+]
+},
+{
+"mod": "Damage Penetrates 5% Lightning Resistance",
+"slots": [
+"Claw",
+"Dagger",
+"One Hand Axe",
+"One Hand Mace",
+"One Hand Sword",
+"Sceptre",
+"Thrusting One Hand Sword",
+"Wand"
 ]
 }
 ]

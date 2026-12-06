@@ -154,7 +154,8 @@ function dialog(kind,g){
 async function send(where){
   const {kind,g}=current;let text='';
   if(kind==='add'){
-    const link=$('fLink').value.trim();if(!link){$('fLink').focus();return}
+    let link=$('fLink').value.trim();if(!link){$('fLink').focus();return}
+    const um=(link.match(/https?:\/\/\S+/g)||[]).map(u=>u.replace(/[.,;)"']+$/,'')).filter(u=>!u.includes('parari8q.github.io'));if(um.length&&link.length>um[0].length+5)link=um[0];
     text=`Dodaj nowy prowadnik kampanii na moją stronę. Gra: ${$('fGame').value}. Build: ${link}.${$('fNote').value.trim()?' Uwagi: '+$('fNote').value.trim():''}\n${REPO} Zapisz dane w kampania/guides/, dopisz wpis w kampania/guides/index.json, przetestuj i wypchnij na main.`;
   }else if(kind==='edit'){
     const note=$('fNote').value.trim();if(!note){$('fNote').focus();return}

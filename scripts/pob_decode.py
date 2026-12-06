@@ -46,6 +46,9 @@ def summarize(root: ET.Element) -> dict:
                 "nodes": nodes,
                 "masteries": [[int(a), int(b)] for a, b in masteries],
                 "url": (spec.findtext("URL") or "").strip(),
+                "attr": {n: k[0].upper() for ov in spec.iter("AttributeOverride")
+                         for k in ("strNodes", "dexNodes", "intNodes")
+                         for n in (ov.get(k) or "").split(",") if n.strip()},
             })
     skills = root.find("Skills")
     if skills is not None:

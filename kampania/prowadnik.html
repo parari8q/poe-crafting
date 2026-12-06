@@ -193,6 +193,28 @@ ol.route::before{content:"";position:absolute;left:21px;top:14px;bottom:14px;wid
 .tchg li.rm b{text-decoration:line-through;color:var(--mute)}
 .tchg .tg{font:700 11px "Alegreya Sans",sans-serif;border-radius:4px;padding:0 5px;margin-left:6px;color:var(--bg);background:var(--ice);vertical-align:2px}
 .toff{font-size:14px;margin:10px 0 0}.toff a{color:var(--gold)}
+.tctl{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:0 0 6px}
+.tsw{display:flex;gap:8px;align-items:center;font-weight:700;cursor:pointer;min-height:40px}
+.tsw input{width:20px;height:20px;accent-color:var(--gold)}
+.tfind{display:flex;gap:8px;align-items:center;flex:1 1 220px}
+.tfind input{flex:1;min-height:40px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;padding:6px 10px;font:15px "Alegreya Sans",sans-serif}
+.tfind span{font-size:13px;color:var(--mute);white-space:nowrap}
+.tpts{margin:0 0 8px;font-size:15px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+.tpts b{color:var(--gold)}.tpts .warn{color:var(--warn);font-weight:700}
+.tednote{margin:0 0 8px;font-size:14px;color:var(--moss)}
+.tbox.edit{outline:2px solid var(--moss);outline-offset:-2px}
+.e3{fill:none;stroke:var(--moss);stroke-width:30}
+.n3{fill:var(--moss);stroke:light-dark(#fffaf0,#15120f);stroke-width:8}
+.nrm{fill:none;stroke:var(--warn);stroke-width:14;stroke-dasharray:24 18}
+.ep{fill:none;stroke:var(--moss);stroke-width:22;stroke-dasharray:40 26;opacity:.9}
+.np{fill:none;stroke:var(--moss);stroke-width:14}
+.nfind{fill:none;stroke:#e0c040;stroke-width:16}
+.tpick{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0 0}
+.tpick .btn.on{background:var(--gold);color:var(--bg)}
+.tstats{margin:16px 0 0;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:6px 14px}
+.tstats summary{cursor:pointer;font:700 16px Cinzel,serif;color:var(--ice);padding:6px 0}
+.tstats ul{margin:4px 0 8px;padding-left:18px;font-size:15px;columns:2 260px}
+.tstats li{break-inside:avoid;padding:1px 0}.tstats li span{color:var(--mute);font-size:13px}
 </style>
 <section class="rx" id="rxBox" hidden><div>
   <div class="rxh"><b>Regex do vendorów</b><button class="btn" id="rxCopy">Kopiuj</button></div>
@@ -204,11 +226,15 @@ ol.route::before{content:"";position:absolute;left:21px;top:14px;bottom:14px;wid
   <section id="gemView" hidden><details class="rules" id="rulesBox" open><summary>Jak działają gemy</summary><dl id="rules"></dl></details><div class="acthead"><h2 id="gemName"></h2></div><div id="gemList"></div></section>
   <section id="treeView" hidden>
     <div class="tvhead"><h2 id="tName"></h2><span class="tvsum" id="tSum"></span></div>
-    <div class="tbox"><svg id="tSvg" role="img" aria-label="Drzewko pasywne"></svg><div class="tzoom"><button id="tIn" aria-label="Przybliż">+</button><button id="tOut" aria-label="Oddal">−</button><button class="fit" id="tFit" aria-label="Pokaż cały build">Cały</button></div></div>
-    <div class="tlegend"><span><i style="background:var(--ice)"></i>nowe w tym etapie</span><span><i style="background:var(--gold)"></i>wzięte wcześniej</span><span><i style="background:light-dark(#c9bb9c,#3b3329)"></i>nie bierzesz</span><span>S/D/I = wybór atrybutu</span></div>
-    <div class="tinfo" id="tInfo">Dotknij węzła, żeby zobaczyć, co daje. Przeciągaj, żeby przesuwać, szczypnij albo kółko myszy, żeby przybliżyć.</div>
+    <div class="tctl"><label class="tsw"><input type="checkbox" id="tEdit"> Edytuj jak w PoB</label><span class="tfind"><input id="tFind" type="search" placeholder="Szukaj węzła lub statystyki" aria-label="Szukaj w drzewku"><span id="tFindN"></span><button class="btn" id="tFindGo" hidden>Pokaż</button></span></div>
+    <p class="tpts"><span id="tPts"></span> <button class="btn" id="tReset" hidden>Przywróć wersję z PoB</button></p>
+    <p class="tednote" id="tEdNote" hidden>To Twoja wersja tego etapu. Zapisuje się w tej przeglądarce.</p>
+    <div class="tbox" id="tBox"><svg id="tSvg" role="img" aria-label="Drzewko pasywne"></svg><div class="tzoom"><button id="tIn" aria-label="Przybliż">+</button><button id="tOut" aria-label="Oddal">−</button><button class="fit" id="tFit" aria-label="Pokaż cały build">Cały</button></div></div>
+    <div class="tlegend"><span><i style="background:var(--ice)"></i>nowe w tym etapie</span><span><i style="background:var(--gold)"></i>wzięte wcześniej</span><span><i style="background:light-dark(#c9bb9c,#3b3329)"></i>nie bierzesz</span><span id="tLegEd" hidden><i style="background:var(--moss)"></i>dodane przez Ciebie, <i style="background:none;border:2px dashed var(--warn)"></i>zdjęte</span><span>S/D/I = wybór atrybutu</span></div>
+    <div class="tinfo" id="tInfo">Dotknij węzła, żeby zobaczyć, co daje. Przeciągaj, żeby przesuwać, szczypnij albo kółko myszy, żeby przybliżyć. Włącz „Edytuj jak w PoB”, żeby klikaniem dodawać i zdejmować węzły.</div>
     <div class="tasc"><h3 id="tAscH">Ascendancy</h3><div class="tbox"><svg id="tAsc" role="img" aria-label="Drzewko ascendancy"></svg></div></div>
     <div class="tchg" id="tChg"></div>
+    <details class="tstats"><summary>Suma statystyk z drzewka <span id="tStatsN"></span></summary><ul id="tStats"></ul></details>
     <p class="toff" id="tOff"></p>
   </section>
   <aside class="side"><h3>Build</h3><dl id="glob"></dl><details><summary>Źródła</summary><ul id="src"></ul></details></aside>
@@ -273,24 +299,27 @@ function renderGems(){
 }
 
 const T=D.tree&&D.tree.stages&&D.tree.stages.length?D.tree:null;
-let TD=null,fitNext=true,sel=null,vb=null;
+let TD=null,fitNext=true,sel=null,vb=null,ADJ=null,ROOT=null,AROOT=null,editOn=false,findQ='';
+let edits={};try{edits=JSON.parse(localStorage.getItem(LS+':tree')||'{}')}catch(e){}
+const saveEd=()=>{try{localStorage.setItem(LS+':tree',JSON.stringify(edits))}catch(e){}};
 const NS='http://www.w3.org/2000/svg';
 const RAD={n:26,T:26,N:44,K:62,J:42,S:70,A:56,a:30,aN:48};
 const TYP={n:'Mały węzeł',T:'Węzeł atrybutu',N:'Notable',K:'Keystone',J:'Gniazdo na jewel',S:'Start klasy',A:'Start ascendancy',a:'Ascendancy',aN:'Ascendancy notable'};
 const ATTR={S:'Strength',D:'Dexterity',I:'Intelligence'};
+const PT='nNKJT',APT=['a','aN'];
 async function loadTree(){
   if(TD)return TD;
   const r=await fetch('trees/'+encodeURIComponent(T.file)+'.json');if(!r.ok)throw 0;TD=await r.json();
-  const N=TD.nodes,main=[],asc=[];
-  let pm='',pa='';
-  const seg=(e)=>{const a=N[e[0]],b=N[e[1]];return e.length>2?`M${a[0]} ${a[1]}A${e[2]} ${e[2]} 0 0 ${e[3]} ${b[0]} ${b[1]}`:`M${a[0]} ${a[1]}L${b[0]} ${b[1]}`};
-  TD.seg=seg;
-  for(const e of TD.edges){const a=N[e[0]];if(a[5]){if(a[5]===T.asc)pa+=seg(e)}else pm+=seg(e)}
-  const dots=(filter)=>Object.entries(N).filter(([id,n])=>filter(n)).map(([id,n])=>`<circle class="n0${'NKJSA'.includes(n[2])||n[2]==='aN'?' k':''}" data-id="${id}" cx="${n[0]}" cy="${n[1]}" r="${RAD[n[2]]||26}"/>`).join('');
-  $('tSvg').innerHTML=`<path class="e0" d="${pm}"/><g>${dots(n=>!n[5])}</g><g id="tOver"></g>`;
-  $('tAsc').innerHTML=`<path class="e0" d="${pa}"/><g>${dots(n=>n[5]===T.asc)}</g><g id="tOverA"></g>`;
-  const ax=Object.values(N).filter(n=>n[5]===T.asc);
-  const bx=bbox(ax,140);$('tAsc').setAttribute('viewBox',bx.join(' '));
+  const N=TD.nodes;let pm='',pa='';
+  ROOT=String(TD.starts[T.class]);AROOT=Object.keys(N).find(k=>N[k][2]==='A'&&N[k][5]===T.asc)||null;
+  const seg=e=>{const a=N[e[0]],b=N[e[1]];return e.length>2?`M${a[0]} ${a[1]}A${e[2]} ${e[2]} 0 0 ${e[3]} ${b[0]} ${b[1]}`:`M${a[0]} ${a[1]}L${b[0]} ${b[1]}`};
+  TD.seg=seg;ADJ={};
+  for(const e of TD.edges){const a=N[e[0]];if(a[5]){if(a[5]===T.asc)pa+=seg(e)}else pm+=seg(e);
+    const x=String(e[0]),y=String(e[1]);(ADJ[x]=ADJ[x]||[]).push(y);(ADJ[y]=ADJ[y]||[]).push(x)}
+  const dots=f=>Object.entries(N).filter(([id,n])=>f(n)).map(([id,n])=>`<circle class="n0${'NKJSA'.includes(n[2])||n[2]==='aN'?' k':''}" data-id="${id}" cx="${n[0]}" cy="${n[1]}" r="${RAD[n[2]]||26}"/>`).join('');
+  $('tSvg').innerHTML=`<path class="e0" d="${pm}"/><g>${dots(n=>!n[5])}</g><g id="tOver"></g><g id="tPrev"></g><g id="tFindG"></g>`;
+  $('tAsc').innerHTML=`<path class="e0" d="${pa}"/><g>${dots(n=>n[5]===T.asc)}</g><g id="tOverA"></g><g id="tPrevA"></g><g id="tFindA"></g>`;
+  $('tAsc').setAttribute('viewBox',bbox(Object.values(N).filter(n=>n[5]===T.asc),160).join(' '));
   $('tAscH').textContent='Ascendancy: '+T.asc;
   return TD;
 }
@@ -304,57 +333,129 @@ function fitTo(ids){
 }
 function zoomAt(f,cx,cy){if(!vb)return;const nw=Math.min(Math.max(vb[2]*f,600),60000),k=nw/vb[2];vb=[cx-(cx-vb[0])*k,cy-(cy-vb[1])*k,nw,vb[3]*k];setVB()}
 function toSvg(ev){const r=$('tSvg').getBoundingClientRect();return [vb[0]+(ev.clientX-r.left)/r.width*vb[2],vb[1]+(ev.clientY-r.top)/r.height*vb[3]]}
+// ---- stan drzewka (etap z PoB albo Twoja wersja) ----
+const stageSet=i=>new Set(T.stages[i].nodes.map(String));
+const curSet=()=>edits[tact]?new Set(edits[tact].nodes):stageSet(tact);
+const curAttr=()=>edits[tact]?edits[tact].attr:(T.stages[tact].attr||{});
+const allowed=id=>{const n=TD.nodes[id];if(!n)return false;if(n[5])return n[5]===T.asc;return n[2]!=='S'||id===ROOT};
+function reach(S,seeds){const seen=new Set(),q=[];for(const s of seeds)if(S.has(s)&&!seen.has(s)){seen.add(s);q.push(s)}
+  while(q.length){const x=q.pop();for(const y of ADJ[x]||[])if(S.has(y)&&!seen.has(y)){seen.add(y);q.push(y)}}return seen}
+function anchors(){ // węzły z PoB bez połączenia (Entwined Realities) traktujemy jak zakotwiczone
+  const S=stageSet(tact),r=reach(S,[ROOT,AROOT]);return [...S].filter(x=>!r.has(x))}
+function pathTo(target,S){
+  if(S.has(target))return [];
+  const prev={},q=[];for(const s of S){prev[s]=null;q.push(s)}
+  if(!S.has(ROOT)){prev[ROOT]=null;q.push(ROOT)}if(AROOT&&!S.has(AROOT)){prev[AROOT]=null;q.push(AROOT)}
+  for(let i=0;i<q.length;i++){const x=q[i];if(x===target)break;
+    for(const y of ADJ[x]||[])if(!(y in prev)&&allowed(y)){prev[y]=x;q.push(y)}}
+  if(!(target in prev))return null;
+  const p=[];let c=target;while(c!==null&&!S.has(c)){p.push(c);c=prev[c]}return p;
+}
+function setCur(S,attr){
+  const st=stageSet(tact),a0=JSON.stringify(T.stages[tact].attr||{});
+  const same=S.size===st.size&&[...S].every(x=>st.has(x))&&JSON.stringify(attr)===a0;
+  if(same)delete edits[tact];else edits[tact]={nodes:[...S],attr};saveEd();
+}
+function toggle(id){
+  const N=TD.nodes;if(!allowed(id)){$('tInfo').textContent='Ten węzeł należy do innej klasy albo ascendancy.';return}
+  if(id===ROOT||id===AROOT){showNode(id);return}
+  const S=curSet(),attr=Object.assign({},curAttr());
+  if(S.has(id)){S.delete(id);delete attr[id];const keep=reach(S,[ROOT,AROOT,...anchors()]);for(const x of [...S])if(!keep.has(x)){S.delete(x);delete attr[x]}}
+  else{const p=pathTo(id,S);if(!p){$('tInfo').textContent='Nie ma ścieżki do tego węzła.';return}for(const x of p){S.add(x);if(N[x][2]==='T'&&!attr[x])attr[x]='S'}}
+  setCur(S,attr);sel=id;renderTree();
+}
+function preview(id){
+  $('tPrev').innerHTML='';$('tPrevA').innerHTML='';if(!editOn||!id||!allowed(id))return;
+  const S=curSet();const p=pathTo(id,S);if(!p||!p.length)return;
+  const N=TD.nodes,set=new Set([...p]);let d='';
+  for(const x of p)for(const y of ADJ[x]||[])if((set.has(y)&&x<y)||S.has(y)){const e=TD.edges.find(e=>(String(e[0])===x&&String(e[1])===y)||(String(e[0])===y&&String(e[1])===x));if(e)d+=TD.seg(e)}
+  const g=N[id][5]?$('tPrevA'):$('tPrev');
+  g.innerHTML=`<path class="ep" d="${d}"/>`+p.map(x=>`<circle class="np" cx="${N[x][0]}" cy="${N[x][1]}" r="${(RAD[N[x][2]]||26)+8}"/>`).join('');
+}
+function statSum(S,attr){
+  const N=TD.nodes,m=new Map();
+  for(const id of S){const n=N[id];if(!n||n[2]==='S'||n[2]==='A')continue;
+    const lines=n[2]==='T'&&attr[id]?['+5 to '+ATTR[attr[id]]]:n[4];
+    for(const l of lines){const nums=(l.match(/-?\d+(\.\d+)?/g)||[]).map(Number),k=l.replace(/-?\d+(\.\d+)?/g,'#');
+      const o=m.get(k);if(o&&o.v.length===nums.length){o.v=o.v.map((v,i)=>v+nums[i]);o.c++}else if(!o)m.set(k,{v:nums,c:1})}}
+  return [...m].map(([k,o])=>{let i=0;return {t:k.replace(/#/g,()=>{const v=o.v[i++];return Math.round(v*10)/10}),c:o.c}}).sort((a,b)=>b.c-a.c||a.t.localeCompare(b.t));
+}
 async function renderTree(){
   const st=T.stages[tact];$('tName').textContent=st.t;
   try{await loadTree()}catch(e){$('tInfo').textContent='Nie udało się wczytać danych drzewka.';return}
-  const N=TD.nodes,cur=new Set(st.nodes.map(String)),prev=new Set((tact>0?T.stages[tact-1].nodes:[]).map(String));
-  const isNew=id=>tact>0&&!prev.has(id);
+  const N=TD.nodes,cur=curSet(),attr=curAttr(),orig=stageSet(tact),prev=new Set((tact>0?T.stages[tact-1].nodes:[]).map(String));
+  const ed=!!edits[tact];
+  const cls=id=>ed&&!orig.has(id)?'n3':(tact>0&&!prev.has(id)?'n2':'n1');
   const edges=TD.edges.filter(e=>cur.has(String(e[0]))&&cur.has(String(e[1])));
-  const mk=(isAsc)=>{let p1='',p2='',c='',l='';
-    for(const e of edges){const a=N[e[0]];if(!!a[5]!==isAsc)continue;const nw=isNew(String(e[0]))||isNew(String(e[1]));if(nw)p2+=TD.seg(e);else p1+=TD.seg(e)}
-    for(const id of cur){const n=N[id];if(!n||!!n[5]!==isAsc)continue;const cl=isNew(id)?'n2':'n1';
-      c+=`<circle class="${cl}" data-id="${id}" cx="${n[0]}" cy="${n[1]}" r="${(RAD[n[2]]||26)+8}"/>`;
-      const at=st.attr&&st.attr[id];if(at)c+=`<text class="ta" x="${n[0]}" y="${n[1]}">${at}</text>`;
+  const mk=isAsc=>{let p={n1:'',n2:'',n3:''},c='',l='',r='';
+    for(const e of edges){const a=N[e[0]];if(!!a[5]!==isAsc)continue;const ca=cls(String(e[0])),cb=cls(String(e[1]));const k=ca==='n3'||cb==='n3'?'n3':(ca==='n2'||cb==='n2'?'n2':'n1');p[k]+=TD.seg(e)}
+    for(const id of cur){const n=N[id];if(!n||!!n[5]!==isAsc)continue;
+      c+=`<circle class="${cls(id)}" data-id="${id}" cx="${n[0]}" cy="${n[1]}" r="${(RAD[n[2]]||26)+8}"/>`;
+      if(attr[id])c+=`<text class="ta" x="${n[0]}" y="${n[1]}">${attr[id]}</text>`;
       if(['N','K','aN'].includes(n[2]))l+=`<text class="tl" x="${n[0]+70}" y="${n[1]+36}">${esc(n[3])}</text>`}
-    return `<path class="e1" d="${p1}"/><path class="e2" d="${p2}"/>${c}${l}`};
+    if(ed)for(const id of orig)if(!cur.has(id)){const n=N[id];if(n&&!!n[5]===isAsc)r+=`<circle class="nrm" data-id="${id}" cx="${n[0]}" cy="${n[1]}" r="${(RAD[n[2]]||26)+14}"/>`}
+    return `<path class="e1" d="${p.n1}"/><path class="e2" d="${p.n2}"/><path class="e3" d="${p.n3}"/>${r}${c}${l}`};
   $('tOver').innerHTML=mk(false);$('tOverA').innerHTML=mk(true);
-  const pts=[...cur].filter(id=>N[id]&&'nNKJT'.includes(N[id][2])).length;
-  const nn=[...cur].filter(id=>isNew(id)&&N[id]&&'nNKJT'.includes(N[id][2])).length;
+  const cnt=S=>[...S].filter(id=>N[id]&&PT.includes(N[id][2])).length,acnt=S=>[...S].filter(id=>N[id]&&APT.includes(N[id][2])).length;
+  const pts=cnt(cur),nn=[...cur].filter(id=>tact>0&&!prev.has(id)&&N[id]&&PT.includes(N[id][2])).length;
   const actsTxt=st.acts.length?' · '+st.acts.map(i=>D.acts[i]&&D.acts[i].name).filter(Boolean).join(', '):'';
-  $('tSum').textContent=pts+' punktów'+(tact>0?', +'+nn+' nowych':'')+actsTxt;
-  // changes list
+  $('tSum').textContent=pts+' punktów'+(tact>0&&!ed?', +'+nn+' nowych':'')+actsTxt;
+  const ap=acnt(cur);
+  $('tPts').innerHTML=`Punkty pasywne: <b>${pts}</b>${ed?` (w PoB: ${cnt(orig)})`:''} · Ascendancy: <b>${ap}</b>/8${ap>8?' <span class="warn">za dużo, max 8</span>':''}`;
+  $('tEdNote').hidden=!ed;$('tReset').hidden=!ed;
+  $('tLegEd').hidden=!ed;
+  // lista zmian
   const big=id=>N[id]&&['N','K','J','aN'].includes(N[id][2]);
-  const add=[...cur].filter(id=>(tact===0||isNew(id))&&big(id)),rem=[...prev].filter(id=>!cur.has(id)&&big(id));
-  const li=(id,cls)=>{const n=N[id];return `<li class="${cls}"><b>${esc(n[3])}<span class="tg">${n[2]==='aN'?'Ascendancy':TYP[n[2]]}</span></b><span>${esc(n[4].join(' · '))}</span></li>`};
+  const add=[...cur].filter(id=>(tact===0||!prev.has(id))&&big(id)),rem=[...prev].filter(id=>!cur.has(id)&&big(id));
+  const li=(id,c)=>{const n=N[id];return `<li class="${c}"><b>${esc(n[3])}<span class="tg">${n[2]==='aN'?'Ascendancy':TYP[n[2]]}</span></b><span>${esc(n[4].join(' · '))}</span></li>`};
   $('tChg').innerHTML=(add.length?`<h3>${tact===0?'Najważniejsze węzły':'Nowe w tym etapie'}</h3><ul>${add.map(id=>li(id,'')).join('')}</ul>`:'')+(rem.length?`<h3 style="margin-top:14px">Zdejmujesz (respec)</h3><ul>${rem.map(id=>li(id,'rm')).join('')}</ul>`:'');
-  $('tOff').innerHTML=st.url?`<a href="${esc(st.url)}" target="_blank" rel="noopener">Otwórz ten etap w oficjalnym drzewku</a>`:'';
+  const ss=statSum(cur,attr);
+  $('tStats').innerHTML=ss.map(x=>`<li>${esc(x.t)}${x.c>1?`<span> ×${x.c}</span>`:''}</li>`).join('');$('tStatsN').textContent='('+ss.length+')';
+  $('tOff').innerHTML=st.url&&!ed?`<a href="${esc(st.url)}" target="_blank" rel="noopener">Otwórz ten etap w oficjalnym drzewku</a>`:'';
+  doFind();
   if(fitNext||!vb){requestAnimationFrame(()=>fitTo([...cur]));fitNext=false}
   if(sel)showNode(sel);
 }
+function doFind(){
+  const q=findQ.trim().toLowerCase(),N=TD.nodes;let m='',a='',n=0;TD.found=[];
+  if(q.length>=2)for(const [id,x] of Object.entries(N)){if(x[5]&&x[5]!==T.asc)continue;if(x[2]==='S')continue;
+    if(x[3].toLowerCase().includes(q)||x[4].some(s=>s.toLowerCase().includes(q))){n++;TD.found.push(id);const c=`<circle class="nfind" cx="${x[0]}" cy="${x[1]}" r="${(RAD[x[2]]||26)+46}"/>`;if(x[5])a+=c;else m+=c}}
+  $('tFindG').innerHTML=m;$('tFindA').innerHTML=a;$('tFindN').textContent=q.length>=2?n+' pasuje':'';$('tFindGo').hidden=!n;
+}
 function showNode(id){
-  const n=TD.nodes[id];if(!n)return;sel=id;const st=T.stages[tact];
-  const cur=st.nodes.map(String).includes(String(id)),prev=tact>0&&T.stages[tact-1].nodes.map(String).includes(String(id));
-  const stt=cur?(tact>0&&!prev?'nowy w tym etapie':'wzięty'):'nie bierzesz';
-  const at=st.attr&&st.attr[id];
-  $('tInfo').innerHTML=`<b>${esc(n[3])}</b><span class="st2">${TYP[n[2]]||''} · ${stt}</span>${at?`<p style="margin:4px 0 0">Wybierz: <b style="font-family:inherit">${ATTR[at]}</b></p>`:''}${n[4].length?`<ul>${n[4].map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}`;
+  const n=TD.nodes[id];if(!n)return;sel=id;
+  const cur=curSet(),orig=stageSet(tact),prev=tact>0&&T.stages[tact-1].nodes.map(String).includes(String(id)),ed=!!edits[tact];
+  const stt=cur.has(id)?(ed&&!orig.has(id)?'dodany przez Ciebie':(tact>0&&!prev?'nowy w tym etapie':'wzięty')):(ed&&orig.has(id)?'w PoB wzięty, u Ciebie nie':'nie bierzesz');
+  const at=curAttr()[id];
+  const pick=n[2]==='T'&&cur.has(id)&&editOn?`<p class="tpick">Atrybut: ${['S','D','I'].map(k=>`<button class="btn${at===k?' on':''}" data-at="${k}">${ATTR[k]}</button>`).join('')}</p>`:(at?`<p style="margin:4px 0 0">Wybierz: <b style="font-family:inherit">${ATTR[at]}</b></p>`:'');
+  $('tInfo').innerHTML=`<b>${esc(n[3])}</b><span class="st2">${TYP[n[2]]||''} · ${stt}</span>${pick}${n[4].length?`<ul>${n[4].map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}`;
   document.querySelectorAll('.nsel').forEach(x=>x.remove());
   const svg=n[5]?$('tOverA'):$('tOver');const c=document.createElementNS(NS,'circle');c.setAttribute('class','nsel');c.setAttribute('cx',n[0]);c.setAttribute('cy',n[1]);c.setAttribute('r',(RAD[n[2]]||26)+40);svg.appendChild(c);
 }
+function tap(id){if(editOn)toggle(id);else showNode(id)}
 if(T){
   const sv=$('tSvg'),ptr=new Map();let moved=0,pinch=0;
-  sv.addEventListener('pointerdown',e=>{sv.setPointerCapture(e.pointerId);ptr.set(e.pointerId,[e.clientX,e.clientY]);moved=0;if(ptr.size===2){const [a,b]=[...ptr.values()];pinch=Math.hypot(a[0]-b[0],a[1]-b[1])}sv.classList.add('drag')});
-  sv.addEventListener('pointermove',e=>{if(!ptr.has(e.pointerId)||!vb)return;const p=ptr.get(e.pointerId),r=sv.getBoundingClientRect();
+  sv.addEventListener('pointerdown',e=>{sv._down=e.target.closest&&e.target.closest('[data-id]');sv.setPointerCapture(e.pointerId);ptr.set(e.pointerId,[e.clientX,e.clientY]);moved=0;if(ptr.size===2){const [a,b]=[...ptr.values()];pinch=Math.hypot(a[0]-b[0],a[1]-b[1])}sv.classList.add('drag')});
+  sv.addEventListener('pointermove',e=>{if(!ptr.has(e.pointerId)||!vb){if(e.pointerType==='mouse'&&TD){const t=document.elementFromPoint(e.clientX,e.clientY);const id=t&&t.dataset&&t.dataset.id;if(id!==sv._hov){sv._hov=id;preview(id)}}return}
+    const p=ptr.get(e.pointerId),r=sv.getBoundingClientRect();
     if(ptr.size===1){const dx=e.clientX-p[0],dy=e.clientY-p[1];moved+=Math.abs(dx)+Math.abs(dy);vb[0]-=dx/r.width*vb[2];vb[1]-=dy/r.height*vb[3];setVB();ptr.set(e.pointerId,[e.clientX,e.clientY])}
     else if(ptr.size===2){ptr.set(e.pointerId,[e.clientX,e.clientY]);const [a,b]=[...ptr.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);moved+=99;if(pinch){const c=toSvg({clientX:(a[0]+b[0])/2,clientY:(a[1]+b[1])/2});zoomAt(pinch/d,c[0],c[1])}pinch=d}});
   const up=e=>{ptr.delete(e.pointerId);if(ptr.size<2)pinch=0;if(!ptr.size)sv.classList.remove('drag')};
-  sv.addEventListener('pointerup',e=>{const t=moved<8&&e.target.closest&&e.target.closest('[data-id]');up(e);if(t)showNode(t.dataset.id)});
+  sv.addEventListener('pointerup',e=>{const t=moved<8&&ptr.size===1&&sv._down;up(e);if(t)tap(t.dataset.id)});
   sv.addEventListener('pointercancel',up);
+  sv.addEventListener('pointerleave',()=>{sv._hov=null;if(TD)preview(null)});
   sv.addEventListener('wheel',e=>{e.preventDefault();const c=toSvg(e);zoomAt(e.deltaY>0?1.2:1/1.2,c[0],c[1])},{passive:false});
-  $('tAsc').addEventListener('click',e=>{const t=e.target.closest('[data-id]');if(t)showNode(t.dataset.id)});
+  $('tAsc').addEventListener('click',e=>{const t=e.target.closest('[data-id]');if(t)tap(t.dataset.id)});
+  $('tAsc').addEventListener('pointerover',e=>{if(e.pointerType!=='mouse')return;const t=e.target.closest('[data-id]');preview(t&&t.dataset.id)});
   const mid=()=>[vb[0]+vb[2]/2,vb[1]+vb[3]/2];
   $('tIn').addEventListener('click',()=>{const c=mid();zoomAt(1/1.5,c[0],c[1])});
   $('tOut').addEventListener('click',()=>{const c=mid();zoomAt(1.5,c[0],c[1])});
-  $('tFit').addEventListener('click',()=>fitTo(T.stages[tact].nodes.map(String)));
+  $('tFit').addEventListener('click',()=>fitTo([...curSet()]));
+  $('tEdit').addEventListener('change',()=>{editOn=$('tEdit').checked;$('tBox').classList.toggle('edit',editOn);preview(null);if(sel)showNode(sel)});
+  $('tReset').addEventListener('click',()=>{delete edits[tact];saveEd();renderTree()});
+  $('tFind').addEventListener('input',()=>{findQ=$('tFind').value;doFind()});
+  $('tFindGo').addEventListener('click',()=>fitTo(TD.found));
+  $('tInfo').addEventListener('click',e=>{const b=e.target.closest('[data-at]');if(!b||!sel)return;const S=curSet(),a=Object.assign({},curAttr());a[sel]=b.dataset.at;setCur(S,a);renderTree()});
 }
 function render(){
   document.querySelectorAll('.vw').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===view));

@@ -139,7 +139,7 @@ function render(){
 function openClaude(text,where){
   // kopiowanie startuje i okno otwiera się od razu w tym samym kliknięciu, inaczej przeglądarka blokuje popup
   let cp;try{cp=navigator.clipboard.writeText(text)}catch(e){cp=Promise.reject(e)}
-  window.open(where==='new'?'https://claude.ai/new?q='+encodeURIComponent(text):CHAT,'_blank','noopener');
+  const q=encodeURIComponent(text);window.open(where==='new'?(q.length>6000?'https://claude.ai/new':'https://claude.ai/new?q='+q):CHAT,'_blank','noopener');
   return cp.then(()=>true,()=>false);
 }
 let current=null;
@@ -151,12 +151,14 @@ function dialog(kind,g){
     $('dlgIntro').textContent='Skopiuję gotową prośbę i otworzę nasz czat z Claude. Wklej ją tam (Ctrl+V), a Claude zbierze trasę i build i doda nową kartę.';
     F.innerHTML=`<label>Gra<select id="fGame"><option value="Path of Exile 1">Path of Exile 1</option><option value="Path of Exile 2">Path of Exile 2</option></select></label>
       <label>Link do buildu albo nazwa<input id="fLink" required placeholder="np. https://maxroll.gg/poe/build-guides/..."></label>
-      <label>Uwagi (opcjonalnie)<textarea id="fNote" rows="3" placeholder="np. klasa, budżet, co ma być inaczej"></textarea></label>`;
+      <label>Drzewko (opcjonalnie)<textarea id="fTree" rows="3" placeholder="Najlepiej kod Path of Building: na Maxrollu Export → Path of Building, skopiuj i wklej tutaj. Może być też link."></textarea></label>
+      <label>Komentarz (opcjonalnie)<textarea id="fNote" rows="3" placeholder="np. klasa, budżet, co ma być inaczej"></textarea></label>`;
     $('fGame').value=filter==='p2'?'Path of Exile 2':'Path of Exile 1';
   }else if(kind==='edit'){
     $('dlgTitle').textContent='Zmień: '+g.build;
     $('dlgIntro').textContent='Opisz, co zmienić. Claude poprawi ten prowadnik w miejscu, karta i postęp zostaną.';
-    F.innerHTML=`<label>Co zmienić?<textarea id="fNote" rows="5" required placeholder="np. zaktualizuj pod nowy patch, dodaj więcej wskazówek w Akcie 3, zmień regex"></textarea></label>`;
+    F.innerHTML=`<label>Co zmienić?<textarea id="fNote" rows="4" placeholder="np. zaktualizuj pod nowy patch, dodaj więcej wskazówek w Akcie 3, zmień regex"></textarea></label>
+      <label>Dodaj albo podmień drzewko (opcjonalnie)<textarea id="fTree" rows="3" placeholder="Najlepiej kod Path of Building: na Maxrollu Export → Path of Building, skopiuj i wklej tutaj. Może być też link."></textarea></label>`;
   }else{
     $('dlgTitle').textContent='Usuń: '+g.build;
     $('dlgIntro').textContent='Prowadnik zniknie z tej listy od razu u Ciebie, a Claude usunie go ze strony na stałe (plik z danymi i wpis na liście).';
@@ -165,15 +167,16 @@ function dialog(kind,g){
   $('dlg').showModal();
   const first=F.querySelector('input,textarea');if(first)first.focus();
 }
+const treeTxt=()=>{const t=($('fTree')&&$('fTree').value.trim())||'';return t?`\nDrzewko (kod PoB albo link): ${t}\nRozkoduj drzewko i dodaj je do prowadnika (zakładka Drzewko, etapy przypięte do aktów).`:''};
 async function send(where){
   const {kind,g}=current;let text='';
   if(kind==='add'){
     let link=$('fLink').value.trim();if(!link){$('fLink').focus();return}
     const um=(link.match(/https?:\/\/\S+/g)||[]).map(u=>u.replace(/[.,;)"']+$/,'')).filter(u=>!u.includes('parari8q.github.io'));if(um.length&&link.length>um[0].length+5)link=um[0];
-    text=`Dodaj nowy prowadnik kampanii na moją stronę. Gra: ${$('fGame').value}. Build: ${link}.${$('fNote').value.trim()?' Uwagi: '+$('fNote').value.trim():''}\n${REPO} Zapisz dane w kampania/guides/, dopisz wpis w kampania/guides/index.json, przetestuj i wypchnij na main.`;
+    text=`Dodaj nowy prowadnik kampanii na moją stronę. Gra: ${$('fGame').value}. Build: ${link}.${$('fNote').value.trim()?' Komentarz: '+$('fNote').value.trim():''}${treeTxt()}\n${REPO} Zapisz dane w kampania/guides/, dopisz wpis w kampania/guides/index.json, przetestuj i wypchnij na main.`;
   }else if(kind==='edit'){
-    const note=$('fNote').value.trim();if(!note){$('fNote').focus();return}
-    text=`Zmień prowadnik kampanii "${g.build}" (${g.game}, id: ${g.id}, plik kampania/guides/${g.id}.json). Co zmienić: ${note}\n${REPO} Nadpisz ten sam plik (to samo id, żeby postęp został), zaktualizuj wpis w kampania/guides/index.json, przetestuj i wypchnij na main.`;
+    const note=$('fNote').value.trim();if(!note&&!$('fTree').value.trim()){$('fNote').focus();return}
+    text=`Zmień prowadnik kampanii "${g.build}" (${g.game}, id: ${g.id}, plik kampania/guides/${g.id}.json). Co zmienić: ${note||'dodaj drzewko'}${treeTxt()}\n${REPO} Nadpisz ten sam plik (to samo id, żeby postęp został), zaktualizuj wpis w kampania/guides/index.json, przetestuj i wypchnij na main.`;
   }else{
     text=`Usuń całkowicie prowadnik kampanii "${g.build}" (${g.game}, id: ${g.id}) z mojej strony: skasuj plik kampania/guides/${g.id}.json i jego wpis w kampania/guides/index.json.\n${REPO} Sprawdź, że lista na stronie dalej działa, i wypchnij na main.`;
     if(!hidden.includes(g.id))hidden.push(g.id);save();render();
@@ -181,7 +184,7 @@ async function send(where){
   const copied=await openClaude(text,where);
   $('dlgMsg').hidden=false;
   $('dlgMsg').textContent=where==='new'
-    ?'Nowy czat z Claude otwarty z gotową prośbą.'+(copied?' Prośba jest też w schowku, gdyby pole było puste.':'')
+    ?(encodeURIComponent(text).length>6000?'Nowy czat otwarty. Prośba z kodem drzewka jest za długa na link: wklej ją ze schowka (Ctrl+V).':'Nowy czat z Claude otwarty z gotową prośbą.'+(copied?' Prośba jest też w schowku, gdyby pole było puste.':''))
     :(copied?'Prośba jest w schowku. W otwartym czacie kliknij pole wiadomości i wklej (Ctrl+V, na telefonie przytrzymaj i Wklej).':'Nie udało się skopiować. Zaznacz i skopiuj prośbę poniżej, potem wklej ją w czacie.');
   if(!copied&&where!=='new'){$('dlgMsg').insertAdjacentHTML('beforeend','<textarea rows="4" readonly style="margin-top:8px">'+esc(text)+'</textarea>')}
   $('dlgOk').hidden=true;$('dlgAlt').hidden=true;$('dlgCancel').textContent='Zamknij';

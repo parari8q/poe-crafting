@@ -1,0 +1,1977 @@
+{
+ "id": "poe2-stormwave-martialartist-05",
+ "game": "Path of Exile 2",
+ "patch": "0.5.x (Akty 1-4 + Interludia)",
+ "build": "Hollow Focus Storm Wave (Martial Artist)",
+ "updated": "2026-12-06",
+ "note": "Monk → Martial Artist na kosturze: Storm Wave czyści, dzwony z Hollow Focus i Tempest Bell biją bossy. Kod PoB ma tylko build docelowy, więc etapy kampanii ułożyłam sama. 11.12.2026 wchodzi PoE 2 1.0 (Akty 5-6), wtedy do aktualizacji.",
+ "buildGlobal": [
+  {
+   "t": "Plan",
+   "d": "Kampania: chłód (Glacial Cascade, Frozen Locus, Ice Strike), od ok. 22 lvl Storm Wave jako główny skill. Na bossy Tempest Bell + dzwony z Hollow Focus (uderzenie w dzwon to zawsze kryt). Herald of Ice czyści pakiety po zamrożeniu."
+  },
+  {
+   "t": "Ascendancy (moja kolejność)",
+   "d": "Martial Artist: 1. Hollow Focus Technique, 2. Way of the Stonefist, 3. Runic Meridians, 4. Way of the Mountain. W kodzie są wszystkie cztery, ale bez kolejności; pierwsze dwa jak w poradniku Everseena na kostur."
+  },
+  {
+   "t": "Broń",
+   "d": "Cały czas Quarterstaff: flat damage, potem % Physical Damage, kryt i Attack Speed. Docelowo Skullcrusher Quarterstaff z +kryt i dużym % Physical. Na drugi zestaw broni talizman (w PoB Lumbering Talisman)."
+  },
+  {
+   "t": "Gear",
+   "d": "Evasion/Energy Shield, Life, resy (75%), buty 30% Movement Speed. Pierścienie z Adds Cold Damage to Attacks, amulet z +Level of all Melee Skills i Spirit."
+  },
+  {
+   "t": "Atrybuty",
+   "d": "W węzłach atrybutów głównie Dexterity, kilka Strength i Intelligence. W zakładce Drzewko każdy taki węzeł ma literę."
+  }
+ ],
+ "sources": [
+  [
+   "Build: kod PoB do Hollow Focus Storm Wave (Maxroll, strona niedostępna dla Claude)",
+   "https://maxroll.gg/poe2/build-guides/hollow-focus-storm-wave-martial-artist-build-guide"
+  ],
+  [
+   "Leveling: deadrabb1t, Hollow Palm / Storm Wave League Starter (Mobalytics)",
+   "https://mobalytics.gg/poe-2/builds/ice-strike-storm-wave-league-starter-level-1-to-endgame-deadrabb1t"
+  ],
+  [
+   "Leveling: Kevlarpeterson, Martial Artist League Start (Mobalytics)",
+   "https://mobalytics.gg/poe-2/builds/martial-artist-league-starter-build-kevlarpeterson"
+  ],
+  [
+   "Hollow Focus Technique (poe2wiki)",
+   "https://www.poe2wiki.net/wiki/Hollow_Focus_Technique"
+  ],
+  [
+   "Drzewko: dane PathOfBuilding-PoE2 (TreeData 0_5)",
+   "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+  ],
+  [
+   "Trasa: GuyThatDies Akt 1 (Mobalytics)",
+   "https://mobalytics.gg/poe-2/guides/act-1-guide-guythatdies"
+  ],
+  [
+   "Trasa: GuyThatDies Akt 2 (Mobalytics)",
+   "https://mobalytics.gg/poe-2/guides/guythatdies-how-to-complete-act-2"
+  ],
+  [
+   "Akt 3 i 4 (poe2db)",
+   "https://poe2db.tw/us/Act_3"
+  ]
+ ],
+ "acts": [
+  {
+   "name": "Akt 1",
+   "lvl": "1-15",
+   "steps": [
+    {
+     "loc": "The Riverbank",
+     "type": "F",
+     "do": "Biegnij prosto do The Bloated Miller, resztę omijaj.",
+     "build": [
+      {
+       "lvl": "1",
+       "t": "Start",
+       "d": "Monk z kosturem. Pierwszy Uncut Skill Gem → Glacial Cascade (czyści Akt 1). Kostur wymieniaj na taki z flat damage."
+      }
+     ]
+    },
+    {
+     "loc": "Clearfell Encampment",
+     "type": "M",
+     "do": "Gem od Renly."
+    },
+    {
+     "loc": "Clearfell",
+     "type": "F",
+     "do": "Gem z ogniska. Zabij Beirę (Frostblood Ritual).",
+     "reward": "+10% Cold Res",
+     "hint": "Boss jest na północ od startu. Mud Burrow i obóz z gemem są po lewej i prawej od startu (strony się zamieniają).",
+     "build": [
+      {
+       "lvl": "~2",
+       "t": "Frost Bomb",
+       "d": "Kolejny gem → Frost Bomb: Cold Exposure na bossach."
+      }
+     ]
+    },
+    {
+     "loc": "The Mud Burrow",
+     "type": "F",
+     "do": "W tym buildzie zrób: zabij The Devourer, daje support gem (Brutality I).",
+     "build": [
+      {
+       "lvl": "~3",
+       "t": "Supporty",
+       "d": "Glacial Cascade: Cold Attunement + Elemental Armament I."
+      }
+     ]
+    },
+    {
+     "loc": "The Grelwood",
+     "type": "F",
+     "do": "Chata Areagne: kocioł, flaski, zabij Areagne. Brambleghasta pomiń.",
+     "hint": "4 miejsca w układzie rombu. Rzeka prowadzi do Red Vale, świecące korzenie do Tree of Souls, pomarańczowe grzyby do Grim Tangle. Wejście do Red Vale zwykle w tej samej ćwiartce co arena Brambleghasta."
+    },
+    {
+     "loc": "The Red Vale",
+     "type": "F",
+     "do": "3 obeliski, trzeci przyzywa Rust Kinga. Portal, Runed Spikes od Renly.",
+     "hint": "Mapa mniej więcej okrągła, obeliski rozrzucone, idź pętlą. Jeden bywa w środku przy krwawej rzece.",
+     "build": [
+      {
+       "lvl": "~8",
+       "t": "Frozen Locus",
+       "d": "Frozen Locus z Ice Bite I + Magnified Area I. Stawiasz kryształ w pakiecie i rozbijasz go Glacial Cascade."
+      }
+     ]
+    },
+    {
+     "loc": "The Grelwood (Tree of Souls)",
+     "type": "F",
+     "do": "Wbij Runed Spikes, uwolnij Hooded One. W mieście pogadaj z Uną."
+    },
+    {
+     "loc": "The Grim Tangle",
+     "type": "F",
+     "do": "Idź z Uną przez korzenie. Druida pomiń.",
+     "hint": "Start na jednym końcu, wyjście na drugim. Idź w stronę, w którą mapa się otwiera, albo przeciwnie do wejścia."
+    },
+    {
+     "loc": "Cemetery of the Eternals",
+     "type": "F",
+     "do": "Zbierz 2 klucze z grobowców, zabij Lachlanna. Pierścień zostaw na ziemi (bez cutscenki).",
+     "hint": "Grobowce są przy bocznych ścianach. Często jeden jest przy tej samej ścianie co arena Lachlanna, więc zacznij od niej."
+    },
+    {
+     "loc": "Tomb of the Consort",
+     "type": "F",
+     "do": "Zabij Asinię, klucz 1.",
+     "hint": "Asinia zwykle przy górnej krawędzi, czasem w środku. Idź korytarzami do środka, potem w górę."
+    },
+    {
+     "loc": "Mausoleum of the Praetor",
+     "type": "F",
+     "do": "Zabij Dravena, klucz 2.",
+     "hint": "Wchodzisz przy rogu. Poprowadź linię od wejścia przez środkowy kafel z kołem do drugiego końca: tam zwykle jest Draven. Arena ma charakterystyczną żebrowaną krawędź."
+    },
+    {
+     "loc": "The Hunting Grounds",
+     "type": "F",
+     "do": "Zabij The Crowbell.",
+     "reward": "+2 skill pointy",
+     "hint": "Ważne miejsca są przy rogach, trzymaj się krawędzi. Do Crowbella prowadzą krwawe ślady i wąski przesmyk. Drogowskaz wskazuje Ogham Farmlands."
+    },
+    {
+     "loc": "Freythorn",
+     "type": "B",
+     "do": "3 rytuały, ostatni przyzywa King in the Mists. W mieście Sapphire Charm od Finna.",
+     "reward": "+30 Spirit",
+     "hint": "Po rytuale szarańcza leci do najbliższego następnego. Arena bossa często naprzeciw wejścia.",
+     "build": [
+      {
+       "lvl": "~11",
+       "t": "Spirit → Herald of Ice",
+       "d": "Uncut Spirit Gem → Herald of Ice (zostaje do endgame)."
+      }
+     ]
+    },
+    {
+     "loc": "Ogham Farmlands",
+     "type": "F",
+     "do": "Una's Lute z domu Uny, oddaj jej w mieście.",
+     "reward": "+2 skill pointy",
+     "hint": "Wyjście zawsze na ścianie naprzeciw wejścia. Dom Uny jest za długą chatą i wozem blokującym drogę."
+    },
+    {
+     "loc": "Ogham Village",
+     "type": "F",
+     "do": "Renly's Tools. Przed Executionerem portal: runa, broń, socket. Uwolnij Leitis.",
+     "reward": "Salvage Bench",
+     "hint": "Arena Executionera zawsze na północy: trzymaj się prawej ściany od wejścia. Renly's Tools w pokoju przy checkpoincie, zwykle przy północnej ścianie.",
+     "build": [
+      {
+       "lvl": "~13",
+       "t": "Ice Strike",
+       "d": "Gem lvl 5 od Leitis → Ice Strike z Rapid Attacks I + Rage I. Na bossach: Frost Bomb, potem Ice Strike."
+      }
+     ]
+    },
+    {
+     "loc": "The Manor Ramparts",
+     "type": "F",
+     "do": "Support gem z szubienicy.",
+     "hint": "Ścieżka w kształcie U. Gdy mapa otwiera się na południowy zachód, wejście do Manor jest na północy lub północnym wschodzie."
+    },
+    {
+     "loc": "Ogham Manor",
+     "type": "F",
+     "do": "Zabij Candlemassa, potem Geonora (Sapphire Charm na zimne promienie). Hooded One, Akt 2.",
+     "reward": "+20 Life",
+     "hint": "Piętro 1: na północny wschód, przez most, Candlemass przy NE lub NW ścianie, schody na SE od niego. Piętra 2-3: idź przeciwnie do wejścia przez most. Count krzyczy, zjedź windą.",
+     "build": [
+      {
+       "lvl": "~15",
+       "t": "Drzewko po Akcie 1",
+       "d": "Ok. 18 punktów: najpierw w stronę Chakra of Impact i Frantic Reach (zakładka Drzewko → Akt 1)."
+      }
+     ]
+    }
+   ],
+   "hintNote": "Patch 0.5 przerobił część lokacji Aktu 1, wskazówki mogą się trochę różnić."
+  },
+  {
+   "name": "Akt 2",
+   "lvl": "16-29",
+   "steps": [
+    {
+     "loc": "Vastiri Outskirts",
+     "type": "F",
+     "do": "Gem z Raided Camp, idź za włóczniami do Rathbreakera. Zarka: gem lvl 5.",
+     "hint": "Sprawdź, w którą stronę przechyla się obóz, i trzymaj się tej ściany aż do wąskiego kanionu z areną.",
+     "build": [
+      {
+       "lvl": "~16",
+       "t": "Tempest Bell",
+       "d": "Jeśli masz gem, Tempest Bell na bossy: postaw dzwon i bij boss razem z dzwonem (Kevlarpeterson nazywa go największym wygranym kampanii)."
+      }
+     ]
+    },
+    {
+     "loc": "The Ardura Caravan",
+     "type": "M",
+     "do": "Sprzedaj, mapa pustyni, jedź do Mawdun Quarry."
+    },
+    {
+     "loc": "Mawdun Quarry",
+     "type": "F",
+     "do": "Tylko przejście.",
+     "hint": "Kształt S lub Z z góry na dół. Idź przeciwnie do wejścia i za mostami. Ostatni most z checkpointem prowadzi do kopalni."
+    },
+    {
+     "loc": "Mawdun Mine",
+     "type": "F",
+     "do": "Zabij Rudję, uwolnij Risu.",
+     "hint": "Układ rombu: startujesz na dole, boss na górze. Cały czas na północ."
+    },
+    {
+     "loc": "Traitor's Passage",
+     "type": "F",
+     "do": "Za papierami do Balbali, weź Balbala's Barya.",
+     "hint": "Idź za żółtymi papierowymi pieczęciami na ścianach. W połowie skrzyżowanie z filarem: jedna droga do Balbali, druga do Halani Gates."
+    },
+    {
+     "loc": "Trial of the Sekhemas",
+     "type": "B",
+     "do": "Przejdź trial z Balbala's Barya.",
+     "reward": "Ascendancy 1",
+     "build": [
+      {
+       "lvl": "~22",
+       "t": "Ascendancy 1",
+       "d": "Martial Artist: Hollow Focus Technique. Dzwony pojawiają się same obok Ciebie; trafienie w dzwon jest zawsze krytem."
+      }
+     ]
+    },
+    {
+     "loc": "The Halani Gates",
+     "type": "F",
+     "do": "Asala przy bramie, walka z Jamanrą, portal przy burzy.",
+     "hint": "Stały, wąski układ. Przeciwnie do wejścia, za mostami. Jamanra bije prądem: miej ponad 50% Lightning Res."
+    },
+    {
+     "loc": "Mastodon Badlands",
+     "type": "F",
+     "do": "Wzdłuż ściany do The Bone Pits.",
+     "hint": "Brak wzoru, trzymaj się ściany. Ściana naprzeciw waypointa częściej szybciej prowadzi do Bone Pits."
+    },
+    {
+     "loc": "The Bone Pits",
+     "type": "F",
+     "do": "Hieny do Sun Clan Relic, Iktab przed Ekbabem, Mastodon Tusks.",
+     "hint": "Boss mniej więcej w linii z wejściem: za łukiem z kości idź do przeciwległej ściany i szukaj przejścia."
+    },
+    {
+     "loc": "Keth",
+     "type": "F",
+     "do": "Węże do Kabala Clan Relic, zabij Kabalę.",
+     "reward": "+2 skill pointy",
+     "hint": "Kabala w Venom Pit, punkty pojawiania się na rogach kwadratu w środku mapy. Wyjście zwykle w przeciwnym rogu. Biegnij jedną krawędzią, potem drugą."
+    },
+    {
+     "loc": "The Lost City",
+     "type": "F",
+     "do": "Przejście. Spirit Gem z rare sarkofagu, jeśli widzisz.",
+     "hint": "Dwa prostokąty połączone mostem w kształcie V. Za mostem szukaj wyjścia przy dalekiej ścianie drugiego prostokąta, często w rogu (kafel w kształcie skrzydła)."
+    },
+    {
+     "loc": "Buried Shrines",
+     "type": "F",
+     "do": "Zabij Azariana, Essence of Water dla Zarki.",
+     "hint": "Dwa prostokąty i para mostów. Kafel bossa wygląda jak korona, zwykle skierowany na północny wschód."
+    },
+    {
+     "loc": "Valley of the Titans",
+     "type": "B",
+     "do": "3 pieczęcie, oba relikty na Relic Altar.",
+     "reward": "+1 Charm slot",
+     "hint": "Pieczęcie przy zewnętrznych krawędziach obok checkpointów. Wejście do Grotto zwykle w linii prostej od wejścia (kamera lekko się oddala)."
+    },
+    {
+     "loc": "The Titan Grotto",
+     "type": "F",
+     "do": "Zabij Zalmaratha, Flame Ruby dla Zarki, róg, Deshar.",
+     "hint": "Startujesz na jednym końcu, Zalmarath na drugim. Długie schody na moście do niego są przy dalekiej ścianie."
+    },
+    {
+     "loc": "Deshar",
+     "type": "F",
+     "do": "Final Letter z ciała, oddaj Shambrinowi.",
+     "reward": "+2 skill pointy",
+     "hint": "Dwie części: pusta i z dużymi budynkami. Ciało przy podstawie jednego z budynków. Wyjście na dalekim końcu części z budynkami.",
+     "build": [
+      {
+       "lvl": "~24",
+       "t": "Storm Wave",
+       "d": "Storm Wave (gem z ok. 22 lvl wg deadrabb1t) jako główny skill: Elemental Armament + Magnified Area + Rage. Glacial Cascade i Frozen Locus możesz odłożyć."
+      }
+     ]
+    },
+    {
+     "loc": "Path of Mourning",
+     "type": "F",
+     "do": "Tylko przejście.",
+     "hint": "Okrągłe budynki i wąskie mosty. Wyjście zwykle po przeciwnej stronie."
+    },
+    {
+     "loc": "Spires of Deshar",
+     "type": "F",
+     "do": "NAJPIERW Sisters of Garukhan, potem Torgul.",
+     "reward": "+10% Lightning Res",
+     "hint": "Torgul w linii prostej naprzeciw wejścia. Kafel Sisters of Garukhan ma kształt litery G."
+    },
+    {
+     "loc": "The Dreadnought",
+     "type": "F",
+     "do": "Wejdź z ok. 28-29 lvl. Zabij Jamanrę.",
+     "hint": "Liniowa karawana. Cały czas przeciwnie do wejścia."
+    }
+   ]
+  },
+  {
+   "name": "Akt 3",
+   "lvl": "30-45",
+   "steps": [
+    {
+     "loc": "Sandswept Marsh",
+     "type": "F",
+     "do": "Przez bagno do miasta. Rootdredge opcjonalnie (gem lvl 9).",
+     "hint": "Liniowa. Miasto po przeciwnej stronie od wejścia: idź do dalekiej ściany i wzdłuż niej. Rootdredge zwykle w pierwszej 1/3."
+    },
+    {
+     "loc": "Ziggurat Encampment",
+     "type": "M",
+     "do": "Alva, Oswald, Hooded One."
+    },
+    {
+     "loc": "Jungle Ruins",
+     "type": "F",
+     "do": "Zabij Mighty Silverfista.",
+     "reward": "+2 skill pointy",
+     "hint": "Wejście do Infested Barrens na ścianie naprzeciw. Silverfist zwykle w górnej 1/3. Jad do Venom Crypts nie ma wzoru.",
+     "build": [
+      {
+       "lvl": "~31",
+       "t": "Lesser Jeweller's Orb",
+       "d": "Czwarte gniazdo w Storm Wave → Freeze (z PoB)."
+      }
+     ]
+    },
+    {
+     "loc": "The Venom Crypts",
+     "type": "B",
+     "do": "Corpse-snake Venom dla Servi. Wybór na stałe.",
+     "reward": "Stały wybór"
+    },
+    {
+     "loc": "Infested Barrens",
+     "type": "F",
+     "do": "Waypoint, przywołaj Alvę. Hub dla kolejnych lokacji.",
+     "hint": "Wszystkie ważne checkpointy na zewnętrznej krawędzi, biegaj bocznymi ścianami. Azak Bog na końcu długiego mostu, Matlan Waterways obok waypointa."
+    },
+    {
+     "loc": "The Azak Bog",
+     "type": "B",
+     "do": "Zabij Ignagduk, Gembloom Skull.",
+     "reward": "+30 Spirit",
+     "hint": "Podziel mapę na 4 części: Ignagduk zwykle w prawej górnej.",
+     "build": [
+      {
+       "lvl": "~36",
+       "t": "Spirit → Wind Dancer",
+       "d": "Uncut Spirit Gem → Wind Dancer (z Pin I, Maim, Blind, Magnified Area w endgame)."
+      }
+     ]
+    },
+    {
+     "loc": "Chimeral Wetlands",
+     "type": "F",
+     "do": "Zabij Xycluciana, weź Ultimatum.",
+     "hint": "Arena Xycluciana i wejście do Machinarium są zawsze skierowane na zachód (w lewo). Temple of Chaos zawsze na górze mapy."
+    },
+    {
+     "loc": "Temple of Chaos",
+     "type": "B",
+     "do": "Trial z Inscribed Ultimatum.",
+     "reward": "Ascendancy 2",
+     "hint": "Zawsze na górze Chimeral Wetlands, skierowany na północ.",
+     "build": [
+      {
+       "lvl": "~38",
+       "t": "Ascendancy 2",
+       "d": "Martial Artist: Way of the Stonefist."
+      }
+     ]
+    },
+    {
+     "loc": "Jiquani's Machinarium",
+     "type": "F",
+     "do": "Small Soul Cores. Zabij Blackjawa.",
+     "reward": "+10% Fire Res",
+     "hint": "Pierwszy Small Soul Core w lewym lub prawym pokoju bocznym. Do Sanctum: linia prosta od początku drugiej części. Blackjaw daleko po lewej lub prawej."
+    },
+    {
+     "loc": "Jiquani's Sanctum",
+     "type": "F",
+     "do": "2 Medium Soul Cores, zabij Zicoatla. Large Soul Core na ołtarz w Barrens.",
+     "hint": "Dwie lustrzane połowy, każda z generatorem z tyłu. Nie respawnuj się z Soul Core w ekwipunku, bo go stracisz."
+    },
+    {
+     "loc": "The Matlan Waterways",
+     "type": "F",
+     "do": "Przełączniki kanałów i duża dźwignia. Wróć do Alvy."
+    },
+    {
+     "loc": "The Drowned City",
+     "type": "F",
+     "do": "Unikaj kul, idź do Apex of Filth.",
+     "hint": "Dwa duże bloki połączone małą zasadzką. Za zasadzką wejście do Apex po lewej lub prawej. Molten Vault w dalekim dolnym rogu pierwszego bloku albo z prawej w drugim."
+    },
+    {
+     "loc": "The Molten Vault",
+     "type": "O",
+     "do": "Mektul w 4 minuty, Reforging Bench. Można pominąć."
+    },
+    {
+     "loc": "Apex of Filth",
+     "type": "F",
+     "do": "Zabij Queen of Filth, Temple Door Idol.",
+     "hint": "Od wejścia do środkowej platformy z Lore Book, dalej w jego kierunku pod łukiem do checkpointu. Boss przy górnej ścianie, daleko z lewej lub prawej."
+    },
+    {
+     "loc": "Temple of Kopec",
+     "type": "F",
+     "do": "Na szczyt, zabij Ketzuli.",
+     "hint": "Trójkąt, wejście na wyższe piętro w jednym z rogów. Na 2. piętrze: gdy przejdziesz przez szczelinę, boss jest w tamtą stronę."
+    },
+    {
+     "loc": "Utzaal",
+     "type": "F",
+     "do": "Zabij Napuatzi. Sacrificial Heart z Vaal Goliatha.",
+     "hint": "To samo miejsce co Drowned City, w przeszłości. Do Napuatzi prowadzą płaskie kamienne bloki. Wejście do Aggorat zaraz za checkpointem."
+    },
+    {
+     "loc": "Aggorat",
+     "type": "F",
+     "do": "Serce na ołtarz, sztylet.",
+     "reward": "+2 skill pointy",
+     "hint": "Idź w górę na platformę kultu (słychać śpiewy), wzdłuż niej do łuku z checkpointem. Jedna strona to ślepy zaułek."
+    },
+    {
+     "loc": "The Black Chambers",
+     "type": "F",
+     "do": "Zabij Doryaniego. Akt 4.",
+     "hint": "Trzy części oddzielone mostami. Doryani naprzeciw wejścia, trzymaj się środka."
+    }
+   ]
+  },
+  {
+   "name": "Akt 4",
+   "lvl": "45-53",
+   "steps": [
+    {
+     "loc": "Kingsmarch",
+     "type": "M",
+     "do": "Boat Charter od Roga. Wyspy w dowolnej kolejności.",
+     "build": [
+      {
+       "lvl": "~45",
+       "t": "Shattering Palm",
+       "d": "Shattering Palm z Ice Bite II + Rapid Attacks II: kryształy, które dzwony z Hollow Focus rozrzucają po pakiecie."
+      }
+     ]
+    },
+    {
+     "loc": "Isle of Kin",
+     "type": "F",
+     "do": "Przejście. Blind Beast pomiń.",
+     "hint": "Zejdź z doku i idź w przeciwną stronę. Wejście do Volcanic Warrens na ścianie najdalszej od startu."
+    },
+    {
+     "loc": "Volcanic Warrens",
+     "type": "F",
+     "do": "Zabij Krutoga, odblokuj Eye of Hinekora.",
+     "hint": "Boss po przeciwnej stronie od wejścia. Łatwo się zgubić."
+    },
+    {
+     "loc": "Eye of Hinekora",
+     "type": "B",
+     "do": "Silent Hall.",
+     "reward": "+5% Mana",
+     "hint": "Wąski korytarz, trudno się zgubić. Za 3 pokojami rozgałęzienie: Silent Hall albo Halls of the Dead."
+    },
+    {
+     "loc": "Halls of the Dead",
+     "type": "F",
+     "do": "3 testy po tatuaże, zabij Yamę.",
+     "reward": "+2 skill pointy",
+     "hint": "Pionowy prostokąt, 3 totemy w rogach. Wejdź przy lewej ścianie i idź nią dookoła, Yama dalej na obwodzie.",
+     "build": [
+      {
+       "lvl": "~48",
+       "t": "Ghost Dance",
+       "d": "Ghost Dance (Cooldown Recovery II, Precision II, Cool Headed), jeśli masz Spirit. Herald of Ice: Armour Break III + Armour Explosion."
+      }
+     ]
+    },
+    {
+     "loc": "Trial of the Ancestors",
+     "type": "O",
+     "do": "Opcjonalny trial."
+    },
+    {
+     "loc": "Kedge Bay",
+     "type": "F",
+     "do": "Przejście do Journey's End.",
+     "hint": "Idź ścieżką na drugą stronę, boki opcjonalne."
+    },
+    {
+     "loc": "Journey's End",
+     "type": "F",
+     "do": "Zabij Hartlina i Omniphobię.",
+     "reward": "+2 skill pointy",
+     "hint": "Cel po stronie najdalszej od wejścia. Długo, ale mapa sama prowadzi."
+    },
+    {
+     "loc": "Whakapanu Island",
+     "type": "B",
+     "do": "Zabij rekina, Shark Fin dla Kaimany w Ngakanu.",
+     "reward": "Stały wybór",
+     "hint": "Skomplikowane wyjście, zależy od kilku wskazówek w layoucie. Traktuj jako miejsce do nadrobienia expa."
+    },
+    {
+     "loc": "Singing Caverns",
+     "type": "F",
+     "do": "Zabij Diamorę.",
+     "hint": "Kształt rombu, boss po przeciwnej stronie. Małż zwykle naprzeciw Egg Cave."
+    },
+    {
+     "loc": "Abandoned Prison",
+     "type": "B",
+     "do": "Goddess of Justice: bonus do flasek.",
+     "reward": "Flaski"
+    },
+    {
+     "loc": "Solitary Confinement",
+     "type": "F",
+     "do": "Prisoner: balista na regenerację.",
+     "hint": "Trzymaj się ściany, w którą biją fale."
+    },
+    {
+     "loc": "Shrike Island",
+     "type": "F",
+     "do": "Zabij Scourge of the Skies.",
+     "hint": "Bardzo liniowa, boss na końcu długiej drogi."
+    },
+    {
+     "loc": "Arastas",
+     "type": "F",
+     "do": "Zabij Torviana.",
+     "hint": "Od miasta grzbietem wybrzeża do Downtown. Torvian w dół główną ścieżką. Dzwony: jeden przy górnej ścianie za miastem, drugi naprzeciw przez grzbiet."
+    },
+    {
+     "loc": "The Excavation",
+     "type": "F",
+     "do": "Zabij Benedictusa.",
+     "hint": "Dwa bloki połączone małym placem z checkpointem. Przejdź pierwszy blok i plac, potem sprawdź dalekie krawędzie drugiego."
+    },
+    {
+     "loc": "Ngakanu",
+     "type": "F",
+     "do": "Shark Fin dla Kaimany.",
+     "hint": "Po łodzi przez duży budynek i drzwi w płocie. Trzymaj się zewnętrznej krawędzi na północ do Heart of the Tribe."
+    },
+    {
+     "loc": "Heart of the Tribe",
+     "type": "F",
+     "do": "Zabij Tavakaia. Koniec aktu.",
+     "hint": "Ogólnie na północ. Gdy widzisz checkpoint, idź w przeciwną stronę."
+    },
+    {
+     "loc": "Plunder's Point",
+     "type": "P",
+     "do": "Expedition za mapy, pomiń."
+    }
+   ]
+  },
+  {
+   "name": "Curse of Holten",
+   "lvl": "54-65",
+   "steps": [
+    {
+     "loc": "The Refuge",
+     "type": "M",
+     "do": "Interludia w dowolnej kolejności."
+    },
+    {
+     "loc": "Scorched Farmlands",
+     "type": "F",
+     "do": "Zabij Isolde i Heldrę."
+    },
+    {
+     "loc": "Stones of Serle",
+     "type": "F",
+     "do": "6 megalithów, Siora. W ciemności biegnij do świecącego kamienia.",
+     "hint": "6 megalithów na krawędzi mapy, Siora w kamiennym kręgu w środku."
+    },
+    {
+     "loc": "The Blackwood",
+     "type": "F",
+     "do": "Znajdź wejście do Holten."
+    },
+    {
+     "loc": "Holten",
+     "type": "F",
+     "do": "Wejścia do Wolvenhold i Estate. Sigberta i Godwina pomiń."
+    },
+    {
+     "loc": "Wolvenhold",
+     "type": "B",
+     "do": "Zabij Oswina, Warden's Ledger.",
+     "reward": "+2 skill pointy",
+     "build": [
+      {
+       "lvl": "~58",
+       "t": "Ascendancy 3",
+       "d": "Martial Artist: Runic Meridians (runy na ciele: dodatkowe gniazda na runy w hełmie i zbroi)."
+      }
+     ]
+    },
+    {
+     "loc": "Holten Estate",
+     "type": "F",
+     "do": "Zabij Wulfrica i Elswyth."
+    }
+   ]
+  },
+  {
+   "name": "Stolen Barya",
+   "lvl": "54-65",
+   "steps": [
+    {
+     "loc": "The Khari Bazaar",
+     "type": "M",
+     "do": "Hooded One i Asala."
+    },
+    {
+     "loc": "The Khari Crossing",
+     "type": "F",
+     "do": "Zabij Akthi i Anundra, zgłoś się do Risu. Zbierz waypointy.",
+     "reward": "+2 skill pointy",
+     "hint": "Arena bossów jest otwarta, z checkpointem obok. Wejścia z bazaru są ze wszystkich 4 stron."
+    },
+    {
+     "loc": "Skullmaw Stairway",
+     "type": "B",
+     "do": "Przy Molten Shrine. Molten One's Gift.",
+     "reward": "+5% Life",
+     "hint": "Wejście w zewnętrznej ścianie Khari Crossing, na północ od bazaru."
+    },
+    {
+     "loc": "Pools of Khatal",
+     "type": "F",
+     "do": "Tylko przejście."
+    },
+    {
+     "loc": "Sel Khari Sanctuary",
+     "type": "F",
+     "do": "Zabij Elzarah."
+    },
+    {
+     "loc": "The Galai Gates",
+     "type": "F",
+     "do": "Zabij Vornasa."
+    },
+    {
+     "loc": "Qimah",
+     "type": "B",
+     "do": "Orbala's Pillar: wybierz boon. Jado.",
+     "reward": "Boon",
+     "hint": "Jeden z filarów jest schowany w niszy przy krawędzi mapy."
+    },
+    {
+     "loc": "Qimah Reservoir",
+     "type": "F",
+     "do": "Zabij Azmadiego, Grand Barya."
+    }
+   ]
+  },
+  {
+   "name": "Doryani's Contingency",
+   "lvl": "54-65",
+   "steps": [
+    {
+     "loc": "The Glade",
+     "type": "M",
+     "do": "Pogadaj z NPC."
+    },
+    {
+     "loc": "Ashen Forest",
+     "type": "F",
+     "do": "Wejście do Kriar Village."
+    },
+    {
+     "loc": "Kriar Village",
+     "type": "F",
+     "do": "Zabij Lytharę szybko, Gemcrust Skull.",
+     "reward": "+40 Spirit"
+    },
+    {
+     "loc": "Glacial Tarn",
+     "type": "F",
+     "do": "Zabij Rakkara."
+    },
+    {
+     "loc": "Howling Caves",
+     "type": "B",
+     "do": "Zabij Yeti, Icy Tusks dla Hildy.",
+     "reward": "+2 skill pointy"
+    },
+    {
+     "loc": "Kriar Peaks",
+     "type": "F",
+     "do": "Darmowy unique od Madoxa.",
+     "hint": "Wejdź na szczyt, platforma w dół prowadzi do Etched Ravine."
+    },
+    {
+     "loc": "Etched Ravine",
+     "type": "F",
+     "do": "Zabij Stormgore."
+    },
+    {
+     "loc": "The Cuachic Vault",
+     "type": "F",
+     "do": "Zabij Zelinę i Zolina."
+    },
+    {
+     "loc": "Kingsmarch",
+     "type": "F",
+     "do": "Po 3 interludiach: Hooded One, Oriath, endgame.",
+     "reward": "+2 skill pointy",
+     "build": [
+      {
+       "lvl": "~65",
+       "t": "Endgame",
+       "d": "Ascendancy 4: Way of the Mountain. Cały setup z PoB w zakładce Gemy → Endgame. Docelowo Skullcrusher Quarterstaff."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "gemRules": [
+  {
+   "t": "Uncut Skill Gem",
+   "d": "Gem lvl X: albo wycinasz nowy skill (tier do X), albo podnosisz istniejący skill do lvl X. Tiery skilli: 1, 3, 5, 7, 9, 11, 13."
+  },
+  {
+   "t": "Kiedy podnosić",
+   "d": "Najpierw główny skill do czyszczenia, potem skill na bossa, potem herald. Nie podnoś skilla, który i tak wymienisz."
+  },
+  {
+   "t": "Odkładaj wysokie gemy",
+   "d": "Gem wyższego poziomu nie musi iść od razu. Zostaw go na skill, który dopiero dojdzie (tu: lvl 7 na Freezing Mark, lvl 9 na Ice Shot)."
+  },
+  {
+   "t": "Support gemy",
+   "d": "Nie mają leveli. Wyższy tier to osobny, mocniejszy gem (np. Elemental Armament I i II). Uncut Support tier N daje dostęp do supportów do N."
+  },
+  {
+   "t": "Kiedy dodawać supporty",
+   "d": "Od razu, gdy masz uncut. Pusty slot to stracone obrażenia. Kolejność: główny skill, skill na bossa, herald."
+  },
+  {
+   "t": "Sloty",
+   "d": "Każdy skill ma 2 sloty. Lesser / Greater / Perfect Jeweller's Orb ustawia 3 / 4 / 5. Dawaj na główne skille."
+  },
+  {
+   "t": "Atrybuty",
+   "d": "Każdy support dodaje +5 do wymagań atrybutu skilla w swoim kolorze. Brakuje Dex/Int? Weź atrybuty w drzewku albo support innego koloru."
+  },
+  {
+   "t": "Duplikaty",
+   "d": "Ten sam support możesz dać na kilka skilli naraz."
+  },
+  {
+   "t": "Spirit gemy",
+   "d": "Też się levelują (Uncut Spirit Gem). Supporty na nich mogą zwiększać rezerwację Spirit."
+  },
+  {
+   "t": "Kalguuran skille",
+   "d": "Grim Pillars i inne Kalguuran skille nie są z uncut gemów: craftujesz je z Remnants po queście Farrowa w Akcie 4, z trzech run."
+  }
+ ],
+ "gems": [
+  {
+   "name": "Akt 1",
+   "groups": [
+    {
+     "t": "Skille",
+     "items": [
+      {
+       "lvl": "1",
+       "t": "Glacial Cascade",
+       "d": "Pierwszy gem, czyści cały Akt 1."
+      },
+      {
+       "lvl": "~2",
+       "t": "Frost Bomb",
+       "d": "Clearfell. Cold Exposure na bossy."
+      },
+      {
+       "lvl": "~8",
+       "t": "Frozen Locus",
+       "d": "Red Vale. Kryształ rozbijany Cascade."
+      },
+      {
+       "lvl": "~13",
+       "t": "Ice Strike",
+       "d": "Od Leitis (gem lvl 5)."
+      }
+     ]
+    },
+    {
+     "t": "Supporty",
+     "items": [
+      {
+       "lvl": "~3",
+       "t": "Cold Attunement + Elemental Armament I",
+       "d": "Na Glacial Cascade."
+      },
+      {
+       "lvl": "~8",
+       "t": "Ice Bite I + Magnified Area I",
+       "d": "Na Frozen Locus."
+      },
+      {
+       "lvl": "~13",
+       "t": "Rapid Attacks I + Rage I",
+       "d": "Na Ice Strike."
+      }
+     ]
+    },
+    {
+     "t": "Spirit",
+     "items": [
+      {
+       "lvl": "~11",
+       "t": "Herald of Ice",
+       "d": "Freythorn (+30 Spirit)."
+      }
+     ]
+    },
+    {
+     "t": "Poziomowanie",
+     "items": [
+      {
+       "lvl": "",
+       "t": "Glacial Cascade > Frozen Locus > Frost Bomb",
+       "d": "Kolejność wg deadrabb1t."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akt 2",
+   "groups": [
+    {
+     "t": "Skille",
+     "items": [
+      {
+       "lvl": "~16",
+       "t": "Tempest Bell",
+       "d": "Na bossy, jeśli wypadnie gem."
+      },
+      {
+       "lvl": "~22",
+       "t": "Storm Wave",
+       "d": "Główny skill od teraz."
+      }
+     ]
+    },
+    {
+     "t": "Supporty",
+     "items": [
+      {
+       "lvl": "~22",
+       "t": "Elemental Armament + Magnified Area + Rage",
+       "d": "Na Storm Wave."
+      },
+      {
+       "lvl": "~22",
+       "t": "Close Combat + Ancestral Call",
+       "d": "Na Tempest Bell."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akt 3",
+   "groups": [
+    {
+     "t": "Supporty",
+     "items": [
+      {
+       "lvl": "~31",
+       "t": "Freeze",
+       "d": "Czwarte gniazdo w Storm Wave."
+      }
+     ]
+    },
+    {
+     "t": "Spirit",
+     "items": [
+      {
+       "lvl": "~36",
+       "t": "Wind Dancer",
+       "d": "Azak Bog (+30 Spirit)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akt 4",
+   "groups": [
+    {
+     "t": "Skille",
+     "items": [
+      {
+       "lvl": "~45",
+       "t": "Shattering Palm",
+       "d": "Ice Bite II, Rapid Attacks II."
+      },
+      {
+       "lvl": "~48",
+       "t": "Ghost Dance",
+       "d": "Cooldown Recovery II, Precision II, Cool Headed."
+      }
+     ]
+    },
+    {
+     "t": "Supporty",
+     "items": [
+      {
+       "lvl": "~48",
+       "t": "Armour Break III + Armour Explosion",
+       "d": "Na Herald of Ice."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Endgame",
+   "groups": [
+    {
+     "t": "Setup z PoB",
+     "items": [
+      {
+       "lvl": "",
+       "t": "Wind Dancer",
+       "d": "Pin I, Maim, Blind II, Magnified Area II"
+      },
+      {
+       "lvl": "",
+       "t": "Ghost Dance",
+       "d": "Cooldown Recovery II, Precision II, Cool Headed"
+      },
+      {
+       "lvl": "",
+       "t": "Tempest Bell",
+       "d": "Elemental Armament II, Close Combat II, Ancestral Call II, Heavy Swing, Magnified Area II"
+      },
+      {
+       "lvl": "",
+       "t": "Shattering Palm",
+       "d": "Ice Bite II, Rapid Attacks II, Magnified Area II, Ancestral Call II, Oisin's Oath"
+      },
+      {
+       "lvl": "",
+       "t": "Hand of Chayula",
+       "d": "Elemental Weakness, Freezing Mark, Mark of Siphoning II, Culmination II, Ailith's Chimes"
+      },
+      {
+       "lvl": "",
+       "t": "Charged Staff",
+       "d": "Culling Strike II, Innervate, Blind I, Blazing Critical, Ice Bite II"
+      },
+      {
+       "lvl": "",
+       "t": "Storm Wave",
+       "d": "Kaom's Madness, Magnified Area II, Elemental Armament II, Rage III, Freeze"
+      },
+      {
+       "lvl": "",
+       "t": "Herald of Ice",
+       "d": "Armour Break III, Armour Explosion, Uruk's Smelting, Magnified Area II, Elemental Armament II"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "regex": {
+  "r": "\\d+% i.+mov|mel.*ls$|ds.*att|rsta|d phy",
+  "parts": [
+   [
+    "\\d+% i.+mov",
+    "Movement Speed (buty)"
+   ],
+   [
+    "mel.*ls$",
+    "+# to Level of all Melee Skills (amulet, kostur)"
+   ],
+   [
+    "ds.*att",
+    "Adds # to # Damage to Attacks (pierścienie, rękawice)"
+   ],
+   [
+    "rsta",
+    "Quarterstaff (każdy kostur)"
+   ],
+   [
+    "d phy",
+    "% increased Physical Damage (broń)"
+   ]
+  ],
+  "note": "Ułożony pod ten build (35 znaków), przetestowany na przykładowych itemach. Nie łapie spelli, minionów ani samego Life/resów."
+ },
+ "tree": {
+  "file": "poe2-0_5",
+  "class": "Monk",
+  "asc": "Martial Artist",
+  "stages": [
+   {
+    "t": "Akt 1",
+    "acts": [
+     0
+    ],
+    "nodes": [
+     44683,
+     10364,
+     42857,
+     7576,
+     33866,
+     49220,
+     14725,
+     34233,
+     21336,
+     62984,
+     15975,
+     48198,
+     32545,
+     61196,
+     56045,
+     62841,
+     53941,
+     24647,
+     53149,
+     11495
+    ],
+    "attr": {
+     "61196": "D",
+     "24647": "D",
+     "56045": "I"
+    },
+    "url": "",
+    "auto": true
+   },
+   {
+    "t": "Akt 2",
+    "acts": [
+     1
+    ],
+    "nodes": [
+     44683,
+     10364,
+     42857,
+     7576,
+     33866,
+     49220,
+     14725,
+     34233,
+     21336,
+     62984,
+     15975,
+     48198,
+     32545,
+     61196,
+     56045,
+     62841,
+     53941,
+     24647,
+     53149,
+     32683,
+     11604,
+     17088,
+     61834,
+     42750,
+     37691,
+     56453,
+     13419,
+     14958,
+     17548,
+     7054,
+     21142,
+     55829,
+     1420,
+     16705,
+     34621,
+     535,
+     20677,
+     11495,
+     34081,
+     19370
+    ],
+    "attr": {
+     "16705": "D",
+     "61196": "D",
+     "24647": "D",
+     "11604": "I",
+     "56045": "I",
+     "17088": "I"
+    },
+    "url": "",
+    "auto": true
+   },
+   {
+    "t": "Akt 3",
+    "acts": [
+     2
+    ],
+    "nodes": [
+     44683,
+     10364,
+     42857,
+     7576,
+     33866,
+     49220,
+     14725,
+     34233,
+     21336,
+     62984,
+     15975,
+     48198,
+     32545,
+     61196,
+     56045,
+     62841,
+     53941,
+     24647,
+     53149,
+     32683,
+     11604,
+     17088,
+     61834,
+     42750,
+     37691,
+     56453,
+     13419,
+     14958,
+     17548,
+     7054,
+     21142,
+     55829,
+     1420,
+     16705,
+     34621,
+     535,
+     20677,
+     38541,
+     61601,
+     51741,
+     57821,
+     25070,
+     32903,
+     25361,
+     11252,
+     39911,
+     26034,
+     42805,
+     56838,
+     34324,
+     43691,
+     21746,
+     46782,
+     53698,
+     20916,
+     32701,
+     11495,
+     34081,
+     19370,
+     52295,
+     39595
+    ],
+    "attr": {
+     "16705": "D",
+     "61196": "D",
+     "32701": "D",
+     "21746": "D",
+     "24647": "D",
+     "43691": "D",
+     "11604": "I",
+     "57821": "I",
+     "51741": "I",
+     "56045": "I",
+     "17088": "I"
+    },
+    "url": "",
+    "auto": true
+   },
+   {
+    "t": "Akt 4",
+    "acts": [
+     3
+    ],
+    "nodes": [
+     44683,
+     10364,
+     42857,
+     7576,
+     33866,
+     49220,
+     14725,
+     34233,
+     21336,
+     62984,
+     15975,
+     48198,
+     32545,
+     61196,
+     56045,
+     62841,
+     53941,
+     24647,
+     53149,
+     32683,
+     11604,
+     17088,
+     61834,
+     42750,
+     37691,
+     56453,
+     13419,
+     14958,
+     17548,
+     7054,
+     21142,
+     55829,
+     1420,
+     16705,
+     34621,
+     535,
+     20677,
+     38541,
+     61601,
+     51741,
+     57821,
+     25070,
+     32903,
+     25361,
+     11252,
+     39911,
+     26034,
+     42805,
+     56838,
+     34324,
+     43691,
+     21746,
+     46782,
+     53698,
+     20916,
+     32701,
+     43877,
+     51522,
+     56493,
+     26598,
+     33366,
+     10944,
+     55193,
+     144,
+     61246,
+     64213,
+     12611,
+     11495,
+     34081,
+     19370,
+     52295,
+     39595
+    ],
+    "attr": {
+     "26598": "D",
+     "16705": "D",
+     "61196": "D",
+     "32701": "D",
+     "21746": "D",
+     "24647": "D",
+     "43691": "D",
+     "11604": "I",
+     "57821": "I",
+     "51741": "I",
+     "56045": "I",
+     "17088": "I"
+    },
+    "url": "",
+    "auto": true
+   },
+   {
+    "t": "Interludia",
+    "acts": [
+     4,
+     5,
+     6
+    ],
+    "nodes": [
+     44683,
+     10364,
+     42857,
+     7576,
+     33866,
+     49220,
+     14725,
+     34233,
+     21336,
+     62984,
+     15975,
+     48198,
+     32545,
+     61196,
+     56045,
+     62841,
+     53941,
+     24647,
+     53149,
+     32683,
+     11604,
+     17088,
+     61834,
+     42750,
+     37691,
+     56453,
+     13419,
+     14958,
+     17548,
+     7054,
+     21142,
+     55829,
+     1420,
+     16705,
+     34621,
+     535,
+     20677,
+     38541,
+     61601,
+     51741,
+     57821,
+     25070,
+     32903,
+     25361,
+     11252,
+     39911,
+     26034,
+     42805,
+     56838,
+     34324,
+     43691,
+     21746,
+     46782,
+     53698,
+     20916,
+     32701,
+     43877,
+     51522,
+     56493,
+     26598,
+     33366,
+     10944,
+     55193,
+     144,
+     61246,
+     64213,
+     12611,
+     31765,
+     59538,
+     47976,
+     14446,
+     61403,
+     21984,
+     22713,
+     19722,
+     4959,
+     45702,
+     61333,
+     46197,
+     58779,
+     51040,
+     9652,
+     722,
+     15775,
+     30808,
+     14267,
+     32763,
+     29959,
+     6891,
+     11495,
+     34081,
+     19370,
+     52295,
+     39595,
+     20437,
+     39552
+    ],
+    "attr": {
+     "59538": "S",
+     "47976": "S",
+     "14446": "S",
+     "31765": "S",
+     "14267": "D",
+     "26598": "D",
+     "16705": "D",
+     "61196": "D",
+     "722": "D",
+     "32701": "D",
+     "21746": "D",
+     "30808": "D",
+     "15775": "D",
+     "24647": "D",
+     "43691": "D",
+     "11604": "I",
+     "57821": "I",
+     "61403": "I",
+     "51741": "I",
+     "56045": "I",
+     "17088": "I"
+    },
+    "url": "",
+    "auto": true
+   },
+   {
+    "t": "Endgame (PoB)",
+    "acts": [],
+    "nodes": [
+     11495,
+     54152,
+     61333,
+     26572,
+     21336,
+     21984,
+     39911,
+     61403,
+     17101,
+     61246,
+     51546,
+     42857,
+     7888,
+     56045,
+     24656,
+     34621,
+     9652,
+     22713,
+     32903,
+     52295,
+     43877,
+     25362,
+     535,
+     19370,
+     61601,
+     11252,
+     61196,
+     3209,
+     20677,
+     60362,
+     43691,
+     32545,
+     45702,
+     56453,
+     17724,
+     14725,
+     53149,
+     46197,
+     51741,
+     49220,
+     55193,
+     13419,
+     17088,
+     32683,
+     38493,
+     11604,
+     44776,
+     49356,
+     26598,
+     55829,
+     9405,
+     33866,
+     38342,
+     47514,
+     24647,
+     58779,
+     48773,
+     39552,
+     17548,
+     33366,
+     56838,
+     15343,
+     10364,
+     44891,
+     6891,
+     47976,
+     26034,
+     25070,
+     14446,
+     19722,
+     37780,
+     2936,
+     12253,
+     51707,
+     53941,
+     32763,
+     14262,
+     25361,
+     37691,
+     64213,
+     32701,
+     59720,
+     42805,
+     722,
+     38537,
+     64050,
+     62841,
+     51040,
+     15975,
+     41017,
+     61834,
+     38541,
+     30808,
+     15814,
+     14539,
+     48198,
+     42078,
+     57821,
+     8896,
+     14267,
+     7054,
+     1841,
+     20909,
+     327,
+     13407,
+     10944,
+     37604,
+     56265,
+     34233,
+     4959,
+     144,
+     23040,
+     21945,
+     12800,
+     54983,
+     61718,
+     28963,
+     43453,
+     7576,
+     23046,
+     15775,
+     20916,
+     34324,
+     34081,
+     20437,
+     42750,
+     39595,
+     51522,
+     46782,
+     26556,
+     21746,
+     39369,
+     16705,
+     55621,
+     59657,
+     44683,
+     56493,
+     53698,
+     58692,
+     59538,
+     3640,
+     60239,
+     62984,
+     1420,
+     38728,
+     14958,
+     55835,
+     12611,
+     29959,
+     31765,
+     21142
+    ],
+    "attr": {
+     "59538": "S",
+     "41017": "S",
+     "12253": "S",
+     "47976": "S",
+     "14446": "S",
+     "31765": "S",
+     "48773": "D",
+     "14267": "D",
+     "26598": "D",
+     "16705": "D",
+     "61196": "D",
+     "722": "D",
+     "32701": "D",
+     "21746": "D",
+     "14262": "D",
+     "30808": "D",
+     "15775": "D",
+     "24647": "D",
+     "43691": "D",
+     "11604": "I",
+     "57821": "I",
+     "61403": "I",
+     "51741": "I",
+     "56045": "I",
+     "17088": "I"
+    },
+    "url": "https://www.pathofexile.com/passive-skill-tree/AAAABgoBldOI75VnzFNYVeCb5-_bQs3vPslap2ke0NrtYFCHPSW0WLmAh8xHq2VjEgIXS6rwoSv07wwMiVDF68qqq38hsobchUU8OYXPnbR1yh3ARNeZNGtCwH-rll0tVK7owMxn5toVJL2ESpXGuZpgR-WbvoWagESMglbeBjvvKHyvWxrru2hlsmHuOG5NCpOUC3gv3cn70rV_-ze2YxGTO_rVf73pSKc1AtKWifoy9XnHYD5noDnxipaNeFg9xjjLvEakXuHdIsA3uxuOBzFRrQFHNF8qwJLk28mFuRNfAJBaAFW5MgDWx_EWcSOpvR2YWgY9n1G0hhSFIU_Vpv6aq8lCtr5nvFTymclBQdlF6QncrdHC5UTokg4460_2CAWMl0g6btobMUN1B3wVUpYAAA=="
+   }
+  ],
+  "note": "Etapy Akt 1 – Interludia ułożyłam sama z drzewka docelowego (kod PoB ma tylko build końcowy): najkrótsza droga do najbliższego notable, liczba punktów szacunkowa na koniec aktu."
+ },
+ "gear": [
+  {
+   "t": "Endgame (PoB)",
+   "acts": [],
+   "note": "Jedyny zestaw w kodzie: docelowy gear. Na kampanię wystarczy kostur z flat damage, Life i resy, buty z Movement Speed.",
+   "slots": [
+    {
+     "slot": "Weapon 1",
+     "rarity": "Rare",
+     "name": "Blight Cry",
+     "base": "Skullcrusher Quarterstaff",
+     "req": 75,
+     "runes": [
+      "Greater Iron Rune",
+      "Greater Mind Rune"
+     ],
+     "implicits": [
+      [
+       "18% increased Physical Damage",
+       "enchant/rune"
+      ],
+      [
+       "Leeches 4% of Physical Damage as Mana",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 5% increased maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 20% increased effect of Fully Broken Armour",
+       "enchant/rune"
+      ],
+      "23% chance to Daze on Hit"
+     ],
+     "mods": [
+      "67% increased Physical Damage",
+      "+156 to Accuracy Rating",
+      "+4.54% to Critical Hit Chance",
+      "22% increased Attack Speed",
+      "35% reduced Attribute Requirements",
+      [
+       "149% increased Physical Damage",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Amulet",
+     "rarity": "Rare",
+     "name": "Sorrow Beads",
+     "base": "Azure Amulet",
+     "req": 0,
+     "runes": [],
+     "implicits": [
+      [
+       "Allocates Doomsayer",
+       "enchant"
+      ],
+      "30% increased Mana Regeneration Rate"
+     ],
+     "mods": [
+      [
+       "+3 to Level of all Melee Skills",
+       "fractured"
+      ],
+      "+45 to Spirit",
+      "+33 to Intelligence",
+      "+17% to all Elemental Resistances",
+      [
+       "48% increased Evasion Rating from Equipped Body Armour",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Body Armour",
+     "rarity": "Rare",
+     "name": "Golem Veil",
+     "base": "Falconer's Jacket",
+     "req": 75,
+     "runes": [
+      "Rabbit Idol",
+      "Greater Glacial Rune"
+     ],
+     "implicits": [
+      [
+       "12% increased Rarity of Items found",
+       "enchant/rune"
+      ],
+      [
+       "+18% to Cold Resistance",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 10% increased Quantity of Gold Dropped by Slain Enemies",
+       "enchant/rune"
+      ],
+      "5% increased Movement Speed"
+     ],
+     "mods": [
+      "+146 to Evasion Rating",
+      "+46 to maximum Energy Shield",
+      "99% increased Evasion and Energy Shield",
+      "+172 to maximum Life",
+      "+36% to Fire Resistance",
+      "+22% to Lightning Resistance",
+      [
+       "Gain Deflection Rating equal to 23% of Evasion Rating",
+       "desecrated"
+      ],
+      "Corrupted"
+     ]
+    },
+    {
+     "slot": "Boots",
+     "rarity": "Rare",
+     "name": "Blight League",
+     "base": "Dragonscale Boots",
+     "req": 75,
+     "runes": [
+      "Greater Storm Rune"
+     ],
+     "implicits": [
+      [
+       "+18% to Lightning Resistance",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "30% increased Movement Speed",
+      "72% increased Evasion Rating",
+      "+22% to Chaos Resistance",
+      "Gain Deflection Rating equal to 19% of Evasion Rating",
+      [
+       "+117 to Evasion Rating",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Ring 1",
+     "rarity": "Rare",
+     "name": "Golem Turn",
+     "base": "Amethyst Ring",
+     "req": 20,
+     "runes": [],
+     "implicits": [
+      "+13% to Chaos Resistance"
+     ],
+     "mods": [
+      "Adds 19 to 31 Cold damage to Attacks",
+      "+194 to Evasion Rating",
+      "+38% to Lightning Resistance",
+      "Leech 7.36% of Physical Attack Damage as Life",
+      [
+       "+201 to Accuracy Rating",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Ring 2",
+     "rarity": "Rare",
+     "name": "Pandemonium Grip",
+     "base": "Sapphire Ring",
+     "req": 12,
+     "runes": [],
+     "implicits": [
+      "+24% to Cold Resistance"
+     ],
+     "mods": [
+      "Adds 17 to 25 Cold damage to Attacks",
+      "+106 to maximum Life",
+      "17% increased Rarity of Items found",
+      "+31% to Cold Resistance",
+      [
+       "Adds 8 to 13 Physical Damage to Attacks",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Weapon 1 Swap",
+     "rarity": "Rare",
+     "name": "Rage Invocation",
+     "base": "Lumbering Talisman",
+     "req": 52,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "77% increased Physical Damage",
+      "Adds 26 to 31 Fire Damage",
+      "22% increased Attack Speed",
+      "+23 to Intelligence"
+     ]
+    },
+    {
+     "slot": "Flask 2",
+     "rarity": "Magic",
+     "name": "Full-bodied Ultimate Mana Flask of the Abundant",
+     "base": "Full-bodied Ultimate Mana Flask of the Abundant",
+     "req": 60,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "55% increased Amount Recovered",
+      "62% increased Charges"
+     ]
+    },
+    {
+     "slot": "Flask 1",
+     "rarity": "Magic",
+     "name": "Effervescent Ultimate Life Flask of the Plentiful",
+     "base": "Effervescent Ultimate Life Flask of the Plentiful",
+     "req": 60,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "24% of Recovery applied Instantly",
+      "40% increased Charges"
+     ]
+    },
+    {
+     "slot": "Charm 3",
+     "rarity": "Unique",
+     "name": "Rite of Passage",
+     "base": "Golden Charm",
+     "req": 50,
+     "runes": [],
+     "implicits": [
+      "Used when you kill a Rare or Unique enemy"
+     ],
+     "mods": [
+      "Possessed by Spirit Of The Primate for 17 seconds on use"
+     ]
+    },
+    {
+     "slot": "Charm 2",
+     "rarity": "Unique",
+     "name": "Nascent Hope",
+     "base": "Thawing Charm",
+     "req": 12,
+     "runes": [],
+     "implicits": [
+      "Used when you become Frozen"
+     ],
+     "mods": [
+      "20% Chance to gain a Charge when you kill an enemy",
+      "Energy Shield Recharge starts on use"
+     ]
+    },
+    {
+     "slot": "Belt",
+     "rarity": "Rare",
+     "name": "Sorrow Clasp",
+     "base": "Ornate Belt",
+     "req": 31,
+     "runes": [],
+     "implicits": [
+      "Has 2 Charm Slots",
+      "15% reduced Charm Charges used"
+     ],
+     "mods": [
+      "+264 to Armour",
+      "+154 to maximum Life",
+      "27% increased Charm Effect Duration",
+      "+33% to Cold Resistance",
+      "+36% to Lightning Resistance",
+      "10% reduced Flask Charges used"
+     ]
+    },
+    {
+     "slot": "Charm 1",
+     "rarity": "Magic",
+     "name": "Dawnlit Silver Charm of the Foliage",
+     "base": "Dawnlit Silver Charm of the Foliage",
+     "req": 10,
+     "runes": [],
+     "implicits": [
+      "Used when you are affected by a Slow"
+     ],
+     "mods": [
+      "Gains 0.15 Charges per Second",
+      "Also grants 101 Guard"
+     ]
+    }
+   ]
+  }
+ ]
+}

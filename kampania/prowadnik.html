@@ -250,6 +250,7 @@ ol.route::before{content:"";position:absolute;left:21px;top:14px;bottom:14px;wid
   <section id="treeView" hidden>
     <div class="tvhead"><h2 id="tName"></h2><span class="tvsum" id="tSum"></span></div>
     <div class="tctl"><label class="tsw"><input type="checkbox" id="tOrd" checked> Kolejność punktów</label><label class="tsw"><input type="checkbox" id="tEdit"> Edytuj jak w PoB</label><span class="tfind"><input id="tFind" type="search" placeholder="Szukaj węzła lub statystyki" aria-label="Szukaj w drzewku"><span id="tFindN"></span><button class="btn" id="tFindGo" hidden>Pokaż</button></span></div>
+    <p class="tednote" id="tAuto" hidden style="color:var(--warn)"></p>
     <p class="tpts"><span id="tPts"></span> <button class="btn" id="tReset" hidden>Przywróć wersję z PoB</button></p>
     <p class="tednote" id="tEdNote" hidden>To Twoja wersja tego etapu. Zapisuje się w tej przeglądarce.</p>
     <div class="tbox" id="tBox"><svg id="tSvg" role="img" aria-label="Drzewko pasywne"></svg><div class="tzoom"><button id="tIn" aria-label="Przybliż">+</button><button id="tOut" aria-label="Oddal">−</button><button class="fit" id="tFit" aria-label="Pokaż cały build">Cały</button></div></div>
@@ -428,6 +429,7 @@ async function renderTree(){
   $('tSum').textContent=pts+' punktów'+(tact>0&&!ed?', +'+nn+' nowych':'')+actsTxt;
   const ap=acnt(cur);
   $('tPts').innerHTML=`Punkty pasywne: <b>${pts}</b>${ed?` (w PoB: ${cnt(orig)})`:''} · Ascendancy: <b>${ap}</b>/8${ap>8?' <span class="warn">za dużo, max 8</span>':''}`;
+  $('tAuto').hidden=!st.auto;$('tAuto').textContent=T.note||'Ten etap ułożyłam sama z drzewka docelowego.';
   $('tEdNote').hidden=!ed;$('tReset').hidden=!ed;
   $('tLegEd').hidden=!ed;
   // lista zmian

@@ -34,6 +34,11 @@ h1{font:700 clamp(30px,5vw,46px)/1.05 Cinzel,Georgia,serif;color:var(--gold);mar
 .seg button{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:8px 16px;font:500 15px "Alegreya Sans",sans-serif;cursor:pointer;min-height:40px}
 .seg button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#15120f;font-weight:700}
 .seg span{opacity:.75;margin-left:6px;font-size:13px}
+.pseg{margin-top:8px;align-items:center}
+.pseg .lab{font-size:14px;color:var(--mute);margin-right:4px}
+.pseg button{padding:5px 12px;min-height:34px;font-size:14px}
+.grp h4{font:700 15px "Alegreya Sans",sans-serif;color:var(--mute);margin:14px 0 8px}
+.ptag{display:inline-block;font:700 12px "Alegreya Sans",sans-serif;border:1px solid var(--c);color:var(--c);border-radius:6px;padding:0 6px;margin-left:6px;vertical-align:1px}
 .wrap{max-width:1100px;margin:0 auto;padding:12px max(4vw,16px) 56px}
 .grp h2{font:700 20px Cinzel,Georgia,serif;margin:22px 0 10px;color:var(--c)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px}
@@ -78,6 +83,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-of
   <button class="btn" id="addBtn">+ Dodaj build</button>
 </header>
 <div class="seg" id="seg" role="group" aria-label="Gra"></div>
+<div class="seg pseg" id="pseg" role="group" aria-label="Patch"></div>
 <main class="wrap" id="list"><p class="empty">Ładowanie…</p></main>
 
 <dialog id="dlg"><form method="dialog" id="dlgForm">
@@ -96,16 +102,18 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const CHAT='https://claude.ai/code/session_01SvBDpg1JFCYf5ufmkXVJ4A';
 const REPO='Repo: parari8q/poe-crafting, folder kampania/ (strona https://parari8q.github.io/poe-crafting/kampania/). Użyj skilla poe-campaign-guide.';
 const HK='poeguide:hidden';
-let list=[],filter='all',hidden=[];
-try{filter=localStorage.getItem('poeguide:filter')||'all';hidden=JSON.parse(localStorage.getItem(HK)||'[]')}catch(e){}
+let list=[],filter='all',pfilter='all',hidden=[];
+try{filter=localStorage.getItem('poeguide:filter')||'all';pfilter=localStorage.getItem('poeguide:pfilter')||'all';hidden=JSON.parse(localStorage.getItem(HK)||'[]')}catch(e){}
 const isP2=g=>/2/.test(g.game);
-const save=()=>{try{localStorage.setItem('poeguide:filter',filter);localStorage.setItem(HK,JSON.stringify(hidden))}catch(e){}};
+const pv=g=>((g.patch||'').match(/\d+\.\d+/)||['inny'])[0];
+const pcmp=(a,b)=>{const x=a.split('.').map(Number),y=b.split('.').map(Number);return (y[0]-x[0])||(y[1]-x[1])};
+const save=()=>{try{localStorage.setItem('poeguide:filter',filter);localStorage.setItem('poeguide:pfilter',pfilter);localStorage.setItem(HK,JSON.stringify(hidden))}catch(e){}};
 
 function progress(g){let d=0;try{d=Object.keys(JSON.parse(localStorage.getItem('poeguide:'+g.id)||'{}').done||{}).length}catch(e){}return Math.min(100,Math.round(d/(g.counted||g.steps)*100))}
 function card(g){
   const c=isP2(g)?'var(--p2)':'var(--p1)',p=progress(g);
   return `<article class="card" style="--c:${c}">
-    <a class="open" href="prowadnik.html?g=${encodeURIComponent(g.id)}"><span class="game">${esc(g.game)}</span><h3>${esc(g.build)}</h3>
+    <a class="open" href="prowadnik.html?g=${encodeURIComponent(g.id)}"><span class="game">${esc(g.game)}<span class="ptag">patch ${esc(pv(g))}</span></span><h3>${esc(g.build)}</h3>
     <span class="meta">${esc(g.patch)}, ${g.acts} ${g.acts>4?'aktów':'akty'}, ${g.steps} kroków</span>
     <p class="note">${esc(g.note)}</p>
     <div class="bar"><i style="width:${p}%"></i></div><div class="pr"><span>${p}% przejścia</span><span>aktualizacja ${esc(g.updated)}</span></div></a>
@@ -113,11 +121,17 @@ function card(g){
 }
 function render(){
   const vis=list.filter(g=>!hidden.includes(g.id));
+  const byGame=vis.filter(g=>filter==='all'||(filter==='p2')===isP2(g));
+  const patches=[...new Set(byGame.map(pv))].sort(pcmp);
+  if(pfilter!=='all'&&!patches.includes(pfilter))pfilter='all';
+  const shown=byGame.filter(g=>pfilter==='all'||pv(g)===pfilter);
   const n1=vis.filter(g=>!isP2(g)).length,n2=vis.length-n1;
   $('seg').innerHTML=[['all','Wszystkie',vis.length],['p1','PoE 1',n1],['p2','PoE 2',n2]].map(([k,t,n])=>`<button data-f="${k}" aria-pressed="${filter===k}">${t}<span>${n}</span></button>`).join('');
-  const groups=[['p1','Path of Exile 1','var(--p1)'],['p2','Path of Exile 2','var(--p2)']].filter(([k])=>filter==='all'||filter===k);
-  let html=groups.map(([k,t,c])=>{const items=vis.filter(g=>(k==='p2')===isP2(g));
-    return items.length?`<section class="grp" style="--c:${c}"><h2>${t}</h2><div class="grid">${items.map(card).join('')}</div></section>`:''}).join('');
+  $('pseg').innerHTML=patches.length>0?'<span class="lab">Patch:</span>'+[['all','Wszystkie',byGame.length],...patches.map(p=>[p,p,byGame.filter(g=>pv(g)===p).length])].map(([k,t,n])=>`<button data-p="${esc(k)}" aria-pressed="${pfilter===k}">${esc(t)}<span>${n}</span></button>`).join(''):'';
+  const groups=[['p1','Path of Exile 1','var(--p1)'],['p2','Path of Exile 2','var(--p2)']];
+  let html=groups.map(([k,t,c])=>{const items=shown.filter(g=>(k==='p2')===isP2(g));if(!items.length)return '';
+    const ps=[...new Set(items.map(pv))].sort(pcmp);
+    return `<section class="grp" style="--c:${c}"><h2>${t}</h2>${ps.map(p=>`<h4>Patch ${esc(p)}</h4><div class="grid">${items.filter(g=>pv(g)===p).map(card).join('')}</div>`).join('')}</section>`}).join('');
   if(!html)html='<p class="empty">Brak prowadników w tej kategorii. Dodaj build przyciskiem u góry.</p>';
   if(hidden.length)html+=`<p class="hiddenNote">Ukryte do usunięcia: ${hidden.length}. <button id="unhide">Pokaż z powrotem</button></p>`;
   $('list').innerHTML=html;
@@ -177,7 +191,8 @@ $('dlgNew').addEventListener('click',()=>send('new'));
 $('dlgCancel').addEventListener('click',()=>{$('dlg').close();$('dlgOk').hidden=false;$('dlgCancel').textContent='Anuluj'});
 $('dlg').addEventListener('close',()=>{$('dlgOk').hidden=false;$('dlgCancel').textContent='Anuluj'});
 $('addBtn').addEventListener('click',()=>dialog('add'));
-$('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;save();render()});
+$('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;pfilter='all';save();render()});
+$('pseg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pfilter=b.dataset.p;save();render()});
 $('list').addEventListener('click',e=>{
   if(e.target.id==='unhide'){hidden=[];save();render();return}
   const b=e.target.closest('.mini');if(!b)return;

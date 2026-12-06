@@ -35,7 +35,7 @@ h1,h2,.loc{font-family:Cinzel,Georgia,serif}
 .src{display:block;margin-top:3px;font-size:14px;color:var(--gold)}
 .src::before{content:"Skąd: ";font-weight:700}
 </style>
-<nav class="site"><div><a class="brand" href="../">PoE Crafting</a><a href="./">Wszystkie prowadniki</a></div></nav>
+<nav class="site"><div><a class="brand" href="../">PoE Crafting</a><a href="./">Wszystkie prowadniki</a><a id="editLink" href="./" hidden>Zmień ten prowadnik</a></div></nav>
 <style>
 .top{padding:20px max(4vw,16px) 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 20px;align-items:end;max-width:1240px;margin:0 auto}
 h1{font-size:clamp(26px,4.4vw,40px);line-height:1.05;letter-spacing:-.01em;margin:0;color:var(--gold);text-wrap:balance}
@@ -174,6 +174,7 @@ let D;
 try{const r=await fetch('guides/'+encodeURIComponent(gid||'')+'.json',{cache:'no-cache'});if(!r.ok)throw 0;D=await r.json()}
 catch(e){document.getElementById('title').textContent='Nie znaleziono prowadnika';document.getElementById('sub').innerHTML='<a href="./" style="color:inherit">Wróć do listy</a>';return}
 document.title=D.build+' | prowadnik kampanii';
+const el=document.getElementById('editLink');el.href='./?edit='+encodeURIComponent(D.id);el.hidden=false;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const TYPE={F:'Fabuła',B:'Bonus stały',O:'Opcjonalne',P:'Pomiń',M:'Miasto'};
 const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-');

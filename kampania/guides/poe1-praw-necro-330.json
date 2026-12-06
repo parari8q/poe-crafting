@@ -1351,5 +1351,35 @@
     }
    ]
   }
- ]
+ ],
+ "regex": {
+  "r": "\\w-\\w-\\w-\\w|b-b-r|b-r-b|r-b-b|b-b-b|ment sp|minio|o spel",
+  "parts": [
+   [
+    "\\w-\\w-\\w-\\w",
+    "każdy 4-link"
+   ],
+   [
+    "b-b-r|b-r-b|r-b-b",
+    "3-link pod Absolution (czerwony) + 2 niebieskie supporty"
+   ],
+   [
+    "b-b-b",
+    "3-link niebieski (Raging Spirit, Skitterbots, aury)"
+   ],
+   [
+    "ment sp",
+    "Movement Speed (buty)"
+   ],
+   [
+    "minio",
+    "mody minionów, np. +1 to Level of Socketed Minion Gems"
+   ],
+   [
+    "o spel",
+    "Adds ... Damage to Spells (różdżki na Absolution)"
+   ]
+  ],
+  "note": "Do kampanii, gdy grasz Absolution. Limit wyszukiwarki w PoE 1 to 250 znaków."
+ }
 }

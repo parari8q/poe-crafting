@@ -143,6 +143,24 @@ ol.route::before{content:"";position:absolute;left:21px;top:14px;bottom:14px;wid
 .side ul{padding-left:18px;margin:6px 0 0}
 .empty{color:var(--mute)}
 </style>
+<style>
+.rx{max-width:1240px;margin:12px auto 0;padding:0 max(4vw,16px)}
+.rx>div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.rxh{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.rxh b{font:700 16px Cinzel,Georgia,serif;color:var(--gold)}
+.rx code{display:block;margin:8px 0 6px;padding:10px 12px;background:var(--bg);border:1px solid var(--line);border-radius:8px;font:15px/1.4 ui-monospace,Consolas,monospace;overflow-wrap:anywhere;user-select:all;cursor:text}
+.rx summary{cursor:pointer;font-size:14px;color:var(--mute)}
+.rx ul{list-style:none;margin:6px 0 0;padding:0}
+.rx li{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:2px 12px;padding:5px 0;border-top:1px solid var(--line);font-size:14px}
+.rx li code{margin:0;padding:0 4px;background:none;border:0;font-size:13px}
+@media(max-width:600px){.rx li{grid-template-columns:minmax(0,1fr)}}
+.rx .rn{font-size:13px;color:var(--mute);margin:6px 0 0}
+</style>
+<section class="rx" id="rxBox" hidden><div>
+  <div class="rxh"><b>Regex do vendorów</b><button class="btn" id="rxCopy">Kopiuj</button></div>
+  <code id="rxCode"></code>
+  <details><summary>Co łapie</summary><ul id="rxParts"></ul><p class="rn" id="rxNote"></p></details>
+</div></section>
 <main class="wrap">
   <section id="routeView"><div class="acthead"><h2 id="actName"></h2><span class="lvl" id="actLvl"></span></div><p class="hnote" id="hnote" hidden></p><ol class="route" id="route"></ol></section>
   <section id="gemView" hidden><details class="rules" id="rulesBox" open><summary>Jak działają gemy</summary><dl id="rules"></dl></details><div class="acthead"><h2 id="gemName"></h2></div><div id="gemList"></div></section>
@@ -208,6 +226,9 @@ function render(){
   renderTabs();renderProg();if(view==='route')renderRoute();else renderGems();
 }
 $('rulesBox').open=rulesOpen;$('rulesBox').addEventListener('toggle',()=>{rulesOpen=$('rulesBox').open;persist()});
+if(D.regex&&D.regex.r){$('rxBox').hidden=false;$('rxCode').textContent=D.regex.r;$('rxNote').textContent=(D.regex.note||'')+' Wklej w okno wyszukiwania u vendora (Ctrl+F).';
+  $('rxParts').innerHTML=(D.regex.parts||[]).map(([a,b])=>`<li><code>${esc(a)}</code><span>${esc(b)}</span></li>`).join('');
+  $('rxCopy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(D.regex.r);$('rxCopy').textContent='Skopiowane'}catch(e){const r=document.createRange();r.selectNodeContents($('rxCode'));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);$('rxCopy').textContent='Zaznaczone, Ctrl+C'}setTimeout(()=>$('rxCopy').textContent='Kopiuj',1800)});}
 $('rules').innerHTML=(D.gemRules||[]).map(r=>`<div><dt>${esc(r.t)}</dt><dd>${esc(r.d)}</dd></div>`).join('');
 document.querySelector('.views').addEventListener('click',e=>{const b=e.target.closest('.vw');if(!b)return;view=b.dataset.v;persist();render();location.hash=view==='gems'?'gemy':'akt-'+(act+1)});
 function persist(){

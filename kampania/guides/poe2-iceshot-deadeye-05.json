@@ -1223,5 +1223,35 @@
     }
    ]
   }
- ]
+ ],
+ "regex": {
+  "r": "y: \\+|ts: S|\\d+% i.+mov|ward|phy.*att.*|uiv",
+  "parts": [
+   [
+    "\\d+% i.+mov",
+    "Movement Speed (buty)"
+   ],
+   [
+    "uiv",
+    "kołczany (Quiver)"
+   ],
+   [
+    "phy.*att.*",
+    "Physical Damage to Attacks (rękawice, pierścienie)"
+   ],
+   [
+    "ward",
+    "Warden Bow (11 lvl)"
+   ],
+   [
+    "ts: S",
+    "itemy z socketami (salvage na Artificer's Orby)"
+   ],
+   [
+    "y: \\+",
+    "itemy z quality (salvage na Whetstones)"
+   ]
+  ],
+  "note": "Regex z poradnika levelingu Fubguna. Mieści się w 50 znakach, więc działa nawet przy krótszym limicie wyszukiwarki."
+ }
 }

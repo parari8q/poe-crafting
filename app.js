@@ -187,7 +187,7 @@ $("cats").addEventListener("click", (e) => {
   state.cat = c; state.q = ""; $("search").value = "";
   renderCats(); renderRows();
 });
-document.querySelectorAll(".tab").forEach((t) =>
+document.querySelectorAll(".tab[data-tab]").forEach((t) =>
   t.addEventListener("click", () => {
     document.querySelectorAll(".tab, .panel").forEach((el) => el.classList.remove("active"));
     t.classList.add("active");

@@ -21,7 +21,7 @@ h2 { font: 600 18px Georgia, serif; color: var(--gold); }
 .meta { color: var(--muted); font-size: 13px; margin-top: 4px; }
 
 .tabs { display: flex; gap: 4px; padding: 8px 16px 0; }
-.tab {
+.tab { text-decoration: none;
   background: none; border: 1px solid var(--line); border-bottom: none;
   color: var(--muted); padding: 8px 14px; border-radius: 6px 6px 0 0; cursor: pointer; font: inherit;
 }

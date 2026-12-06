@@ -1,0 +1,1355 @@
+{
+ "id": "poe1-praw-necro-330",
+ "game": "Path of Exile 1",
+ "patch": "3.30 Covens of Umbra",
+ "build": "Poison Ranged Animate Weapons",
+ "updated": "2026-12-06",
+ "note": "Necromancer. Kampanię przechodzisz Absolution, a na Animate Weapon of Ranged Arms przechodzisz po kampanii (Ranged Arms z Labiryntu albo z trade). Po Kitavie w Akcie 5 resy -30%, po Akcie 10 razem -60%.",
+ "buildGlobal": [
+  {
+   "t": "Leveling",
+   "d": "Absolution (minion) + Minion Damage + Added Lightning, później Faster Casting / Spell Echo, Feeding Frenzy, Physical to Lightning. Do tego Summon Skitterbots, Raise Zombie, Flesh Offering, Desecrate."
+  },
+  {
+   "t": "Ascendancy (leveling)",
+   "d": "Lab 1: Commander of Darkness. Lab 2: Mindless Aggression. Lab 3: Mistress of Sacrifice. Endgame PrAW może mieć inną kolejność, sprawdź w oryginalnym poradniku."
+  },
+  {
+   "t": "Bandyci",
+   "d": "Pomóż Aliri (+15% do wszystkich resów). Później w endgame możesz zmienić na Eramir (+1 skill point)."
+  },
+  {
+   "t": "Pantheon",
+   "d": "Major: Lunaris. Minor: Tukohama."
+  },
+  {
+   "t": "Przejście na PrAW",
+   "d": "Potrzebujesz Animate Weapon of Ranged Arms (Labirynt albo trade) i Bladefall of Trarthus (Mercenaries albo trade). Bladefall of Trarthus rzuca ostrza, a na nie castujesz Ranged Arms."
+  },
+  {
+   "t": "Gear (PrAW)",
+   "d": "Dex z gearu (rękawice, pierścienie, amulet), bo Ranged Arms to zielony gem, a Witch startuje daleko od Dex. Jewele z minion poison chance, później The Covenant."
+  },
+  {
+   "t": "Resy",
+   "d": "Cap 75% przed Kitavą w Akcie 5 i w Akcie 10. Brakujące resy craftuj na benchu w hideoucie."
+  }
+ ],
+ "sources": [
+  [
+   "Trasa: Mobalytics PoE1 Campaign Act 1-10",
+   "https://mobalytics.gg/poe/guides/campaign-act-1"
+  ],
+  [
+   "Leveling Necro (GhazzyTV, 3.30)",
+   "https://www.poe-vault.com/guides/necromancer-levelling-guide"
+  ],
+  [
+   "Skąd gemy (poedb, Witch)",
+   "https://poedb.tw/us/Absolution"
+  ],
+  [
+   "PrAW Necromancer 3.30 (Peuget2)",
+   "https://mobalytics.gg/poe/builds/animate-weapon-of-ranged-arms-necromancer-peuget2"
+  ],
+  [
+   "Forum Helm Breaker (PrAW)",
+   "https://www.pathofexile.com/forum/view-thread/3788773"
+  ],
+  [
+   "Oryginał (Maxroll, niedostępny dla Claude)",
+   "https://maxroll.gg/poe/build-guides/poison-ranged-animate-weapons-league-starter"
+  ]
+ ],
+ "acts": [
+  {
+   "name": "Akt 1",
+   "lvl": "1-13",
+   "steps": [
+    {
+     "loc": "The Twilight Strand",
+     "type": "F",
+     "do": "Zabij Hillocka, zbieraj gear i gemy po drodze.",
+     "build": [
+      {
+       "lvl": "1",
+       "t": "Start",
+       "d": "Fireball + support w tym samym linku."
+      }
+     ]
+    },
+    {
+     "loc": "Lioneye's Watch",
+     "type": "M",
+     "do": "Pierwszy gem od Tarkleigha/Nessy, potem na północ.",
+     "build": [
+      {
+       "lvl": "2",
+       "t": "Rolling Magma",
+       "d": "Od Nessy, zamiast Fireballa."
+      }
+     ]
+    },
+    {
+     "loc": "The Coast",
+     "type": "F",
+     "do": "Waypoint, Tidal Island na razie pomiń, idź do Mud Flats."
+    },
+    {
+     "loc": "The Mud Flats",
+     "type": "F",
+     "do": "Zabij Rhoa, zbierz 3 jajka i włóż je w ścianę po drugiej stronie. Fetid Pool pomiń.",
+     "reward": "Gemy lvl 4",
+     "hint": "Rhoa szarżują i ogłuszają, chodź bokiem.",
+     "build": [
+      {
+       "lvl": "4",
+       "t": "Nagroda",
+       "d": "Summon Raging Spirit i Frostblink za nagrodę. Kup Holy Flame Totem i Animate Weapon (do offhandu, na Labirynt)."
+      }
+     ]
+    },
+    {
+     "loc": "The Submerged Passage",
+     "type": "F",
+     "do": "Waypoint, wróć na Coast po Tidal Island."
+    },
+    {
+     "loc": "The Tidal Island",
+     "type": "F",
+     "do": "Zabij Hailrake na dole mapy.",
+     "reward": "Quicksilver Flask + gem",
+     "build": [
+      {
+       "lvl": "~5",
+       "t": "Nagroda",
+       "d": "Summon Phantasm albo Chance to Poison (do offhandu pod PrAW). Drugi kup u Nessy, jeśli jest."
+      }
+     ]
+    },
+    {
+     "loc": "The Flooded Depths",
+     "type": "F",
+     "do": "Zabij The Dweller of the Deep.",
+     "reward": "+1 skill point",
+     "hint": "Wejście to dziura w Submerged Passage. Postaw portal przy wejściu."
+    },
+    {
+     "loc": "The Ledge",
+     "type": "F",
+     "do": "Liniowo, waypoint w połowie.",
+     "hint": "Za waypointem 3 kamienie wskazują wyjście."
+    },
+    {
+     "loc": "The Climb",
+     "type": "F",
+     "do": "Liniowo do Lower Prison.",
+     "hint": "Drzwi w ścianie na dalekim końcu."
+    },
+    {
+     "loc": "The Lower Prison",
+     "type": "B",
+     "do": "Trial of Ascendancy. Wróć waypointem po gemy lvl 8.",
+     "reward": "Trial 1/6 (Lab 1)",
+     "build": []
+    },
+    {
+     "loc": "The Upper Prison",
+     "type": "F",
+     "do": "Wejście do Warden's Quarters."
+    },
+    {
+     "loc": "The Warden's Quarters",
+     "type": "F",
+     "do": "Zabij Brutusa.",
+     "reward": "Gemy lvl 10",
+     "hint": "Długa ścieżka, potem z powrotem równoległą i przez małe pokoje.",
+     "build": [
+      {
+       "lvl": "8-10",
+       "t": "Linki",
+       "d": "SRS + Minion Damage + Melee Splash (BBR). Void Manipulation i Unbound Ailments z The Caged Brute do offhandu."
+      }
+     ]
+    },
+    {
+     "loc": "The Prisoner's Gate",
+     "type": "F",
+     "do": "Waypoint na starcie.",
+     "hint": "Koniec głównej ścieżki to fałszywe wyjście. Prawdziwe przejście jest przy ścianie niedaleko startu."
+    },
+    {
+     "loc": "The Ship Graveyard",
+     "type": "F",
+     "do": "Waypoint. Zejdź do Ship Graveyard Cave.",
+     "hint": "Wejście do jaskini to dziura przy zatopionym statku w środkowej części."
+    },
+    {
+     "loc": "The Ship Graveyard Cave",
+     "type": "F",
+     "do": "Zabij Stranglecharm, weź Allflame. Wyjście w ścianie za nią."
+    },
+    {
+     "loc": "Fairgraves (Ship Graveyard)",
+     "type": "F",
+     "do": "Wychodzisz przed Fairgravesem, zabij go.",
+     "reward": "+1 skill point"
+    },
+    {
+     "loc": "The Cavern of Wrath",
+     "type": "F",
+     "do": "Waypoint, przejście do Cavern of Anger.",
+     "hint": "Wejście w ścianie Ship Graveyard (nie jaskinia).",
+     "build": [
+      {
+       "lvl": "12",
+       "t": "Absolution",
+       "d": "Quest The Siren's Cadence startuje tutaj: wróć do miasta i kup Absolution, Flesh i Bone Offering u Nessy. Absolution + Minion Damage + Added Lightning."
+      }
+     ]
+    },
+    {
+     "loc": "The Cavern of Anger",
+     "type": "F",
+     "do": "Na drugi koniec do Merveil's Lair."
+    },
+    {
+     "loc": "Merveil's Lair",
+     "type": "F",
+     "do": "Zabij Merveil (dużo zimna, unikaj cyklonów). Wyjście na północ do Aktu 2."
+    }
+   ]
+  },
+  {
+   "name": "Akt 2",
+   "lvl": "13-23",
+   "steps": [
+    {
+     "loc": "The Southern Forest",
+     "type": "F",
+     "do": "Liniowo na północ do miasta."
+    },
+    {
+     "loc": "The Forest Encampment",
+     "type": "M",
+     "do": "Yeena (gemy), Greust, Silk.",
+     "build": [
+      {
+       "lvl": "13",
+       "t": "Skitterbots",
+       "d": "Kup Summon Skitterbots od Yeeny. Clarity max lvl 5."
+      }
+     ]
+    },
+    {
+     "loc": "The Old Fields",
+     "type": "F",
+     "do": "Idź ścieżką. The Den pomiń.",
+     "build": [
+      {
+       "lvl": "~14",
+       "t": "Spectre",
+       "d": "Carnage Chieftain na wczesne spectre (jeśli masz Raise Spectre)."
+      }
+     ]
+    },
+    {
+     "loc": "The Crossroads",
+     "type": "F",
+     "do": "Waypoint w środku. Kolejność: NW Chamber of Sins, NE Broken Bridge, SE Fellshrine."
+    },
+    {
+     "loc": "The Chamber of Sins Level 1",
+     "type": "F",
+     "do": "Waypoint w środku, schody na Level 2."
+    },
+    {
+     "loc": "The Chamber of Sins Level 2",
+     "type": "F",
+     "do": "Trial, potem Fidelitas. Baleful Gem dla Heleny.",
+     "reward": "Trial 2/6, gemy lvl 16",
+     "hint": "Trial jest po przeciwnej stronie niż boss. Fidelitas na końcu długiej wąskiej ścieżki."
+    },
+    {
+     "loc": "The Broken Bridge",
+     "type": "F",
+     "do": "Bandyta Kraityn: zabij, weź Kraityn's Amulet.",
+     "hint": "Waypoint w połowie, Kraityn przy zepsutym moście.",
+     "build": [
+      {
+       "lvl": "~16",
+       "t": "Bandyci",
+       "d": "Kraityn i Oak: zabij. Alira: pomóż (resy)."
+      }
+     ]
+    },
+    {
+     "loc": "The Fellshrine Ruins",
+     "type": "F",
+     "do": "Trzymaj się ścieżki, boczne drzwi pomiń.",
+     "hint": "Za łukiem cmentarza skręć lekko na północ do drzwi Crypt."
+    },
+    {
+     "loc": "The Crypt Level 1",
+     "type": "B",
+     "do": "Trial of Ascendancy.",
+     "reward": "Trial 3/6"
+    },
+    {
+     "loc": "The Crypt Level 2",
+     "type": "F",
+     "do": "Zabij Archbishop Geofri, Golden Hand z ołtarza do miasta.",
+     "reward": "+1 skill point",
+     "hint": "Cel po drugiej stronie, żółty \"!\" na minimapie."
+    },
+    {
+     "loc": "The Riverways",
+     "type": "F",
+     "do": "Główną ścieżką do waypointa. Boczna ścieżka do Wetlands na później.",
+     "build": [
+      {
+       "lvl": "~17",
+       "t": "Linki",
+       "d": "Added Lightning na Faster Casting. Kup Minion Life (zombie), Desecrate (nisko), Controlled Destruction na 4-link."
+      }
+     ]
+    },
+    {
+     "loc": "The Western Forest",
+     "type": "F",
+     "do": "Zabij Captain Ateri, Thaumetic Emblem w ścianę. Alira: pomóż, weź amulet.",
+     "reward": "+1 skill point",
+     "hint": "Obóz Aliry poza ścieżką przy pochodni. Wejście do Weaver's Chambers przy dalekiej ścianie."
+    },
+    {
+     "loc": "The Weaver's Chambers",
+     "type": "F",
+     "do": "Do Weaver's Nest, zabij The Weaver.",
+     "reward": "Gemy lvl 18"
+    },
+    {
+     "loc": "The Wetlands",
+     "type": "F",
+     "do": "Zabij Oaka, weź amulet. 3 amulety oddaj w mieście (The Apex).",
+     "hint": "Obóz Oaka na północy. Wejście do Vaal Ruins w ścianie przy waypoincie."
+    },
+    {
+     "loc": "The Vaal Ruins",
+     "type": "F",
+     "do": "Kliknij Ancient Seal (fioletowa kula), wyjście do Northern Forest."
+    },
+    {
+     "loc": "The Northern Forest",
+     "type": "F",
+     "do": "Na północ do The Caverns. Dread Thicket tylko jeśli nie masz hideoutu."
+    },
+    {
+     "loc": "The Caverns",
+     "type": "F",
+     "do": "Drzwi otwierasz The Apex. Schody do Ancient Pyramid.",
+     "hint": "Dookoła dołem do waypointa i drzwi."
+    },
+    {
+     "loc": "The Ancient Pyramid",
+     "type": "F",
+     "do": "Schodami na górę, ołtarz w środku, Vaal Oversoul."
+    }
+   ]
+  },
+  {
+   "name": "Akt 3",
+   "lvl": "23-33",
+   "steps": [
+    {
+     "loc": "The City of Sarn",
+     "type": "F",
+     "do": "Zabij Guard Captaina i pogadaj z Clarissą, inaczej zablokujesz sobie dalszą część."
+    },
+    {
+     "loc": "Sarn Encampment",
+     "type": "M",
+     "do": "Clarissa, Hargan, Maramoa. Wejście do Slums w ścianie na NE.",
+     "build": [
+      {
+       "lvl": "23",
+       "t": "Purity of Elements",
+       "d": "Od Maramoi. Łata resy i chroni przed freeze/ignite/shock."
+      }
+     ]
+    },
+    {
+     "loc": "The Slums",
+     "type": "F",
+     "do": "Przejście do Crematorium. Zapamiętaj bramę do Sewers."
+    },
+    {
+     "loc": "The Crematorium",
+     "type": "F",
+     "do": "Trial, zabij Piety, Tolman's Bracelet do Clarissy po Sewer Keys.",
+     "reward": "Trial 4/6"
+    },
+    {
+     "loc": "The Sewers",
+     "type": "B",
+     "do": "Znajdź 3 popiersia (Victario's Secrets). Waypoint przy Undying Blockage.",
+     "reward": "+1 skill point",
+     "hint": "Wejście do Marketplace w ścianie na tylnym końcu."
+    },
+    {
+     "loc": "The Marketplace",
+     "type": "F",
+     "do": "Waypoint w alejce z posągami. Ornate Chest pomiń.",
+     "hint": "Na północ, potem górną ścianą na zachód do Battlefront."
+    },
+    {
+     "loc": "The Catacombs",
+     "type": "B",
+     "do": "Tylko po Trial of Ascendancy.",
+     "reward": "Trial 5/6",
+     "hint": "Wejście blisko waypointa Marketplace."
+    },
+    {
+     "loc": "The Battlefront",
+     "type": "F",
+     "do": "Waypoint w środku. Blackguard Chest na SW z Ribbon Spool.",
+     "hint": "Docks na zachód i północ, Solaris Temple na NE."
+    },
+    {
+     "loc": "The Docks",
+     "type": "F",
+     "do": "Supply Container z Thaumetic Sulphite."
+    },
+    {
+     "loc": "The Solaris Temple Level 2",
+     "type": "F",
+     "do": "Lady Dialla przy waypoincie: Infernal Talc. Wróć do Sewers spalić blokadę.",
+     "hint": "Trzymaj się dywanu."
+    },
+    {
+     "loc": "The Ebony Barracks",
+     "type": "F",
+     "do": "Zabij General Gravicius.",
+     "reward": "Gemy lvl 28",
+     "build": [
+      {
+       "lvl": "28",
+       "t": "Hideout i bench",
+       "d": "Zrób hideout, postaw crafting bench i craftuj resy na wolnych suffixach."
+      }
+     ]
+    },
+    {
+     "loc": "The Lunaris Temple Level 2",
+     "type": "B",
+     "do": "Zabij Piety, Tower Key. Skill book u Grigora.",
+     "reward": "+1 skill point",
+     "hint": "Długie mosty i schody. Przy wózkach idź na stronę z jednym wózkiem."
+    },
+    {
+     "loc": "The Imperial Gardens",
+     "type": "F",
+     "do": "Waypoint, Library na NW, Trial na NE.",
+     "reward": "Trial 6/6",
+     "hint": "Idź kamienną ścieżką do waypointa."
+    },
+    {
+     "loc": "The Library",
+     "type": "B",
+     "do": "Siosa, Loose Candle otwiera Archives. 4 Golden Pages.",
+     "reward": "Gemy lvl 31 + sklep z gemami",
+     "hint": "Strony w ślepych pokojach z żółtym \"!\".",
+     "build": [
+      {
+       "lvl": "31",
+       "t": "Library",
+       "d": "Kup Convocation, Feeding Frenzy, Physical to Lightning (zamiast Controlled Destruction na 4-linku)."
+      }
+     ]
+    },
+    {
+     "loc": "Labyrinth (Normal)",
+     "type": "B",
+     "do": "Wejście: zielona czaszka w mieście Aktu 3. Ulepsz flaszkę życia przed wejściem.",
+     "reward": "2 pkt Ascendancy",
+     "hint": "Gdy nie wiesz, idź w górę i w prawo. Pułapki zabijają najczęściej.",
+     "build": [
+      {
+       "lvl": "~33",
+       "t": "Ascendancy 1",
+       "d": "Necromancer: Commander of Darkness."
+      }
+     ]
+    },
+    {
+     "loc": "The Upper Sceptre of God",
+     "type": "F",
+     "do": "Na szczyt, zabij Dominusa.",
+     "hint": "Gdy krzyczy \"A Touch of God\", odsuń się. Wyjście do Aktu 4 po prawej stronie areny."
+    }
+   ]
+  },
+  {
+   "name": "Akt 4",
+   "lvl": "33-40",
+   "steps": [
+    {
+     "loc": "The Aqueduct",
+     "type": "F",
+     "do": "Dwa równoległe mosty, zmieniaj most gdy się zamyka.",
+     "hint": "Highgate na dalekim końcu lewego mostu."
+    },
+    {
+     "loc": "Highgate",
+     "type": "M",
+     "do": "Kira, Petarus i Vanja, Tasuni.",
+     "build": []
+    },
+    {
+     "loc": "The Dried Lake",
+     "type": "F",
+     "do": "Zabij Volla, Deshret's Banner na pieczęć w mieście.",
+     "reward": "Gemy lvl 34",
+     "hint": "Obóz Volla na południe i zachód.",
+     "build": [
+      {
+       "lvl": "34",
+       "t": "Summon Stone Golem",
+       "d": "Nagroda po Deshret's Seal."
+      }
+     ]
+    },
+    {
+     "loc": "The Mines Level 2",
+     "type": "B",
+     "do": "Kliknij Deshret's Spirit przy Hammerstormie.",
+     "reward": "+1 skill point",
+     "hint": "Idź torami do żółtego znacznika."
+    },
+    {
+     "loc": "The Crystal Veins",
+     "type": "F",
+     "do": "Waypoint i Lady Dialla. Stąd Kaom's Dream i Daresso's Dream."
+    },
+    {
+     "loc": "Kaom's Stronghold",
+     "type": "F",
+     "do": "Zabij Kaoma (Eye of Fury).",
+     "hint": "Kaom's Dream: w prawo, schody, w lewo, na północ. Stronghold: lewą ścianą na północ."
+    },
+    {
+     "loc": "The Grand Arena",
+     "type": "F",
+     "do": "Zabij Daresso (Eye of Desire).",
+     "hint": "Wyjścia z każdej areny zawsze na północnym końcu."
+    },
+    {
+     "loc": "The Belly of the Beast",
+     "type": "F",
+     "do": "Dwa poziomy, Piety. Zrób upgrady przed wejściem.",
+     "hint": "Na północ i w lewo."
+    },
+    {
+     "loc": "The Harvest",
+     "type": "F",
+     "do": "Zabij Shavronne, Doedre i Maligaro, organy dla Piety."
+    },
+    {
+     "loc": "The Black Core",
+     "type": "F",
+     "do": "Zabij Malachaia. Gem od Dialli, wyjście NE do The Ascent.",
+     "build": [
+      {
+       "lvl": "~40",
+       "t": "Spell Echo",
+       "d": "Nagroda albo Petarus i Vanja: Spell Echo zamiast Faster Casting."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akt 5",
+   "lvl": "40-45",
+   "steps": [
+    {
+     "loc": "The Ascent",
+     "type": "F",
+     "do": "Długi most na północ, Resonator, Oriath Portal."
+    },
+    {
+     "loc": "The Slave Pens",
+     "type": "F",
+     "do": "Zabij Overseer Krowa.",
+     "hint": "Trzymaj się prawej, do prawego dolnego rogu, potem na SW."
+    },
+    {
+     "loc": "The Control Blocks",
+     "type": "F",
+     "do": "Experimental Supplies (Miasmeter), zabij Casticusa.",
+     "reward": "+1 skill point",
+     "hint": "Przez dziury w płotach Frostblinkiem. Wyjście w górę i w lewo."
+    },
+    {
+     "loc": "Oriath Square",
+     "type": "F",
+     "do": "Waypoint, przez wschodni most do Templar Courts."
+    },
+    {
+     "loc": "The Templar Courts",
+     "type": "F",
+     "do": "Wschód, południe, SW, potem północ do Chamber of Innocence."
+    },
+    {
+     "loc": "The Chamber of Innocence",
+     "type": "F",
+     "do": "Pętla przeciwnie do wskazówek zegara, zabij Innocence."
+    },
+    {
+     "loc": "The Torched Courts",
+     "type": "F",
+     "do": "Odwrotną trasą do Ruined Square."
+    },
+    {
+     "loc": "The Ruined Square",
+     "type": "F",
+     "do": "Waypoint, Ossuary, Reliquary, Utula, Cathedral Rooftop.",
+     "hint": "Reliquary i Rooftop zwykle daleko od waypointa, w przeciwnym rogu."
+    },
+    {
+     "loc": "The Ossuary",
+     "type": "F",
+     "do": "Sign of Purity z grobowca."
+    },
+    {
+     "loc": "The Reliquary",
+     "type": "B",
+     "do": "3 przedmioty Kitava's Torments ze wszystkich rogów.",
+     "reward": "+1 skill point"
+    },
+    {
+     "loc": "The Cathedral Rooftop",
+     "type": "F",
+     "do": "Zabij Kitavę. Po nim resy -30%.",
+     "hint": "W lewo za wejściem, na północ, do najdalszego NW punktu.",
+     "build": [
+      {
+       "lvl": "45",
+       "t": "Resy",
+       "d": "Przed Kitavą miej ok. 30% nad cap na każdym żywiole."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akt 6",
+   "lvl": "45-50",
+   "steps": [
+    {
+     "loc": "The Twilight Strand",
+     "type": "B",
+     "do": "Zabij wszystkie potwory.",
+     "reward": "Lilly Roth sprzedaje wszystkie gemy",
+     "build": [
+      {
+       "lvl": "45",
+       "t": "Lilly Roth",
+       "d": "Kup brakujące gemy pod endgame, żeby się levelowały w offhandzie."
+      }
+     ]
+    },
+    {
+     "loc": "The Mud Flats",
+     "type": "F",
+     "do": "Zabij Dishonored Queen, Eye of Conquest.",
+     "hint": "Prosto na wschód, chatka przy północnej ścianie."
+    },
+    {
+     "loc": "The Karui Fortress",
+     "type": "F",
+     "do": "Zabij Tukohamę. Pogadaj z Sinem (Pantheon).",
+     "reward": "+1 skill point",
+     "hint": "Drzwi po wewnętrznej stronie okręgu."
+    },
+    {
+     "loc": "The Lower Prison",
+     "type": "B",
+     "do": "Trial of Ascendancy.",
+     "reward": "Trial (Lab 2)",
+     "hint": "Trial zwykle na południe od waypointa.",
+     "build": []
+    },
+    {
+     "loc": "Shavronne's Tower",
+     "type": "F",
+     "do": "4 piętra, zabij Brutusa i Shavronne.",
+     "hint": "Schody na 2. piętro blisko wejścia."
+    },
+    {
+     "loc": "Prisoner's Gate",
+     "type": "F",
+     "do": "Nessa na wschodzie, Valley of the Fire Drinker na północy."
+    },
+    {
+     "loc": "The Valley of the Fire Drinker",
+     "type": "F",
+     "do": "Zabij Abberatha.",
+     "reward": "+1 skill point"
+    },
+    {
+     "loc": "The Riverways",
+     "type": "F",
+     "do": "Boczna ścieżka do Wetlands (dwa bloki z prętami)."
+    },
+    {
+     "loc": "The Wetlands",
+     "type": "B",
+     "do": "Zabij Ryslathę, zniszcz jej 3 jaja.",
+     "reward": "+1 skill point",
+     "hint": "Spawning Ground zwykle przy północnej ścianie gór."
+    },
+    {
+     "loc": "The Southern Forest",
+     "type": "F",
+     "do": "Wyspy i mosty do wschodniego rogu."
+    },
+    {
+     "loc": "The Cavern of Anger",
+     "type": "F",
+     "do": "Black Flag w środkowym przejściu."
+    },
+    {
+     "loc": "The Beacon",
+     "type": "F",
+     "do": "Zapal latarnię, Weylam Roth.",
+     "hint": "Idź wzdłuż brzegu aż do skalistego wybrzeża i wąskiego mostu."
+    },
+    {
+     "loc": "The Brine King's Reef",
+     "type": "F",
+     "do": "Zabij Brine Kinga.",
+     "hint": "Trzymaj się krawędzi mapy."
+    }
+   ]
+  },
+  {
+   "name": "Akt 7",
+   "lvl": "50-55",
+   "steps": [
+    {
+     "loc": "The Broken Bridge",
+     "type": "F",
+     "do": "Przejście do Crossroads. Silver Locket pomiń."
+    },
+    {
+     "loc": "The Crypt",
+     "type": "B",
+     "do": "Trial, Maligaro's Map z pokoju z sarkofagiem.",
+     "reward": "Trial (Lab 2)",
+     "hint": "Mapa po drugiej stronie pokoju z sarkofagiem."
+    },
+    {
+     "loc": "Maligaro's Sanctum",
+     "type": "F",
+     "do": "Mapą z Chamber of Sins Level 1. Zabij Maligaro, Black Venom dla Silka.",
+     "hint": "W lewo przez wąski most, górną ścianą, drugi most, na północ."
+    },
+    {
+     "loc": "The Chamber of Sins Level 2",
+     "type": "B",
+     "do": "Trial, potem Secret Passage do The Den.",
+     "reward": "Trial (Lab 2)"
+    },
+    {
+     "loc": "The Ashen Fields",
+     "type": "F",
+     "do": "Zabij Greusta w Fortress Encampment (SW).",
+     "reward": "+1 skill point"
+    },
+    {
+     "loc": "The Dread Thicket",
+     "type": "F",
+     "do": "7 świetlików, zabij Gruthkul.",
+     "reward": "+1 skill point",
+     "hint": "Na północ i zachód od startu Northern Forest."
+    },
+    {
+     "loc": "The Causeway",
+     "type": "B",
+     "do": "Kishara's Lockbox tuż przed wyjściem.",
+     "reward": "+1 skill point"
+    },
+    {
+     "loc": "Labyrinth (Cruel)",
+     "type": "B",
+     "do": "Drugi Labirynt.",
+     "reward": "2 pkt Ascendancy",
+     "build": [
+      {
+       "lvl": "~55",
+       "t": "Ascendancy 2",
+       "d": "Mindless Aggression."
+      }
+     ]
+    },
+    {
+     "loc": "The Vaal City",
+     "type": "F",
+     "do": "Yeena otwiera Temple of Decay.",
+     "hint": "Na północ i zachód do górnej środkowej części."
+    },
+    {
+     "loc": "The Temple of Decay",
+     "type": "F",
+     "do": "Zabij Arakaali.",
+     "hint": "Na każdym piętrze schody w rogu naprzeciw startu."
+    }
+   ]
+  },
+  {
+   "name": "Akt 8",
+   "lvl": "55-60",
+   "steps": [
+    {
+     "loc": "The Sarn Ramparts",
+     "type": "F",
+     "do": "Wschód murem, schody w górę, zachód, schody w dół do miasta."
+    },
+    {
+     "loc": "Doedre's Cesspool",
+     "type": "F",
+     "do": "Zawór, zabij Doedre. Najpierw Quay."
+    },
+    {
+     "loc": "The Quay",
+     "type": "F",
+     "do": "Ankh of Eternity z Sealed Casket, potem Resurrection Site.",
+     "reward": "+1 skill point",
+     "hint": "Szkatuła zwykle wcześnie, za wąskim mostem. Resurrection Site i Grain Gate na przeciwnych odnogach."
+    },
+    {
+     "loc": "The Grain Gate",
+     "type": "F",
+     "do": "Zabij Gemling Legionnaires.",
+     "reward": "+1 skill point",
+     "hint": "W drugim dziedzińcu lekko na NW."
+    },
+    {
+     "loc": "The Imperial Fields",
+     "type": "F",
+     "do": "Do końca ścieżki i dalej do krawędzi: Solaris Temple."
+    },
+    {
+     "loc": "The Solaris Temple",
+     "type": "F",
+     "do": "Zabij Dawn, Sun Orb. Solaris Concourse pomiń."
+    },
+    {
+     "loc": "The Bath House",
+     "type": "B",
+     "do": "Pociągnij wszystkie dźwignie, Trial.",
+     "reward": "Trial (Lab 3)",
+     "hint": "Trial na północy."
+    },
+    {
+     "loc": "The High Gardens",
+     "type": "F",
+     "do": "Zabij Yugula.",
+     "reward": "+1 skill point"
+    },
+    {
+     "loc": "The Lunaris Temple",
+     "type": "F",
+     "do": "Zabij Dusk, Moon Orb.",
+     "hint": "Na Level 1 trzymaj się niebieskiego dywanu."
+    },
+    {
+     "loc": "The Harbour Bridge",
+     "type": "F",
+     "do": "Statue of the Sisters, zabij Solaris i Lunaris.",
+     "build": [
+      {
+       "lvl": "~60",
+       "t": "Pantheon",
+       "d": "Major: Lunaris."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akt 9",
+   "lvl": "60-64",
+   "steps": [
+    {
+     "loc": "The Blood Aqueduct",
+     "type": "F",
+     "do": "Jedną stroną jak najdalej, przy blokadzie przez most."
+    },
+    {
+     "loc": "The Descent",
+     "type": "F",
+     "do": "Na wschód i lekko na północ do Supply Hoist, 3 piętra."
+    },
+    {
+     "loc": "The Vastiri Desert",
+     "type": "F",
+     "do": "Storm-Weathered Chest, Bottled Storm od Petarusa, otwórz Oasis."
+    },
+    {
+     "loc": "The Oasis",
+     "type": "F",
+     "do": "Zabij Shakari. Gdy się zakopie, idź za nią powoli.",
+     "reward": "+1 skill point"
+    },
+    {
+     "loc": "The Foothills",
+     "type": "F",
+     "do": "Na północ do waypointa, Boiling Lake, Tunnel.",
+     "hint": "Tunnel zwykle w rogu naprzeciw Boiling Lake."
+    },
+    {
+     "loc": "The Boiling Lake",
+     "type": "F",
+     "do": "Zabij Basiliska, Basilisk Acid.",
+     "hint": "Najdalszy północny punkt, lekko na wschód."
+    },
+    {
+     "loc": "The Tunnel",
+     "type": "B",
+     "do": "Trial of Ascendancy.",
+     "reward": "Trial (Lab 3)",
+     "hint": "Trial z boku, zwykle blisko wejścia."
+    },
+    {
+     "loc": "The Refinery",
+     "type": "F",
+     "do": "Zabij General Adusa, Trarthan Powder. Ukryty pokój z recepturą.",
+     "hint": "Torami na zachód, potem na północ i zachód.",
+     "build": [
+      {
+       "lvl": "~62",
+       "t": "Trigger Wand",
+       "d": "Receptura z ukrytego pokoju. Wand z Trigger a Socketed Spell: Desecrate i Flesh Offering same się rzucają."
+      }
+     ]
+    },
+    {
+     "loc": "The Shrine of the Winds",
+     "type": "F",
+     "do": "Zabij Garukhan i Kirę.",
+     "reward": "+1 skill point"
+    },
+    {
+     "loc": "The Belly of the Beast",
+     "type": "F",
+     "do": "Do Rotting Core i Black Core, zabij Trinity.",
+     "hint": "W stronę górnego środka mapy."
+    }
+   ]
+  },
+  {
+   "name": "Akt 10",
+   "lvl": "64-68",
+   "steps": [
+    {
+     "loc": "The Cathedral Rooftop",
+     "type": "F",
+     "do": "Wyczyść Cathedral Apex, Plaguewing, pogadaj z Bannonem.",
+     "reward": "Flaszka do wyboru"
+    },
+    {
+     "loc": "The Ravaged Square",
+     "type": "F",
+     "do": "Hub: Control Blocks, Ossuary, Torched Courts. Reliquary pomiń."
+    },
+    {
+     "loc": "The Control Blocks",
+     "type": "F",
+     "do": "Zabij Vilentę.",
+     "reward": "+1 skill point"
+    },
+    {
+     "loc": "The Ossuary",
+     "type": "B",
+     "do": "Trial of Ascendancy (lekko na NW).",
+     "reward": "Trial (Lab 3)"
+    },
+    {
+     "loc": "Labyrinth (Merciless)",
+     "type": "B",
+     "do": "Trzeci Labirynt przed Kitavą. Weź Animate Weapon do Divine Font.",
+     "reward": "2 pkt Ascendancy",
+     "build": [
+      {
+       "lvl": "~66",
+       "t": "Ascendancy 3",
+       "d": "Mistress of Sacrifice. Przy Divine Font możesz wylosować Animate Weapon of Ranged Arms."
+      }
+     ]
+    },
+    {
+     "loc": "The Desecrated Chambers",
+     "type": "F",
+     "do": "Zabij Avariusa, Staff of Purity do Bannona."
+    },
+    {
+     "loc": "The Feeding Trough",
+     "type": "F",
+     "do": "Altar of Hunger: zabij Kitavę. Resy -60% razem.",
+     "hint": "Canals i Feeding Trough: na zachód i północ do czubka.",
+     "build": [
+      {
+       "lvl": "68",
+       "t": "Resy",
+       "d": "Przed walką ok. 30% nad cap na każdym żywiole."
+      }
+     ]
+    },
+    {
+     "loc": "Karui Shores",
+     "type": "F",
+     "do": "Lani daje 2 skill pointy, Kirac mapę.",
+     "reward": "+2 skill pointy",
+     "build": [
+      {
+       "lvl": "68+",
+       "t": "Zamiana na PrAW",
+       "d": "Ranged Arms + Bladefall of Trarthus. Pierwsze Gemcutter's Prismy na Ranged Arms. Flesh Offering na Bone Offering."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "gemRules": [
+  {
+   "t": "Levelowanie",
+   "d": "Gemy levelują się expem, gdy są w itemie. Gemy na później wkładaj do drugiego zestawu broni (offhand), też zbierają exp."
+  },
+  {
+   "t": "Vendorzy",
+   "d": "Akt 1 Nessa, Akt 2 Yeena, Akt 3 Clarissa i Siosa (Library), Akt 4 Petarus i Vanja, Akt 6 Lilly Roth. Gem pojawia się u vendora dopiero po queście, który go odblokowuje."
+  },
+  {
+   "t": "Nagrody i sklep",
+   "d": "Za quest wybierasz jeden gem za darmo, pozostałe z listy klasy kupujesz. Siosa sprzedaje też gemy innych klas z Aktów 1-3, a Lilly Roth od Aktu 6 prawie wszystkie gemy dla każdej klasy."
+  },
+  {
+   "t": "Kolory i linki",
+   "d": "Gem musi być w sockecie swojego koloru, a supporty w socketach połączonych z gemem. Kolory zmieniasz Chromatic Orbem albo na benchu."
+  },
+  {
+   "t": "Absolution",
+   "d": "Wymaga Str i Int (więcej Str), więc to czerwony gem."
+  },
+  {
+   "t": "Nie przesadzaj z levelami",
+   "d": "Clarity, Frostblink i Desecrate trzymaj nisko, wyższy level to więcej many / rezerwacji."
+  },
+  {
+   "t": "Quality",
+   "d": "Gemcutter's Prism daje quality. Na Animate Weapon of Ranged Arms każde 10% quality to +1 broń."
+  },
+  {
+   "t": "Transfigured",
+   "d": "Animate Weapon of Ranged Arms dostaniesz w Labiryncie (Divine Font) albo kupisz na trade."
+  }
+ ],
+ "gems": [
+  {
+   "name": "Akt 1",
+   "groups": [
+    {
+     "t": "Skille",
+     "items": [
+      {
+       "lvl": "1",
+       "t": "Fireball",
+       "d": "Start.",
+       "src": "Start Witch, też Nessa po Hillocku (Enemy at the Gate)"
+      },
+      {
+       "lvl": "2",
+       "t": "Rolling Magma",
+       "d": "Od Nessy, zamiast Fireballa.",
+       "src": "Nagroda lub Nessa po Hillocku (Enemy at the Gate)"
+      },
+      {
+       "lvl": "4",
+       "t": "Summon Raging Spirit",
+       "d": "Nagroda z Mud Flats.",
+       "src": "Nagroda lub Nessa po Mud Flats (Breaking Some Eggs)"
+      },
+      {
+       "lvl": "4",
+       "t": "Holy Flame Totem, Frostblink, Raise Zombie",
+       "d": "Kup, jeśli masz scrolle. Frostblink nisko.",
+       "src": "Frostblink: tylko nagroda po Mud Flats (Breaking Some Eggs). Holy Flame Totem: Nessa po Mud Flats (Breaking Some Eggs). Raise Zombie: nagroda lub Nessa po Hillocku (Enemy at the Gate)."
+      },
+      {
+       "lvl": "12",
+       "t": "Absolution",
+       "d": "Od tej pory główny skill. Wymaga Str i Int, czerwony socket.",
+       "src": "Kup u Nessy od Cavern of Wrath (The Siren's Cadence). Wymaga 12 lvl."
+      },
+      {
+       "lvl": "10",
+       "t": "Flesh Offering, Bone Offering",
+       "d": "Flesh Offering do użycia, Bone Offering w offhandzie do levelowania.",
+       "src": "Flesh Offering: nagroda lub Nessa, Bone Offering: Nessa, oba od Cavern of Wrath (The Siren's Cadence)."
+      },
+      {
+       "lvl": "10",
+       "t": "Vitality, Clarity",
+       "d": "Clarity za nagrodę (trzymaj nisko), Vitality kup.",
+       "src": "Clarity: nagroda po Lower Prison / Brutusie (The Caged Brute). Vitality: kup u Nessy po Lower Prison / Brutusie (The Caged Brute)."
+      }
+     ]
+    },
+    {
+     "t": "Supporty",
+     "items": [
+      {
+       "lvl": "~5",
+       "t": "Summon Phantasm",
+       "d": "Nagroda z Mud Flats.",
+       "src": "Nagroda lub Nessa po Hailrake (Mercy Mission)."
+      },
+      {
+       "lvl": "8",
+       "t": "Minion Damage + Melee Splash",
+       "d": "Z Summon Raging Spirit w itemie BBR.",
+       "src": "Minion Damage: nagroda lub Nessa po Lower Prison / Brutusie (The Caged Brute). Melee Splash: Nessa po Lower Prison / Brutusie (The Caged Brute)."
+      },
+      {
+       "lvl": "10",
+       "t": "Absolution + Minion Damage + Added Lightning",
+       "d": "Zamiast SRS.",
+       "src": "Added Lightning: nagroda lub Nessa po Lower Prison / Brutusie (The Caged Brute)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akt 2",
+   "groups": [
+    {
+     "t": "Skille",
+     "items": [
+      {
+       "lvl": "13",
+       "t": "Summon Skitterbots",
+       "d": "Od Yeeny.",
+       "src": "Yeena po dotarciu do Vaal Ruins (The Root of the Problem)."
+      },
+      {
+       "lvl": "~17",
+       "t": "Raise Zombie, Desecrate",
+       "d": "Zombie w gearze, Desecrate w zielonym sockecie, nisko.",
+       "src": "Desecrate: nagroda po Fidelitas (Intruders in Black) albo Yeena po dotarciu do Vaal Ruins (The Root of the Problem)."
+      }
+     ]
+    },
+    {
+     "t": "Supporty",
+     "items": [
+      {
+       "lvl": "~17",
+       "t": "Faster Casting",
+       "d": "Zamiast Added Lightning na Absolution.",
+       "src": "Nagroda lub Yeena po Weaver (Sharp and Cruel)."
+      },
+      {
+       "lvl": "~17",
+       "t": "Minion Life",
+       "d": "Na zombie.",
+       "src": "Yeena po Weaver (Sharp and Cruel)."
+      },
+      {
+       "lvl": "~17",
+       "t": "Controlled Destruction",
+       "d": "Kup na 4-link Absolution.",
+       "src": "Nagroda lub Yeena po Weaver (Sharp and Cruel)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akt 3",
+   "groups": [
+    {
+     "t": "Skille",
+     "items": [
+      {
+       "lvl": "23",
+       "t": "Purity of Elements",
+       "d": "Od Maramoi.",
+       "src": "Nagroda po Piety w Crematorium (Lost in Love)."
+      },
+      {
+       "lvl": "31",
+       "t": "Convocation",
+       "d": "Z Library. Przyciąga miniony.",
+       "src": "Siosa w Library po Lost in Love (Lost in Love)."
+      }
+     ]
+    },
+    {
+     "t": "Supporty",
+     "items": [
+      {
+       "lvl": "31",
+       "t": "Feeding Frenzy",
+       "d": "Z Library.",
+       "src": "Nagroda od Siosy albo Clarissa po Library (A Fixture of Fate)."
+      },
+      {
+       "lvl": "31",
+       "t": "Physical to Lightning",
+       "d": "Zamiast Controlled Destruction (4-link) albo Faster Casting (3-link).",
+       "src": "Witch nie dostaje go wcześniej: Siosa po Library (A Fixture of Fate) albo Lilly Roth (Akt 6)."
+      }
+     ]
+    },
+    {
+     "t": "4-link Absolution",
+     "items": [
+      {
+       "lvl": "31",
+       "t": "Absolution + Minion Damage + Feeding Frenzy + Physical to Lightning",
+       "d": "Faster Casting, gdy masz tylko 3 linki."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akt 4-5",
+   "groups": [
+    {
+     "t": "Supporty",
+     "items": [
+      {
+       "lvl": "~40",
+       "t": "Spell Echo",
+       "d": "Zamiast Faster Casting na Absolution.",
+       "src": "Nagroda lub Petarus i Vanja po Malachaiu (The Eternal Nightmare) (koniec Aktu 4)."
+      }
+     ]
+    },
+    {
+     "t": "Skille",
+     "items": [
+      {
+       "lvl": "34",
+       "t": "Summon Stone Golem",
+       "d": "Nagroda za Deshret's Seal w Akcie 4.",
+       "src": "Nagroda lub Petarus i Vanja po Deshret's Seal (Breaking the Seal)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akt 6-10",
+   "groups": [
+    {
+     "t": "Gemy pod PrAW: skąd brać wcześniej",
+     "items": [
+      {
+       "lvl": "~5",
+       "t": "Chance to Poison",
+       "d": "Weź za Hailrake i leveluj w offhandzie od Aktu 1.",
+       "src": "Nagroda po Hailrake (Mercy Mission)."
+      },
+      {
+       "lvl": "~8",
+       "t": "Void Manipulation, Unbound Ailments",
+       "d": "Też do offhandu.",
+       "src": "Nagroda lub Nessa po Lower Prison / Brutusie (The Caged Brute)."
+      },
+      {
+       "lvl": "~5",
+       "t": "Animate Weapon",
+       "d": "Kup i leveluj, potrzebny do Divine Font w Labiryncie (szansa na Ranged Arms).",
+       "src": "Nessa po Mud Flats (Breaking Some Eggs)."
+      },
+      {
+       "lvl": "28",
+       "t": "Bladefall",
+       "d": "Wersja zwykła, Bladefall of Trarthus jest z Mercenaries / trade.",
+       "src": "Clarissa po Gravicius (Sever the Right Hand)."
+      },
+      {
+       "lvl": "~40",
+       "t": "Greater Multiple Projectiles",
+       "d": "",
+       "src": "Nagroda lub Petarus i Vanja po Malachaiu (The Eternal Nightmare)."
+      },
+      {
+       "lvl": "31",
+       "t": "Pierce",
+       "d": "",
+       "src": "Witch: Siosa po Library (A Fixture of Fate) albo Lilly Roth."
+      },
+      {
+       "lvl": "45",
+       "t": "Added Chaos Damage",
+       "d": "",
+       "src": "Witch: dopiero Lilly Roth (Akt 6)."
+      },
+      {
+       "lvl": "28",
+       "t": "Raise Spectre",
+       "d": "Opcjonalnie na spectre.",
+       "src": "Nagroda lub Clarissa po Gravicius (Sever the Right Hand)."
+      }
+     ]
+    },
+    {
+     "t": "Na później",
+     "items": [
+      {
+       "lvl": "45",
+       "t": "Lilly Roth",
+       "d": "Kup gemy pod PrAW i leveluj je w offhandzie: Chance to Poison, Void Manipulation, Pierce lub Multiple Projectiles, Added Chaos Damage, Minion Damage, Unbound Ailments."
+      }
+     ]
+    },
+    {
+     "t": "Automatyzacja",
+     "items": [
+      {
+       "lvl": "~62",
+       "t": "Trigger Wand",
+       "d": "Receptura z Refinery (Akt 9): Desecrate + Flesh Offering w wandzie."
+      }
+     ]
+    },
+    {
+     "t": "Zamiana (po Kitavie)",
+     "items": [
+      {
+       "lvl": "68+",
+       "t": "6-link PrAW",
+       "d": "Animate Weapon of Ranged Arms + Greater Multiple Projectiles lub Pierce + Chance to Poison + Void Manipulation + Added Chaos Damage + Minion Damage / Unbound Ailments."
+      },
+      {
+       "lvl": "68+",
+       "t": "Bladefall of Trarthus",
+       "d": "Rzuca ostrza za Ciebie, na nie castujesz Ranged Arms."
+      },
+      {
+       "lvl": "68+",
+       "t": "Bone Offering",
+       "d": "Zamiast Flesh Offering na endgame."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prowadniki kampanii</title>
+<meta name="description" content="Prowadniki kampanii Path of Exile 1 i 2 pod konkretne buildy.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cpath d=%22M16 2l12 7v14l-12 7-12-7V9z%22 fill=%22%23c9a24f%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a shelf of quest books
+   IDEA the quest log's chapter list: each guide is a bound chapter with its progress seal
+   PICTURE the guide cards themselves, each with a progress band like a waypoint line
+   COLOUR stone #0f0d0b, gold #c8a46a, parchment ink #ece2cc, ice blue for PoE 2, ember for PoE 1
+   TYPE Cinzel + Alegreya Sans, same as the guides
+   LAYOUT bar, title + short intro, grid of cards (one column on phone) */
+:root{color-scheme:dark;--bg:#15120f;--panel:#1e1a15;--ink:#ece2cc;--mute:#a8997f;--gold:#d4ad5a;--line:#3a3127;--p1:#e08a4a;--p2:#8cc4ef}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.site{background:#0f0d0b;border-bottom:1px solid var(--line)}
+.site div{max-width:1100px;margin:0 auto;padding:10px max(4vw,16px);display:flex;gap:16px;align-items:center}
+.site a{color:#c8a46a;text-decoration:none;font:600 17px Cinzel,Georgia,serif}
+.head{max-width:1100px;margin:0 auto;padding:28px max(4vw,16px) 8px}
+h1{font:700 clamp(30px,5vw,46px)/1.05 Cinzel,Georgia,serif;color:var(--gold);margin:0;letter-spacing:-.01em}
+.head p{color:var(--mute);margin:8px 0 0;max-width:62ch}
+.grid{max-width:1100px;margin:0 auto;padding:20px max(4vw,16px) 56px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px}
+.card{display:flex;flex-direction:column;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;color:inherit;text-decoration:none;position:relative;overflow:hidden;transition:border-color .15s,transform .15s}
+.card:hover,.card:focus-visible{border-color:var(--gold);transform:translateY(-2px)}
+.card:focus-visible{outline:3px solid var(--p2);outline-offset:2px}
+.card::before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:var(--c)}
+.game{font:700 13px "Alegreya Sans",sans-serif;color:var(--c)}
+.card h2{font:700 22px/1.15 Cinzel,Georgia,serif;margin:0}
+.meta{color:var(--mute);font-size:15px}
+.note{font-size:15px;color:var(--ink);opacity:.85;margin:0}
+.bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin-top:auto}
+.bar i{display:block;height:100%;background:var(--gold);border-radius:99px}
+.pr{display:flex;justify-content:space-between;font-size:14px;color:var(--mute)}
+.empty{color:var(--mute)}
+</style>
+</head>
+<body>
+<nav class="site"><div><a href="../">PoE Crafting</a></div></nav>
+<header class="head">
+  <h1>Prowadniki kampanii</h1>
+  <p>Trasa lokacja po lokacji z checkpointami buildu i zakładką o gemach. Postęp zapisuje się w tej przeglądarce.</p>
+</header>
+<main class="grid" id="grid"><p class="empty">Ładowanie…</p></main>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+fetch('guides/index.json',{cache:'no-cache'}).then(r=>r.json()).then(list=>{
+  document.getElementById('grid').innerHTML=list.map(g=>{
+    let d=0;try{d=Object.keys(JSON.parse(localStorage.getItem('poeguide:'+g.id)||'{}').done||{}).length}catch(e){}
+    const p=Math.min(100,Math.round(d/(g.counted||g.steps)*100));
+    const c=/2/.test(g.game)?'var(--p2)':'var(--p1)';
+    return `<a class="card" style="--c:${c}" href="prowadnik.html?g=${encodeURIComponent(g.id)}">
+      <span class="game">${esc(g.game)}</span><h2>${esc(g.build)}</h2>
+      <span class="meta">${esc(g.patch)}, ${g.acts} ${g.acts>4?'aktów':'akty'}, ${g.steps} kroków</span>
+      <p class="note">${esc(g.note)}</p>
+      <div class="bar"><i style="width:${p}%"></i></div><div class="pr"><span>${p}% przejścia</span><span>aktualizacja ${esc(g.updated)}</span></div></a>`}).join('')||'<p class="empty">Brak prowadników.</p>';
+}).catch(()=>{document.getElementById('grid').innerHTML='<p class="empty">Nie udało się wczytać listy.</p>'});
+}
+</script>
+</body>
+</html>

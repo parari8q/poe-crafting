@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prowadnik kampanii</title>
+<meta name="description" content="Prowadnik kampanii Path of Exile pod build: trasa, checkpointy i gemy.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cpath d=%22M16 2l12 7v14l-12 7-12-7V9z%22 fill=%22%23c9a24f%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a checklist you keep open beside the game
+   IDEA the in-game quest log: dark stone panel, gold quest names, waypoint markers
+   PICTURE the act route itself as a vertical waypoint line, checked stops filled gold
+   COLOUR stone #15120f / parchment #f2ead9, gold #c9a24f, ice blue for build, moss green for rewards
+   TYPE Cinzel for names and titles + Alegreya Sans for text
+   LAYOUT title + progress, act tabs, route list; build panel beside on wide screens, under on phone */
+:root{color-scheme:light dark;--bg:light-dark(#f2ead9,#15120f);--panel:light-dark(#fffaf0,#1e1a15);--ink:light-dark(#24190e,#ece2cc);--mute:light-dark(#6e5f4a,#a8997f);--gold:light-dark(#8a6418,#d4ad5a);--line:light-dark(#dccfb4,#3a3127);--ice:light-dark(#1d5d8f,#8cc4ef);--icebg:light-dark(#e3eff8,#16232e);--moss:light-dark(#2f6b2a,#9ccc7a);--mossbg:light-dark(#e6f0dc,#1b2616);--warn:light-dark(#a5521b,#e79a5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.loc{font-family:Cinzel,Georgia,serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.site{background:#0f0d0b;border-bottom:1px solid #3a2f24}
+.site div{max-width:1240px;margin:0 auto;padding:10px max(4vw,16px);display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.site a{color:#c8a46a;text-decoration:none;font:600 15px Cinzel,Georgia,serif}
+.site a.brand{font-size:17px;margin-right:auto}
+.site a:hover{text-decoration:underline}
+.src{display:block;margin-top:3px;font-size:14px;color:var(--gold)}
+.src::before{content:"Skąd: ";font-weight:700}
+</style>
+<nav class="site"><div><a class="brand" href="../">PoE Crafting</a><a href="./">Wszystkie prowadniki</a></div></nav>
+<style>
+.top{padding:20px max(4vw,16px) 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 20px;align-items:end;max-width:1240px;margin:0 auto}
+h1{font-size:clamp(26px,4.4vw,40px);line-height:1.05;letter-spacing:-.01em;margin:0;color:var(--gold);text-wrap:balance}
+.sub{color:var(--mute);margin:4px 0 0;font-size:15px}
+.prog{display:flex;align-items:center;gap:12px}
+.ring{width:64px;height:64px}
+.pct{font:700 22px/1 Cinzel,serif}
+.pct small{display:block;font:400 13px "Alegreya Sans",sans-serif;color:var(--mute);margin-top:4px}
+.note{grid-column:1/-1;margin:0;font-size:14px;color:var(--warn)}
+</style>
+<header class="top">
+  <div><h1 id="title"></h1><p class="sub" id="sub"></p></div>
+  <div class="prog"><svg class="ring" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="none" stroke="var(--line)" stroke-width="7"/><circle id="arc" cx="32" cy="32" r="27" fill="none" stroke="var(--gold)" stroke-width="7" stroke-linecap="round" transform="rotate(-90 32 32)" stroke-dasharray="0 170"/></svg><div class="pct"><span id="pct">0%</span><small id="cnt"></small></div></div>
+  <p class="note" id="note"></p>
+</header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:8px max(4vw,16px);max-width:1240px;margin:0 auto;scrollbar-width:thin}
+.views{display:flex;gap:0;max-width:1240px;margin:0 auto;padding:10px max(4vw,16px) 0}
+.vw{flex:1 1 0;max-width:180px;border:1px solid var(--gold);background:none;color:var(--gold);padding:8px 14px;font:700 16px Cinzel,Georgia,serif;cursor:pointer;min-height:42px}
+.vw:first-child{border-radius:10px 0 0 10px}.vw:last-child{border-radius:0 10px 10px 0;border-left:0}
+.vw[aria-selected=true]{background:var(--gold);color:var(--bg)}
+.vw:focus-visible{outline:3px solid var(--ice);outline-offset:2px}
+.tab{flex:none;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:8px 14px;font:500 15px "Alegreya Sans",sans-serif;cursor:pointer;min-height:40px;white-space:nowrap}
+.tab[aria-selected=true]{background:var(--gold);border-color:var(--gold);color:var(--bg);font-weight:700}
+.tab .n{opacity:.75;font-size:13px;margin-left:6px}
+.tools{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:10px max(4vw,16px) 0;max-width:1240px;margin:0 auto;font-size:15px}
+.tools label{display:flex;gap:6px;align-items:center;cursor:pointer;min-height:36px}
+.tools input{width:18px;height:18px;accent-color:var(--gold)}
+.btn{border:1px solid var(--gold);background:none;color:var(--gold);border-radius:8px;padding:6px 12px;font:700 15px "Alegreya Sans",sans-serif;cursor:pointer;min-height:36px}
+.btn:hover{background:color-mix(in srgb,var(--gold) 14%,transparent)}
+.sync{margin-left:auto;color:var(--mute);font-size:13px}
+</style>
+<div class="bar">
+  <div class="views" role="tablist"><button class="vw" data-v="route" aria-selected="true">Trasa</button><button class="vw" data-v="gems" aria-selected="false">Gemy</button></div>
+  <nav class="tabs" id="tabs" role="tablist"></nav>
+</div>
+  <div class="tools" id="tools">
+    <label><input type="checkbox" id="fOpt"> Pokaż opcjonalne i „pomiń”</label>
+    <label><input type="checkbox" id="fBuild" checked> Checkpointy buildu</label>
+    <label><input type="checkbox" id="fHint" checked> Gdzie szukać</label>
+    <button class="btn" id="next">Następny krok</button>
+    <span class="sync" id="sync">Postęp zapisuje się w tej przeglądarce</span>
+  </div>
+
+<style>
+.wrap{max-width:1240px;margin:0 auto;padding:16px max(4vw,16px) 48px;display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;align-items:start}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}}
+.acthead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 10px}
+h2{font-size:24px;margin:0;line-height:1.1}
+.lvl{color:var(--mute);font-size:15px;white-space:nowrap}
+ol.route{list-style:none;margin:0;padding:0;position:relative}
+ol.route::before{content:"";position:absolute;left:21px;top:14px;bottom:14px;width:2px;background:var(--line)}
+.st{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 12px;padding:10px 0}
+.chk{position:relative;z-index:1;width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:var(--bg);cursor:pointer;display:grid;place-items:center;padding:0}
+.chk svg{width:22px;height:22px;opacity:0}
+.st.done .chk{background:var(--gold);border-color:var(--gold)}
+.st.done .chk svg{opacity:1}
+.st.done .body>*:not(.bld){opacity:.5}
+.st.cur .chk{box-shadow:0 0 0 4px color-mix(in srgb,var(--gold) 35%,transparent)}
+.chk:focus-visible,.tab:focus-visible,.btn:focus-visible{outline:3px solid var(--ice);outline-offset:2px}
+.head{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding-top:9px}
+.loc{font-size:17px;font-weight:700}
+.chip{font-size:13px;border-radius:6px;padding:1px 8px;white-space:nowrap}
+.t-F{display:none}
+.t-B{background:var(--mossbg);color:var(--moss);font-weight:700}
+.t-O{background:color-mix(in srgb,var(--warn) 16%,transparent);color:var(--warn)}
+.t-P{background:var(--line);color:var(--mute)}
+.t-M{background:var(--icebg);color:var(--ice)}
+.do{margin:2px 0 0}
+.rw{display:inline-block;margin-top:4px;font-weight:700;color:var(--moss);font-size:15px}
+.rw::before{content:"★ "}
+.bld{margin-top:8px;border-left:3px solid var(--ice);background:var(--icebg);border-radius:0 8px 8px 0;padding:6px 10px}
+.bld p{margin:2px 0;font-size:15px}
+.bld b{color:var(--ice)}
+.bld .lv{font:700 12px "Alegreya Sans",sans-serif;color:var(--bg);background:var(--ice);border-radius:4px;padding:0 6px;margin-right:6px;white-space:nowrap}
+.hideb .bld{display:none}
+.hint{margin:4px 0 0;font-size:15px;color:var(--mute)}
+.hint b{color:var(--gold);font-weight:700}
+.hideh .hint{display:none}
+.hnote{margin:-4px 0 10px;font-size:14px;color:var(--warn)}
+.rules{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:6px 16px 12px;margin-bottom:22px}
+.rules summary{font:700 18px Cinzel,serif;cursor:pointer;padding:8px 0;color:var(--gold)}
+.rules dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 24px;margin:0}
+@media(max-width:700px){.rules dl{grid-template-columns:minmax(0,1fr)}}
+.rules div{padding:6px 0;border-top:1px solid var(--line)}
+.rules dt{font-weight:700}
+.rules dd{margin:2px 0 0;font-size:15px;color:var(--mute)}
+.grp{margin:0 0 20px}
+.grp h3{font:700 17px Cinzel,serif;margin:0 0 6px;color:var(--ice)}
+.grp ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.grp li{display:grid;grid-template-columns:62px minmax(0,1fr);gap:2px 12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.grp .lv2{font:700 13px "Alegreya Sans",sans-serif;color:var(--ice);white-space:nowrap;padding-top:2px}
+.grp b{display:block}
+.grp span.d{font-size:15px;color:var(--mute)}
+.side{position:sticky;top:70px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+@media(max-width:900px){.side{position:static}}
+.side h3{font:700 18px Cinzel,serif;margin:0 0 8px;color:var(--ice)}
+.side dl{margin:0}
+.side dt{font-weight:700;margin-top:10px}
+.side dd{margin:2px 0 0;font-size:15px;color:var(--mute)}
+.side details{margin-top:14px;font-size:14px}
+.side a{color:var(--gold);overflow-wrap:anywhere}
+.side ul{padding-left:18px;margin:6px 0 0}
+.empty{color:var(--mute)}
+</style>
+<main class="wrap">
+  <section id="routeView"><div class="acthead"><h2 id="actName"></h2><span class="lvl" id="actLvl"></span></div><p class="hnote" id="hnote" hidden></p><ol class="route" id="route"></ol></section>
+  <section id="gemView" hidden><details class="rules" id="rulesBox" open><summary>Jak działają gemy</summary><dl id="rules"></dl></details><div class="acthead"><h2 id="gemName"></h2></div><div id="gemList"></div></section>
+  <aside class="side"><h3>Build</h3><dl id="glob"></dl><details><summary>Źródła</summary><ul id="src"></ul></details></aside>
+</main>
+
+<script>
+(async()=>{
+const gid=new URLSearchParams(location.search).get('g');
+let D;
+try{const r=await fetch('guides/'+encodeURIComponent(gid||'')+'.json',{cache:'no-cache'});if(!r.ok)throw 0;D=await r.json()}
+catch(e){document.getElementById('title').textContent='Nie znaleziono prowadnika';document.getElementById('sub').innerHTML='<a href="./" style="color:inherit">Wróć do listy</a>';return}
+document.title=D.build+' | prowadnik kampanii';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const TYPE={F:'Fabuła',B:'Bonus stały',O:'Opcjonalne',P:'Pomiń',M:'Miasto'};
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-');
+D.acts.forEach((a,i)=>a.steps.forEach(s=>s.key='a'+i+'-'+slug(s.loc)));
+const all=D.acts.flatMap(a=>a.steps);
+const LS='poeguide:'+D.id;
+let done={},act=0,gact=0,view='route',rulesOpen=true,db=null,docRef=null,saveT=null;
+try{const L=JSON.parse(localStorage.getItem(LS)||'{}');done=L.done||{};act=L.act||0;gact=L.gact||0;view=L.view||'route';rulesOpen=L.rulesOpen!==false}catch(e){}
+const $=id=>document.getElementById(id);
+$('title').textContent=D.build;
+$('sub').textContent=D.game+', patch '+D.patch;
+$('note').textContent=D.note||'';
+$('glob').innerHTML=D.buildGlobal.map(g=>`<dt>${esc(g.t)}</dt><dd>${esc(g.d)}</dd>`).join('');
+$('src').innerHTML=D.sources.map(([n,u])=>`<li>${/^https:\/\//.test(u)?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`:esc(n)}</li>`).join('');
+const showOpt=()=>$('fOpt').checked;
+const visible=s=>showOpt()||(s.type!=='O'&&s.type!=='P');
+const counted=all.filter(s=>s.type!=='O'&&s.type!=='P');
+function nextStep(){return counted.find(s=>!done[s.key])}
+function renderTabs(){
+  if(view==='gems'){$('tabs').innerHTML=(D.gems||[]).map((g,i)=>`<button class="tab" role="tab" data-i="${i}" aria-selected="${i===gact}">${esc(g.name)}</button>`).join('');return}
+  $('tabs').innerHTML=D.acts.map((a,i)=>{const c=a.steps.filter(s=>s.type!=='O'&&s.type!=='P');const d=c.filter(s=>done[s.key]).length;
+  return `<button class="tab" role="tab" data-i="${i}" aria-selected="${i===act}">${esc(a.name)}<span class="n">${d}/${c.length}</span></button>`}).join('');
+}
+function renderRoute(){
+  const a=D.acts[act],nx=nextStep();
+  $('actName').textContent=a.name;$('actLvl').textContent='poziom '+a.lvl;
+  const rows=a.steps.filter(visible).map(s=>`<li class="st${done[s.key]?' done':''}${nx&&nx.key===s.key?' cur':''}" id="s-${s.key}">
+    <button class="chk" data-k="${s.key}" aria-pressed="${!!done[s.key]}" aria-label="Zrobione: ${esc(s.loc)}"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="var(--bg)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <div class="body"><div class="head"><span class="loc">${esc(s.loc)}</span><span class="chip t-${s.type}">${TYPE[s.type]}</span></div>
+    <p class="do">${esc(s.do)}</p>${s.hint?`<p class="hint"><b>Gdzie:</b> ${esc(s.hint)}</p>`:''}${s.reward?`<span class="rw">${esc(s.reward)}</span>`:''}
+    ${(s.build||[]).map(b=>`<div class="bld"><p><span class="lv">lvl ${esc(b.lvl)}</span><b>${esc(b.t)}</b></p><p>${esc(b.d)}</p></div>`).join('')}</div></li>`);
+  $('route').innerHTML=rows.join('')||'<li class="empty">Brak kroków.</li>';
+  $('route').classList.toggle('hideb',!$('fBuild').checked);
+  $('route').classList.toggle('hideh',!$('fHint').checked);
+  $('hnote').hidden=!a.hintNote||!$('fHint').checked;$('hnote').textContent=a.hintNote||'';
+}
+function renderProg(){
+  const d=counted.filter(s=>done[s.key]).length,p=Math.round(d/counted.length*100);
+  $('pct').textContent=p+'%';$('cnt').textContent=d+' z '+counted.length+' kroków';
+  $('arc').setAttribute('stroke-dasharray',(p/100*169.6).toFixed(1)+' 170');
+}
+function renderGems(){
+  const g=(D.gems||[])[gact];if(!g)return;
+  $('gemName').textContent=g.name;
+  $('gemList').innerHTML=g.groups.map(x=>`<div class="grp"><h3>${esc(x.t)}</h3><ul>${x.items.map(i=>`<li><span class="lv2">${i.lvl?'lvl '+esc(i.lvl):''}</span><div><b>${esc(i.t)}</b><span class="d">${esc(i.d)}</span>${i.src?`<span class="src">${esc(i.src)}</span>`:''}</div></li>`).join('')}</ul></div>`).join('');
+}
+function render(){
+  document.querySelectorAll('.vw').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===view));
+  $('routeView').hidden=view!=='route';$('gemView').hidden=view!=='gems';$('tools').hidden=view!=='route';
+  renderTabs();renderProg();if(view==='route')renderRoute();else renderGems();
+}
+$('rulesBox').open=rulesOpen;$('rulesBox').addEventListener('toggle',()=>{rulesOpen=$('rulesBox').open;persist()});
+$('rules').innerHTML=(D.gemRules||[]).map(r=>`<div><dt>${esc(r.t)}</dt><dd>${esc(r.d)}</dd></div>`).join('');
+document.querySelector('.views').addEventListener('click',e=>{const b=e.target.closest('.vw');if(!b)return;view=b.dataset.v;persist();render();location.hash=view==='gems'?'gemy':'akt-'+(act+1)});
+function persist(){
+  try{localStorage.setItem(LS,JSON.stringify({done,act,gact,view,rulesOpen}))}catch(e){}
+  if(!docRef)return;clearTimeout(saveT);
+  saveT=setTimeout(()=>{docRef.set({done}).then(()=>{$('sync').textContent='Zsynchronizowane'}).catch(()=>{$('sync').textContent='Zapis lokalny'})},600);
+}
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;if(view==='gems'){gact=+b.dataset.i}else{act=+b.dataset.i;location.hash='akt-'+(act+1)}persist();render();scrollTo({top:0})});
+$('route').addEventListener('click',e=>{const b=e.target.closest('.chk');if(!b)return;const k=b.dataset.k;if(done[k])delete done[k];else done[k]=true;persist();render()});
+$('fOpt').addEventListener('change',renderRoute);
+$('fBuild').addEventListener('change',renderRoute);
+$('fHint').addEventListener('change',renderRoute);
+$('next').addEventListener('click',()=>{const n=nextStep();if(!n)return;view='route';act=D.acts.findIndex(a=>a.steps.includes(n));render();persist();const el=$('s-'+n.key);if(el)el.scrollIntoView({block:'center',behavior:'smooth'})});
+const h=/^#akt-(\d+)$/.exec(location.hash);if(h&&D.acts[h[1]-1]){act=h[1]-1;view='route'}
+if(location.hash==='#gemy')view='gems';
+if(!D.gems||!D.gems.length)document.querySelector('.views').hidden=true,view='route';
+if(gact>=(D.gems||[]).length)gact=0;
+if(act>=D.acts.length)act=0;
+render();
+
+})();
+</script>
+</body>
+</html>

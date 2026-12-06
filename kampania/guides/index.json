@@ -1,0 +1,24 @@
+[
+ {
+  "id": "poe1-praw-necro-330",
+  "game": "Path of Exile 1",
+  "build": "Poison Ranged Animate Weapons",
+  "patch": "3.30 Covens of Umbra",
+  "updated": "2026-12-06",
+  "acts": 10,
+  "steps": 125,
+  "note": "Necromancer. Kampanię przechodzisz Absolution, a na Animate Weapon of Ranged Arms przechodzisz po kampanii (Ranged Arms z Labiryntu albo z trade). Po Kitavie w ",
+  "counted": 125
+ },
+ {
+  "id": "poe2-iceshot-deadeye-05",
+  "game": "Path of Exile 2",
+  "build": "Ice Shot Deadeye",
+  "patch": "0.5.x (Akty 1-4 + Interludia)",
+  "updated": "2026-12-05",
+  "acts": 7,
+  "steps": 95,
+  "note": "11.12.2026 wchodzi 1.0: Interludia znikają, dochodzą Akty 5-6. Ice Shot dopiero od 31 lvl, do tego czasu Lightning Arrow + Lightning Rod.",
+  "counted": 91
+ }
+]

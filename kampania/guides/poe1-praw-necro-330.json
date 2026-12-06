@@ -1349,7 +1349,7 @@
   }
  ],
  "regex": {
-  "r": "\\w-\\w-\\w|ment sp|minio|o spel",
+  "r": "\\w-\\w-\\w|ment sp|minio|(l|o) spel",
   "parts": [
    [
     "\\w-\\w-\\w",
@@ -1361,13 +1361,13 @@
    ],
    [
     "minio",
-    "mody minionów, np. +1 to Level of Socketed Minion Gems"
+    "mody minionów, np. +1 to Level of all Minion Skill Gems"
    ],
    [
-    "o spel",
-    "Adds ... Damage to Spells (różdżki na Absolution)"
+    "(l|o) spel",
+    "+1 to Level of all Physical Spell Skill Gems i Adds ... Damage to Spells (różdżki na Absolution)"
    ]
   ],
-  "note": "Do kampanii, gdy grasz Absolution. Od 3.29 kolory socketów nie mają znaczenia, więc regex patrzy tylko na linki. Limit wyszukiwarki w PoE 1 to 250 znaków."
+  "note": "Do kampanii, gdy grasz Absolution. Od 3.29 kolory socketów nie mają znaczenia, więc regex patrzy tylko na linki. Sprawdzony na przykładowych itemach: nie łapie 2-linków, samego Spell Damage ani broni fizycznej."
  }
 }

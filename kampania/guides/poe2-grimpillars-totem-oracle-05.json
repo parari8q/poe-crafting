@@ -1064,22 +1064,18 @@
   }
  ],
  "regex": {
-  "r": "\\d+% i.+mov|^\\+.*l sp.*ls$|^\\+.*(al|d) sp.*ls$|^\\+.*ile skills$|spiri",
+  "r": "\\d+% i.+mov|^\\+.*(l|d) sp.*ls$|ile skills$|spiri",
   "parts": [
    [
     "\\d+% i.+mov",
     "Movement Speed (buty)"
    ],
    [
-    "^\\+.*l sp.*ls$",
-    "+# to Level of all Spell Skills"
+    "^\\+.*(l|d) sp.*ls$",
+    "+# to Level of all Spell / Physical / Elemental / Cold Spell Skills"
    ],
    [
-    "^\\+.*(al|d) sp.*ls$",
-    "+# to Level of all Physical / Elemental / Cold Spell Skills"
-   ],
-   [
-    "^\\+.*ile skills$",
+    "ile skills$",
     "+# to Level of all Projectile Skills"
    ],
    [
@@ -1087,6 +1083,6 @@
     "Spirit (sceptre pod totemy)"
    ]
   ],
-  "note": "Regex z poradnika Allie (Spell Totem Oracle), z dopisanym Cold Spell Skills pod Grim Pillars. Ma ponad 50 znaków; jeśli wyszukiwarka go utnie, usuń ostatnie części."
+  "note": "Na bazie regexu z poradnika Allie (Spell Totem Oracle), z Cold Spell pod Grim Pillars, skrócony do 48 znaków (mieści się w limicie 50). Nie łapie Fire/Lightning Spell, Minion ani Melee."
  }
 }

@@ -65,6 +65,9 @@ input,select,textarea{font:16px "Alegreya Sans",sans-serif;background:var(--bg);
 input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:0}
 .row{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
 .msg{font-size:14px;color:var(--gold)}
+.alt{text-align:right;font-size:14px}
+.alt button{background:none;border:0;color:var(--mute);font:inherit;text-decoration:underline;cursor:pointer;padding:0}
+.alt button:hover{color:var(--ink)}
 </style>
 </head>
 <body>
@@ -82,13 +85,15 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-of
   <p id="dlgIntro"></p>
   <div id="dlgFields"></div>
   <p class="msg" id="dlgMsg" hidden></p>
-  <div class="row"><button class="btn ghost" value="cancel" type="button" id="dlgCancel">Anuluj</button><button class="btn" id="dlgOk" type="submit">Wyślij do Claude</button></div>
+  <div class="row"><button class="btn ghost" value="cancel" type="button" id="dlgCancel">Anuluj</button><button class="btn" id="dlgOk" type="submit">Otwórz nasz czat</button></div>
+  <p class="alt" id="dlgAlt">albo <button type="button" id="dlgNew">wyślij w nowym czacie</button></p>
 </form></dialog>
 
 <script>
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CHAT='https://claude.ai/code/session_01SvBDpg1JFCYf5ufmkXVJ4A';
 const REPO='Repo: parari8q/poe-crafting, folder kampania/ (strona https://parari8q.github.io/poe-crafting/kampania/). Użyj skilla poe-campaign-guide.';
 const HK='poeguide:hidden';
 let list=[],filter='all',hidden=[];
@@ -117,19 +122,19 @@ function render(){
   if(hidden.length)html+=`<p class="hiddenNote">Ukryte do usunięcia: ${hidden.length}. <button id="unhide">Pokaż z powrotem</button></p>`;
   $('list').innerHTML=html;
 }
-function openClaude(text){
+function openClaude(text,where){
   // kopiowanie startuje i okno otwiera się od razu w tym samym kliknięciu, inaczej przeglądarka blokuje popup
   let cp;try{cp=navigator.clipboard.writeText(text)}catch(e){cp=Promise.reject(e)}
-  window.open('https://claude.ai/new?q='+encodeURIComponent(text),'_blank','noopener');
+  window.open(where==='new'?'https://claude.ai/new?q='+encodeURIComponent(text):CHAT,'_blank','noopener');
   return cp.then(()=>true,()=>false);
 }
 let current=null;
 function dialog(kind,g){
   current={kind,g};
-  const F=$('dlgFields');$('dlgMsg').hidden=true;$('dlgOk').className='btn';$('dlgOk').textContent='Wyślij do Claude';
+  const F=$('dlgFields');$('dlgMsg').hidden=true;$('dlgOk').className='btn';$('dlgOk').textContent='Otwórz nasz czat';$('dlgAlt').hidden=false;
   if(kind==='add'){
     $('dlgTitle').textContent='Dodaj build';
-    $('dlgIntro').textContent='Otworzę Claude z gotową prośbą. Claude zbierze trasę i build, przetestuje stronę i doda nową kartę.';
+    $('dlgIntro').textContent='Skopiuję gotową prośbę i otworzę nasz czat z Claude. Wklej ją tam (Ctrl+V), a Claude zbierze trasę i build i doda nową kartę.';
     F.innerHTML=`<label>Gra<select id="fGame"><option value="Path of Exile 1">Path of Exile 1</option><option value="Path of Exile 2">Path of Exile 2</option></select></label>
       <label>Link do buildu albo nazwa<input id="fLink" required placeholder="np. https://maxroll.gg/poe/build-guides/..."></label>
       <label>Uwagi (opcjonalnie)<textarea id="fNote" rows="3" placeholder="np. klasa, budżet, co ma być inaczej"></textarea></label>`;
@@ -141,13 +146,12 @@ function dialog(kind,g){
   }else{
     $('dlgTitle').textContent='Usuń: '+g.build;
     $('dlgIntro').textContent='Prowadnik zniknie z tej listy od razu u Ciebie, a Claude usunie go ze strony na stałe (plik z danymi i wpis na liście).';
-    F.innerHTML='';$('dlgOk').className='btn danger';$('dlgOk').textContent='Usuń i wyślij do Claude';
+    F.innerHTML='';$('dlgOk').className='btn danger';$('dlgOk').textContent='Usuń i otwórz nasz czat';
   }
   $('dlg').showModal();
   const first=F.querySelector('input,textarea');if(first)first.focus();
 }
-$('dlgForm').addEventListener('submit',async e=>{
-  e.preventDefault();
+async function send(where){
   const {kind,g}=current;let text='';
   if(kind==='add'){
     const link=$('fLink').value.trim();if(!link){$('fLink').focus();return}
@@ -159,11 +163,16 @@ $('dlgForm').addEventListener('submit',async e=>{
     text=`Usuń całkowicie prowadnik kampanii "${g.build}" (${g.game}, id: ${g.id}) z mojej strony: skasuj plik kampania/guides/${g.id}.json i jego wpis w kampania/guides/index.json.\n${REPO} Sprawdź, że lista na stronie dalej działa, i wypchnij na main.`;
     if(!hidden.includes(g.id))hidden.push(g.id);save();render();
   }
-  const copied=await openClaude(text);
+  const copied=await openClaude(text,where);
   $('dlgMsg').hidden=false;
-  $('dlgMsg').textContent='Claude otwarty z gotową prośbą.'+(copied?' Prośba jest też w schowku: jeśli pole w Claude jest puste, wklej ją albo wklej w tym czacie z Claude, w którym robiliśmy prowadniki.':'');
-  $('dlgOk').hidden=true;$('dlgCancel').textContent='Zamknij';
-});
+  $('dlgMsg').textContent=where==='new'
+    ?'Nowy czat z Claude otwarty z gotową prośbą.'+(copied?' Prośba jest też w schowku, gdyby pole było puste.':'')
+    :(copied?'Prośba jest w schowku. W otwartym czacie kliknij pole wiadomości i wklej (Ctrl+V, na telefonie przytrzymaj i Wklej).':'Nie udało się skopiować. Zaznacz i skopiuj prośbę poniżej, potem wklej ją w czacie.');
+  if(!copied&&where!=='new'){$('dlgMsg').insertAdjacentHTML('beforeend','<textarea rows="4" readonly style="margin-top:8px">'+esc(text)+'</textarea>')}
+  $('dlgOk').hidden=true;$('dlgAlt').hidden=true;$('dlgCancel').textContent='Zamknij';
+}
+$('dlgForm').addEventListener('submit',e=>{e.preventDefault();send('chat')});
+$('dlgNew').addEventListener('click',()=>send('new'));
 $('dlgCancel').addEventListener('click',()=>{$('dlg').close();$('dlgOk').hidden=false;$('dlgCancel').textContent='Anuluj'});
 $('dlg').addEventListener('close',()=>{$('dlgOk').hidden=false;$('dlgCancel').textContent='Anuluj'});
 $('addBtn').addEventListener('click',()=>dialog('add'));

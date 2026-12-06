@@ -1177,6 +1177,1429 @@
   ],
   "note": "Ułożony pod ten build (39 znaków), przetestowany na przykładowych modach. Nie łapie Cold/Fire Spell ani Melee."
  },
+ "gear": [
+  {
+   "t": "Kampania",
+   "acts": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "note": "Nie musisz mieć dokładnie tego. Najważniejszy jest kostur: Spell Damage, Gain % as Extra Lightning, Cast Speed. Na resztę Life + resy (75% fire/cold/lightning), buty z Movement Speed. Charmy pod Freeze i Shock.",
+   "slots": [
+    {
+     "slot": "Weapon 1",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Voltaic Staff",
+     "req": 46,
+     "runes": [],
+     "implicits": [
+      "Grants Skill: Level 12 Lightning Bolt"
+     ],
+     "mods": [
+      "Gain 42% of Damage as Extra Lightning Damage",
+      "133% increased Spell Damage",
+      "28% increased Cast Speed"
+     ]
+    },
+    {
+     "slot": "Amulet",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Stellar Amulet",
+     "req": 24,
+     "runes": [],
+     "implicits": [
+      "+6 to all Attributes"
+     ],
+     "mods": [
+      "+65 to maximum Life",
+      "+20 to Dexterity",
+      "+11% to all Elemental Resistances"
+     ]
+    },
+    {
+     "slot": "Helmet",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Archon Crown",
+     "req": 65,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "+69 to maximum Life",
+      "+25% to Fire Resistance",
+      "+25% to Lightning Resistance"
+     ]
+    },
+    {
+     "slot": "Body Armour",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Wolfskin Mantle",
+     "req": 65,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "+92 to maximum Life",
+      "+20 to Strength",
+      "+25% to Fire Resistance",
+      "+25% to Cold Resistance"
+     ]
+    },
+    {
+     "slot": "Gloves",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Bound Cuffs",
+     "req": 65,
+     "runes": [
+      "Greater Storm Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "+18% to Lightning Resistance",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+65 to maximum Life",
+      "+25% to Fire Resistance",
+      "+25% to Lightning Resistance"
+     ]
+    },
+    {
+     "slot": "Boots",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Faithful Leggings",
+     "req": 65,
+     "runes": [
+      "Greater Glacial Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "+18% to Cold Resistance",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "25% increased Movement Speed",
+      "+80 to maximum Life",
+      "+20 to Intelligence",
+      "+25% to Cold Resistance",
+      "+25% to Lightning Resistance"
+     ]
+    },
+    {
+     "slot": "Ring 1",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Amethyst Ring",
+     "req": 20,
+     "runes": [],
+     "implicits": [
+      "+10% to Chaos Resistance"
+     ],
+     "mods": [
+      "+59 to maximum Life",
+      "+25% to Fire Resistance",
+      "+25% to Lightning Resistance"
+     ]
+    },
+    {
+     "slot": "Ring 2",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Amethyst Ring",
+     "req": 20,
+     "runes": [],
+     "implicits": [
+      "+10% to Chaos Resistance"
+     ],
+     "mods": [
+      "+59 to maximum Life",
+      "+25 to Dexterity",
+      "+25% to Fire Resistance",
+      "+33% to Cold Resistance"
+     ]
+    },
+    {
+     "slot": "Charm 2",
+     "rarity": "Magic",
+     "name": "Thawing Charm",
+     "base": "Thawing Charm",
+     "req": 12,
+     "runes": [],
+     "implicits": [
+      "Used when you become Frozen"
+     ],
+     "mods": []
+    },
+    {
+     "slot": "Belt",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Utility Belt",
+     "req": 55,
+     "runes": [],
+     "implicits": [
+      "20% of Flask Recovery applied Instantly",
+      "Has 2 Charm Slots"
+     ],
+     "mods": [
+      "+69 to maximum Life",
+      "+30% to Cold Resistance",
+      "+15% to Chaos Resistance"
+     ]
+    },
+    {
+     "slot": "Charm 1",
+     "rarity": "Magic",
+     "name": "Grounding Charm",
+     "base": "Grounding Charm",
+     "req": 32,
+     "runes": [],
+     "implicits": [
+      "Used when you become Shocked"
+     ],
+     "mods": []
+    }
+   ]
+  },
+  {
+   "t": "Midgame",
+   "acts": [],
+   "note": "Reaping Staff z +Physical Spell Skills i Spell Physical Damage. Na drugi zestaw broni Galvanic Wand (+Lightning Spell) + Effigy of Cruelty, z niego rzucasz Thunderstorm.",
+   "slots": [
+    {
+     "slot": "Weapon 1",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Reaping Staff",
+     "req": 0,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "186% increased Spell Physical Damage",
+      "79% increased Critical Hit Chance for Spells",
+      "+4 to Level of all Physical Spell Skills",
+      [
+       "163% increased Spell Damage with Spells that cost Life",
+       "desecrated"
+      ],
+      [
+       "40% chance to gain Nature's Archon when your Plants Overgrow",
+       "crafted"
+      ]
+     ]
+    },
+    {
+     "slot": "Amulet",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Stellar Amulet",
+     "req": 24,
+     "runes": [],
+     "implicits": [
+      [
+       "Allocates Necromantic Ward",
+       "enchant"
+      ],
+      "+6 to all Attributes"
+     ],
+     "mods": [
+      "+100 to maximum Life",
+      "+25 to Dexterity",
+      "+34% to Cold Resistance",
+      "17% of Damage taken Recouped as Life"
+     ]
+    },
+    {
+     "slot": "Helmet",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Divine Crown",
+     "req": 75,
+     "runes": [
+      "Idol of Eeshta"
+     ],
+     "implicits": [
+      [
+       "15% increased Cost Efficiency",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: Meta Skills have 15% increased Reservation Efficiency",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+69 to maximum Life",
+      "+64 to maximum Mana",
+      "22% increased Critical Hit Chance",
+      "+35% to Cold Resistance",
+      "+20% to Chaos Resistance"
+     ]
+    },
+    {
+     "slot": "Body Armour",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Zenith Vestments",
+     "req": 73,
+     "runes": [
+      "Greater Desert Rune",
+      "Greater Iron Rune"
+     ],
+     "implicits": [
+      [
+       "18% increased Armour, Evasion and Energy Shield",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +40 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +40 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "+18% to Fire Resistance",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+92 to maximum Life",
+      "+46 to Spirit",
+      "+20 to Intelligence",
+      "+35% to Cold Resistance",
+      "30.7 Life Regeneration per second"
+     ]
+    },
+    {
+     "slot": "Gloves",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Gleaming Cuffs",
+     "req": 75,
+     "runes": [
+      "Greater Glacial Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "+18% to Cold Resistance",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+65 to maximum Life",
+      "+60 to maximum Mana",
+      "22% increased Critical Damage Bonus",
+      "+25% to Lightning Resistance",
+      "+20% to Chaos Resistance"
+     ]
+    },
+    {
+     "slot": "Boots",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Warlock Leggings",
+     "req": 75,
+     "runes": [
+      "Idol of Yeena"
+     ],
+     "implicits": [
+      [
+       "Bonded: Plants have a 25% chance to immediately Overgrow when they enter your Presence for the first time",
+       "enchant/rune"
+      ],
+      [
+       "30% increased Skill Effect Duration with Plant Skills",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "25% increased Movement Speed",
+      "+65 to maximum Life",
+      "+60 to maximum Mana",
+      "+40% to Fire Resistance",
+      "+30% to Lightning Resistance"
+     ]
+    },
+    {
+     "slot": "Ring 1",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Amethyst Ring",
+     "req": 20,
+     "runes": [],
+     "implicits": [
+      "+10% to Chaos Resistance"
+     ],
+     "mods": [
+      "+92 to maximum Life",
+      "+151 to maximum Mana",
+      "+35% to Fire Resistance",
+      "+33% to Lightning Resistance",
+      "58% increased Mana Regeneration Rate"
+     ]
+    },
+    {
+     "slot": "Ring 2",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Amethyst Ring",
+     "req": 20,
+     "runes": [],
+     "implicits": [
+      "+10% to Chaos Resistance"
+     ],
+     "mods": [
+      "+87 to maximum Life",
+      "+124 to maximum Mana",
+      "+12% to all Elemental Resistances",
+      "+35% to Lightning Resistance",
+      "13.5 Life Regeneration per second"
+     ]
+    },
+    {
+     "slot": "Weapon 1 Swap",
+     "rarity": "Rare",
+     "name": "Any Basetype",
+     "base": "Galvanic Wand",
+     "req": 0,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "Gain 21% of Damage as Extra Lightning Damage",
+      "64% increased Spell Damage",
+      "64% increased Lightning Damage",
+      "+3 to Level of all Lightning Spell Skills",
+      "23% increased Cast Speed"
+     ]
+    },
+    {
+     "slot": "Weapon 2 Swap",
+     "rarity": "Unique",
+     "name": "Effigy of Cruelty",
+     "base": "Antler Focus",
+     "req": 30,
+     "runes": [
+      "Greater Inspiration Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "18% increased Mana Regeneration Rate",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+23 to maximum Energy Shield",
+      "49% increased Spell Damage",
+      "+10 to Intelligence",
+      "+7% to Chaos Resistance",
+      "Critical Hits with Spells apply 3 Stacks of Critical Weakness"
+     ]
+    },
+    {
+     "slot": "Charm 2",
+     "rarity": "Unique",
+     "name": "For Utopia",
+     "base": "Stone Charm",
+     "req": 8,
+     "runes": [],
+     "implicits": [
+      "Used when you become Stunned"
+     ],
+     "mods": [
+      "Defend with 200% of Armour during effect"
+     ]
+    },
+    {
+     "slot": "Flask 1",
+     "rarity": "Magic",
+     "name": "Ultimate Life Flask",
+     "base": "Ultimate Life Flask",
+     "req": 60,
+     "runes": [],
+     "implicits": [],
+     "mods": []
+    },
+    {
+     "slot": "Belt",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Utility Belt",
+     "req": 55,
+     "runes": [],
+     "implicits": [
+      "20% of Flask Recovery applied Instantly",
+      "Has 2 Charm Slots"
+     ],
+     "mods": [
+      "+106 to Armour",
+      "+110 to maximum Life",
+      "+30 to Strength",
+      "+35% to Fire Resistance",
+      "+20% to Chaos Resistance"
+     ]
+    },
+    {
+     "slot": "Charm 3",
+     "rarity": "Unique",
+     "name": "Forsaken Bangle",
+     "base": "Amethyst Charm",
+     "req": 40,
+     "runes": [],
+     "implicits": [
+      "Used when you take Chaos damage from a Hit"
+     ],
+     "mods": [
+      "20% increased Duration",
+      "50% of Chaos damage you prevent when Hit Recouped as Life and Mana during effect"
+     ]
+    },
+    {
+     "slot": "Charm 1",
+     "rarity": "Magic",
+     "name": "Bright Thawing Charm of the Sylvan",
+     "base": "Bright Thawing Charm of the Sylvan",
+     "req": 12,
+     "runes": [],
+     "implicits": [
+      "Used when you become Frozen"
+     ],
+     "mods": [
+      "Gains 0.25 Charges per Second",
+      "Also grants 200 Guard"
+     ]
+    },
+    {
+     "slot": "Flask 2",
+     "rarity": "Magic",
+     "name": "Ultimate Mana Flask",
+     "base": "Ultimate Mana Flask",
+     "req": 60,
+     "runes": [],
+     "implicits": [],
+     "mods": []
+    }
+   ]
+  },
+  {
+   "t": "Endgame",
+   "acts": [],
+   "note": "Docelowy gear z PoB: kostur z wysokim +Physical Spell, runy na kryty, reszta pod Life, Manę i resy.",
+   "slots": [
+    {
+     "slot": "Weapon 1",
+     "rarity": "Rare",
+     "name": "Endgame Staff",
+     "base": "Reaping Staff",
+     "req": 50,
+     "runes": [
+      "Hedgewitch Assandra's Rune of Wisdom",
+      "Greater Iron Rune",
+      "Greater Vision Rune"
+     ],
+     "implicits": [
+      [
+       "30% increased Spell Damage",
+       "enchant/rune"
+      ],
+      [
+       "+1 to Level of all Spell Skills",
+       "enchant/rune"
+      ],
+      [
+       "24% increased Critical Hit Chance for Spells",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 25% increased Critical Damage Bonus",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: Archon recovery period expires 30% faster",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: Break Armour on Critical Hit with Spells equal to 12% of Physical Damage dealt",
+       "enchant/rune"
+      ],
+      "Grants Skill: Level 10 Reap"
+     ],
+     "mods": [
+      "201% increased Spell Physical Damage",
+      "85% increased Critical Hit Chance for Spells",
+      "+7 to Level of all Physical Spell Skills",
+      [
+       "163% increased Spell Damage with Spells that cost Life",
+       "desecrated"
+      ],
+      [
+       "40% chance to gain Nature's Archon when your Plants Overgrow",
+       "crafted"
+      ]
+     ]
+    },
+    {
+     "slot": "Amulet",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Gold Amulet",
+     "req": 35,
+     "runes": [],
+     "implicits": [
+      [
+       "Allocates Dominion",
+       "enchant"
+      ],
+      "20% increased Rarity of Items found"
+     ],
+     "mods": [
+      "+178 to maximum Life",
+      "+50 to Spirit",
+      "24% increased Critical Hit Chance",
+      "39.6 Life Regeneration per second",
+      "20% of Damage taken Recouped as Mana"
+     ]
+    },
+    {
+     "slot": "Helmet",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Cryptic Crown",
+     "req": 80,
+     "runes": [
+      "Idol of Eeshta",
+      "Greater Rebirth Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "Regenerate 0.45% of maximum Life per second",
+       "enchant/rune"
+      ],
+      [
+       "15% increased Cost Efficiency",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: Meta Skills have 15% increased Reservation Efficiency",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "36% increased Armour and Energy Shield",
+      "+168 to maximum Life",
+      "+101 to maximum Mana",
+      "+40% to Cold Resistance",
+      "20.5 Life Regeneration per second",
+      [
+       "10% increased Life Cost Efficiency",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Body Armour",
+     "rarity": "Rare",
+     "name": "Demon Wrap",
+     "base": "Conjurer Mantle",
+     "req": 70,
+     "runes": [
+      "Soul Core of Jiquani",
+      "Soul Core of Jiquani",
+      "Rabbit Idol"
+     ],
+     "implicits": [
+      [
+       "6% increased maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "12% increased Rarity of Items found",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 10% increased Quantity of Gold Dropped by Slain Enemies",
+       "enchant/rune"
+      ],
+      "+28 to Spirit"
+     ],
+     "mods": [
+      [
+       "+210 to maximum Life",
+       "fractured"
+      ],
+      "+133 to Armour",
+      "+44 to maximum Energy Shield",
+      "73% increased Armour and Energy Shield",
+      "+40% to Lightning Resistance",
+      "31.1 Life Regeneration per second",
+      [
+       "+16% to Cold and Chaos Resistances",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Gloves",
+     "rarity": "Rare",
+     "name": "Pain Claw",
+     "base": "Adherent Cuffs",
+     "req": 80,
+     "runes": [
+      "Tecrod's Gaze",
+      "Thane Grannell's Rune of Mastery"
+     ],
+     "implicits": [
+      [
+       "Bonded: 15% increased Duration of Elemental Ailments on Enemies",
+       "enchant/rune"
+      ],
+      [
+       "25% increased Life Cost Efficiency",
+       "enchant/rune"
+      ],
+      [
+       "30% increased Magnitude of Non-Damaging Ailments you inflict",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      [
+       "+24% to Chaos Resistance",
+       "fractured"
+      ],
+      "130% increased Armour and Energy Shield",
+      "+128 to maximum Life",
+      "60% increased effect of Socketed Items",
+      [
+       "12% increased Rarity of Items found",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Boots",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Cryptic Leggings",
+     "req": 80,
+     "runes": [
+      "Idol of Yeena"
+     ],
+     "implicits": [
+      [
+       "Bonded: Plants have a 25% chance to immediately Overgrow when they enter your Presence for the first time",
+       "enchant/rune"
+      ],
+      [
+       "30% increased Skill Effect Duration with Plant Skills",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "30% increased Movement Speed",
+      "87% increased Armour and Energy Shield",
+      "+101 to maximum Life",
+      "+30% to Fire Resistance",
+      "+111 to Stun Threshold"
+     ]
+    },
+    {
+     "slot": "Ring 1",
+     "rarity": "Rare",
+     "name": "Brood Hold",
+     "base": "Prismatic Ring",
+     "req": 35,
+     "runes": [],
+     "implicits": [
+      "+10% to all Elemental Resistances"
+     ],
+     "mods": [
+      "Adds 7 to 14 Physical Damage to Attacks",
+      "+106 to maximum Life",
+      "19% increased Rarity of Items found",
+      "+34% to Cold Resistance",
+      "+39% to Lightning Resistance",
+      [
+       "+19% to Fire and Chaos Resistances",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Ring 2",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Ruby Ring",
+     "req": 8,
+     "runes": [],
+     "implicits": [
+      "+30% to Fire Resistance"
+     ],
+     "mods": [
+      "+119 to maximum Life",
+      "+165 to maximum Mana",
+      "19% increased Rarity of Items found",
+      "+40% to Fire Resistance",
+      "+40% to Lightning Resistance",
+      [
+       "+16% to Cold and Chaos Resistances",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Weapon 1 Swap",
+     "rarity": "Rare",
+     "name": "Endgame wand",
+     "base": "Acrid Wand",
+     "req": 50,
+     "runes": [
+      "Perfect Storm Rune",
+      "Perfect Storm Rune",
+      "Perfect Storm Rune"
+     ],
+     "implicits": [
+      [
+       "Gain 36% of Damage as Extra Lightning Damage",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 90% increased Magnitude of Shock you inflict",
+       "enchant/rune"
+      ],
+      "Grants Skill: Level 10 Decompose"
+     ],
+     "mods": [
+      "Gain 25% of Damage as Extra Lightning Damage",
+      "102% increased Spell Damage",
+      "+4 to Level of all Lightning Spell Skills",
+      "31% increased Critical Spell Damage Bonus",
+      "28% increased Cast Speed"
+     ]
+    },
+    {
+     "slot": "Weapon 2 Swap",
+     "rarity": "Unique",
+     "name": "Effigy of Cruelty",
+     "base": "Antler Focus",
+     "req": 30,
+     "runes": [
+      "Greater Inspiration Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "18% increased Mana Regeneration Rate",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+23 to maximum Energy Shield",
+      "49% increased Spell Damage",
+      "+10 to Intelligence",
+      "+7% to Chaos Resistance",
+      "Critical Hits with Spells apply 3 Stacks of Critical Weakness"
+     ]
+    },
+    {
+     "slot": "Charm 2",
+     "rarity": "Unique",
+     "name": "Forsaken Bangle",
+     "base": "Amethyst Charm",
+     "req": 40,
+     "runes": [],
+     "implicits": [
+      "Used when you take Chaos damage from a Hit"
+     ],
+     "mods": [
+      "16% increased Duration",
+      "50% of Chaos damage you prevent when Hit Recouped as Life and Mana during effect"
+     ]
+    },
+    {
+     "slot": "Flask 1",
+     "rarity": "Magic",
+     "name": "Concentrated Ultimate Life Flask of the Sylvan",
+     "base": "Concentrated Ultimate Life Flask of the Sylvan",
+     "req": 60,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "Gains 0.25 Charges per Second",
+      "68% increased Amount Recovered"
+     ]
+    },
+    {
+     "slot": "Belt",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Utility Belt",
+     "req": 55,
+     "runes": [],
+     "implicits": [
+      "20% of Flask Recovery applied Instantly",
+      "Has 2 Charm Slots"
+     ],
+     "mods": [
+      "+239 to Armour",
+      "+141 to maximum Life",
+      "+102 to maximum Mana",
+      "+35% to Cold Resistance",
+      "26 Life Regeneration per second",
+      [
+       "25% reduced Ignite Duration on you",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Charm 3",
+     "rarity": "Magic",
+     "name": "Bright Thawing Charm of the Sylvan",
+     "base": "Bright Thawing Charm of the Sylvan",
+     "req": 12,
+     "runes": [],
+     "implicits": [
+      "Used when you become Frozen"
+     ],
+     "mods": [
+      "Gains 0.25 Charges per Second",
+      "Also grants 200 Guard"
+     ]
+    },
+    {
+     "slot": "Charm 1",
+     "rarity": "Unique",
+     "name": "For Utopia",
+     "base": "Stone Charm",
+     "req": 8,
+     "runes": [],
+     "implicits": [
+      "Used when you become Stunned"
+     ],
+     "mods": [
+      "Defend with 200% of Armour during effect"
+     ]
+    },
+    {
+     "slot": "Flask 2",
+     "rarity": "Magic",
+     "name": "Potent Ultimate Mana Flask of the Abundant",
+     "base": "Potent Ultimate Mana Flask of the Abundant",
+     "req": 60,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "75% increased Amount Recovered",
+      "61% increased Charges"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Endgame+",
+   "acts": [],
+   "note": "Wersja z najdroższymi przedmiotami (np. Atziri's Rule).",
+   "slots": [
+    {
+     "slot": "Weapon 1",
+     "rarity": "Rare",
+     "name": "Endgame+ Staff",
+     "base": "Reaping Staff",
+     "req": 50,
+     "runes": [
+      "Hedgewitch Assandra's Rune of Wisdom",
+      "Perfect Vision Rune",
+      "Perfect Vision Rune"
+     ],
+     "implicits": [
+      [
+       "+1 to Level of all Spell Skills",
+       "enchant/rune"
+      ],
+      [
+       "56% increased Critical Hit Chance for Spells",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 50% increased Critical Damage Bonus",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: Archon recovery period expires 30% faster",
+       "enchant/rune"
+      ],
+      "Grants Skill: Level 10 Reap"
+     ],
+     "mods": [
+      "72% increased Spell Damage",
+      "238% increased Spell Physical Damage",
+      "+69 to maximum Mana",
+      "100% increased Critical Hit Chance for Spells",
+      "+7 to Level of all Physical Spell Skills",
+      [
+       "163% increased Spell Damage with Spells that cost Life",
+       "desecrated"
+      ],
+      [
+       "40% chance to gain Nature's Archon when your Plants Overgrow",
+       "crafted"
+      ]
+     ]
+    },
+    {
+     "slot": "Amulet",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Gold Amulet",
+     "req": 35,
+     "runes": [],
+     "implicits": [
+      [
+       "Allocates Dominion",
+       "enchant"
+      ],
+      "20% increased Rarity of Items found"
+     ],
+     "mods": [
+      "+174 to maximum Life",
+      "9% increased maximum Life",
+      "+50 to Spirit",
+      "+3 to Level of all Spell Skills",
+      "35.6 Life Regeneration per second",
+      [
+       "23% of Damage taken Recouped as Life",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Helmet",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Cryptic Crown",
+     "req": 80,
+     "runes": [
+      "Idol of Eeshta",
+      "Greater Rebirth Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "Regenerate 0.45% of maximum Life per second",
+       "enchant/rune"
+      ],
+      [
+       "15% increased Cost Efficiency",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: Meta Skills have 15% increased Reservation Efficiency",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "36% increased Armour and Energy Shield",
+      "+168 to maximum Life",
+      "+101 to maximum Mana",
+      "+40% to Cold Resistance",
+      "20.5 Life Regeneration per second",
+      [
+       "10% increased Life Cost Efficiency",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Body Armour",
+     "rarity": "Rare",
+     "name": "Demon Wrap",
+     "base": "Conjurer Mantle",
+     "req": 70,
+     "runes": [
+      "Soul Core of Jiquani",
+      "Soul Core of Jiquani",
+      "Rabbit Idol"
+     ],
+     "implicits": [
+      [
+       "6% increased maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "12% increased Rarity of Items found",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 10% increased Quantity of Gold Dropped by Slain Enemies",
+       "enchant/rune"
+      ],
+      "+28 to Spirit"
+     ],
+     "mods": [
+      [
+       "+210 to maximum Life",
+       "fractured"
+      ],
+      "+133 to Armour",
+      "+44 to maximum Energy Shield",
+      "73% increased Armour and Energy Shield",
+      "+40% to Lightning Resistance",
+      "31.1 Life Regeneration per second",
+      [
+       "+16% to Cold and Chaos Resistances",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Gloves",
+     "rarity": "Rare",
+     "name": "Pain Claw",
+     "base": "Adherent Cuffs",
+     "req": 80,
+     "runes": [
+      "Tecrod's Gaze",
+      "Thane Grannell's Rune of Mastery"
+     ],
+     "implicits": [
+      [
+       "Bonded: 15% increased Duration of Elemental Ailments on Enemies",
+       "enchant/rune"
+      ],
+      [
+       "25% increased Life Cost Efficiency",
+       "enchant/rune"
+      ],
+      [
+       "30% increased Magnitude of Non-Damaging Ailments you inflict",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      [
+       "+24% to Chaos Resistance",
+       "fractured"
+      ],
+      "130% increased Armour and Energy Shield",
+      "+128 to maximum Life",
+      "60% increased effect of Socketed Items",
+      [
+       "12% increased Rarity of Items found",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Boots",
+     "rarity": "Rare",
+     "name": "Wrath March",
+     "base": "Cryptic Leggings",
+     "req": 80,
+     "runes": [
+      "Soul Core of Quipolatl",
+      "Idol of Yeena"
+     ],
+     "implicits": [
+      [
+       "15% reduced Slowing Potency of Debuffs on You",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: Plants have a 25% chance to immediately Overgrow when they enter your Presence for the first time",
+       "enchant/rune"
+      ],
+      [
+       "30% increased Skill Effect Duration with Plant Skills",
+       "enchant/rune"
+      ],
+      [
+       "3% increased Movement Speed",
+       "enchant"
+      ]
+     ],
+     "mods": [
+      [
+       "+36% to Fire Resistance",
+       "fractured"
+      ],
+      "35% increased Movement Speed",
+      "+94 to maximum Life",
+      "+99 to maximum Mana",
+      "60% increased effect of Socketed Items",
+      [
+       "17% reduced Slowing Potency of Debuffs on You",
+       "desecrated"
+      ],
+      "Corrupted"
+     ]
+    },
+    {
+     "slot": "Ring 1",
+     "rarity": "Rare",
+     "name": "Brood Hold",
+     "base": "Prismatic Ring",
+     "req": 35,
+     "runes": [],
+     "implicits": [
+      "+10% to all Elemental Resistances"
+     ],
+     "mods": [
+      "Adds 7 to 14 Physical Damage to Attacks",
+      "+106 to maximum Life",
+      "19% increased Rarity of Items found",
+      "+34% to Cold Resistance",
+      "+39% to Lightning Resistance",
+      [
+       "+19% to Fire and Chaos Resistances",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Ring 2",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Ruby Ring",
+     "req": 8,
+     "runes": [],
+     "implicits": [
+      "+30% to Fire Resistance"
+     ],
+     "mods": [
+      "+119 to maximum Life",
+      "+165 to maximum Mana",
+      "19% increased Rarity of Items found",
+      "+40% to Fire Resistance",
+      "+40% to Lightning Resistance",
+      [
+       "+16% to Cold and Chaos Resistances",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Weapon 1 Swap",
+     "rarity": "Rare",
+     "name": "Endgame wand",
+     "base": "Acrid Wand",
+     "req": 50,
+     "runes": [
+      "Perfect Storm Rune",
+      "Perfect Storm Rune",
+      "Perfect Storm Rune"
+     ],
+     "implicits": [
+      [
+       "Gain 36% of Damage as Extra Lightning Damage",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 90% increased Magnitude of Shock you inflict",
+       "enchant/rune"
+      ],
+      "Grants Skill: Level 10 Decompose"
+     ],
+     "mods": [
+      "Gain 25% of Damage as Extra Lightning Damage",
+      "102% increased Spell Damage",
+      "+4 to Level of all Lightning Spell Skills",
+      "31% increased Critical Spell Damage Bonus",
+      "28% increased Cast Speed"
+     ]
+    },
+    {
+     "slot": "Weapon 2 Swap",
+     "rarity": "Unique",
+     "name": "Effigy of Cruelty",
+     "base": "Antler Focus",
+     "req": 30,
+     "runes": [
+      "Greater Inspiration Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "18% increased Mana Regeneration Rate",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+23 to maximum Energy Shield",
+      "49% increased Spell Damage",
+      "+10 to Intelligence",
+      "+7% to Chaos Resistance",
+      "Critical Hits with Spells apply 3 Stacks of Critical Weakness"
+     ]
+    },
+    {
+     "slot": "Charm 2",
+     "rarity": "Unique",
+     "name": "The Fall of the Axe",
+     "base": "Silver Charm",
+     "req": 10,
+     "runes": [],
+     "implicits": [
+      "Used when you are affected by a Slow"
+     ],
+     "mods": [
+      "Grants Onslaught during effect"
+     ]
+    },
+    {
+     "slot": "Flask 1",
+     "rarity": "Magic",
+     "name": "Concentrated Ultimate Life Flask of the Sylvan",
+     "base": "Concentrated Ultimate Life Flask of the Sylvan",
+     "req": 60,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "Gains 0.25 Charges per Second",
+      "68% increased Amount Recovered"
+     ]
+    },
+    {
+     "slot": "Belt",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Utility Belt",
+     "req": 55,
+     "runes": [],
+     "implicits": [
+      "20% of Flask Recovery applied Instantly",
+      "Has 2 Charm Slots"
+     ],
+     "mods": [
+      "+239 to Armour",
+      "+141 to maximum Life",
+      "+102 to maximum Mana",
+      "+35% to Cold Resistance",
+      "26 Life Regeneration per second",
+      [
+       "25% reduced Ignite Duration on you",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Charm 3",
+     "rarity": "Magic",
+     "name": "Bright Thawing Charm of the Sylvan",
+     "base": "Bright Thawing Charm of the Sylvan",
+     "req": 12,
+     "runes": [],
+     "implicits": [
+      "Used when you become Frozen"
+     ],
+     "mods": [
+      "Gains 0.25 Charges per Second",
+      "Also grants 200 Guard"
+     ]
+    },
+    {
+     "slot": "Charm 1",
+     "rarity": "Unique",
+     "name": "For Utopia",
+     "base": "Stone Charm",
+     "req": 8,
+     "runes": [],
+     "implicits": [
+      "Used when you become Stunned"
+     ],
+     "mods": [
+      "Defend with 200% of Armour during effect"
+     ]
+    },
+    {
+     "slot": "Flask 2",
+     "rarity": "Magic",
+     "name": "Potent Ultimate Mana Flask of the Abundant",
+     "base": "Potent Ultimate Mana Flask of the Abundant",
+     "req": 60,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "75% increased Amount Recovered",
+      "61% increased Charges"
+     ]
+    }
+   ]
+  }
+ ],
  "tree": {
   "file": "poe2-0_5",
   "class": "Druid",

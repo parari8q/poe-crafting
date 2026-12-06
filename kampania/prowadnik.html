@@ -57,7 +57,7 @@ h1{font-size:clamp(26px,4.4vw,40px);line-height:1.05;letter-spacing:-.01em;margi
 .tabs{display:flex;gap:6px;overflow-x:auto;padding:8px max(4vw,16px);max-width:1240px;margin:0 auto;scrollbar-width:thin}
 .views{display:flex;gap:0;max-width:1240px;margin:0 auto;padding:10px max(4vw,16px) 0}
 .vw{flex:1 1 0;max-width:180px;border:1px solid var(--gold);background:none;color:var(--gold);padding:8px 14px;font:700 16px Cinzel,Georgia,serif;cursor:pointer;min-height:42px}
-.vw:first-child{border-radius:10px 0 0 10px}.vw+.vw{border-left:0}.vw:last-child{border-radius:0 10px 10px 0}.vw:has(+.vw[hidden]){border-radius:0 10px 10px 0}
+.vw:first-child{border-radius:10px 0 0 10px}.vw+.vw{border-left:0}.vw.last{border-radius:0 10px 10px 0}
 .vw[aria-selected=true]{background:var(--gold);color:var(--bg)}
 .vw:focus-visible{outline:3px solid var(--ice);outline-offset:2px}
 .tab{flex:none;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:8px 14px;font:500 15px "Alegreya Sans",sans-serif;cursor:pointer;min-height:40px;white-space:nowrap}
@@ -71,7 +71,7 @@ h1{font-size:clamp(26px,4.4vw,40px);line-height:1.05;letter-spacing:-.01em;margi
 .sync{margin-left:auto;color:var(--mute);font-size:13px}
 </style>
 <div class="bar">
-  <div class="views" role="tablist"><button class="vw" data-v="route" aria-selected="true">Trasa</button><button class="vw" data-v="gems" aria-selected="false">Gemy</button><button class="vw" data-v="tree" aria-selected="false" id="vwTree" hidden>Drzewko</button></div>
+  <div class="views" role="tablist"><button class="vw" data-v="route" aria-selected="true">Trasa</button><button class="vw" data-v="gems" aria-selected="false">Gemy</button><button class="vw" data-v="tree" aria-selected="false" id="vwTree" hidden>Drzewko</button><button class="vw" data-v="gear" aria-selected="false" id="vwGear" hidden>Ekwipunek</button></div>
   <nav class="tabs" id="tabs" role="tablist"></nav>
 </div>
   <div class="tools" id="tools">
@@ -192,6 +192,29 @@ ol.route::before{content:"";position:absolute;left:21px;top:14px;bottom:14px;wid
 .tchg li span{color:var(--mute)}
 .tchg li.rm b{text-decoration:line-through;color:var(--mute)}
 .tchg .tg{font:700 11px "Alegreya Sans",sans-serif;border-radius:4px;padding:0 5px;margin-left:6px;color:var(--bg);background:var(--ice);vertical-align:2px}
+.timer{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:0 0 16px}
+.tml{font:700 15px Cinzel,serif;color:var(--gold)}.tmn{font:700 22px ui-monospace,Consolas,monospace;min-width:4.5em}
+.tmc{color:var(--mute);font-size:14px}.tmc b{color:var(--ink)}
+.btn:disabled{opacity:.4;cursor:default}
+.tmt{width:100%;border-collapse:collapse;font-size:14px}.tmt th{text-align:left;color:var(--mute);font-weight:600}.tmt td,.tmt th{padding:3px 4px;border-bottom:1px solid var(--line)}
+.tmt tr.on td{color:var(--gold);font-weight:700}.tmt td.pb{color:var(--moss);font-weight:700}
+.tmr{font-size:13px;color:var(--mute);margin:8px 0}
+.gnote{margin:0 0 14px;color:var(--mute)}
+.gear{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.gi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.gi header{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mute)}.gs{font-weight:700;color:var(--ice)}
+.gi h4{margin:2px 0 0;font:700 16px Cinzel,Georgia,serif;color:#e8d37a}.r-unique h4{color:#c6782f}.r-magic h4{color:#8888ff}.r-normal h4{color:var(--ink)}
+.gb{margin:0;font-size:14px;color:var(--mute)}
+.gi ul{list-style:none;margin:6px 0 0;padding:0;font-size:14px}.gimp{border-bottom:1px solid var(--line);padding-bottom:4px!important;color:var(--mute)}
+.gmod li{color:light-dark(#2a4f8f,#9fb8f0)}.mt{font-size:12px;color:var(--warn)}
+.grun{margin:6px 0 0;font-size:13px;color:var(--moss)}.gsrc{font-size:13px;color:var(--mute);margin-top:14px}
+.tn{font:800 64px system-ui;fill:#111;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.tnb{fill:#f2e2a0;stroke:#111;stroke-width:6}
+.tord{list-style:none;margin:0;padding:0;border-top:1px solid var(--line);counter-reset:none}
+.tord li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:2px 10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
+.tord .nr{font:700 13px "Alegreya Sans",sans-serif;color:var(--ice);padding-top:2px}.tord .nr small{display:block;color:var(--mute);font-weight:400}
+.tord b{display:block}.tord span.d{color:var(--mute)}
+.tordn{font-size:13px;color:var(--mute);margin:4px 0 8px}
 .toff{font-size:14px;margin:10px 0 0}.toff a{color:var(--gold)}
 .tctl{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:0 0 6px}
 .tsw{display:flex;gap:8px;align-items:center;font-weight:700;cursor:pointer;min-height:40px}
@@ -222,11 +245,11 @@ ol.route::before{content:"";position:absolute;left:21px;top:14px;bottom:14px;wid
   <details><summary>Co łapie</summary><ul id="rxParts"></ul><p class="rn" id="rxNote"></p></details>
 </div></section>
 <main class="wrap">
-  <section id="routeView"><div class="acthead"><h2 id="actName"></h2><span class="lvl" id="actLvl"></span></div><button class="toTree" id="toTree" hidden></button><p class="hnote" id="hnote" hidden></p><ol class="route" id="route"></ol></section>
+  <section id="routeView"><div class="timer" id="timer"><span class="tml">Stoper</span><span id="tmAct"></span><span class="tmn" id="tmNow">0:00</span><button class="btn" id="tmGo">Start</button><button class="btn" id="tmNext">Akt ukończony</button><span class="tmc" id="tmCmp"></span><span class="tmc">razem <b id="tmTot">0:00</b></span></div><div class="acthead"><h2 id="actName"></h2><span class="lvl" id="actLvl"></span></div><button class="toTree" id="toTree" hidden></button><p class="hnote" id="hnote" hidden></p><ol class="route" id="route"></ol></section>
   <section id="gemView" hidden><details class="rules" id="rulesBox" open><summary>Jak działają gemy</summary><dl id="rules"></dl></details><div class="acthead"><h2 id="gemName"></h2></div><div id="gemList"></div></section>
   <section id="treeView" hidden>
     <div class="tvhead"><h2 id="tName"></h2><span class="tvsum" id="tSum"></span></div>
-    <div class="tctl"><label class="tsw"><input type="checkbox" id="tEdit"> Edytuj jak w PoB</label><span class="tfind"><input id="tFind" type="search" placeholder="Szukaj węzła lub statystyki" aria-label="Szukaj w drzewku"><span id="tFindN"></span><button class="btn" id="tFindGo" hidden>Pokaż</button></span></div>
+    <div class="tctl"><label class="tsw"><input type="checkbox" id="tOrd" checked> Kolejność punktów</label><label class="tsw"><input type="checkbox" id="tEdit"> Edytuj jak w PoB</label><span class="tfind"><input id="tFind" type="search" placeholder="Szukaj węzła lub statystyki" aria-label="Szukaj w drzewku"><span id="tFindN"></span><button class="btn" id="tFindGo" hidden>Pokaż</button></span></div>
     <p class="tpts"><span id="tPts"></span> <button class="btn" id="tReset" hidden>Przywróć wersję z PoB</button></p>
     <p class="tednote" id="tEdNote" hidden>To Twoja wersja tego etapu. Zapisuje się w tej przeglądarce.</p>
     <div class="tbox" id="tBox"><svg id="tSvg" role="img" aria-label="Drzewko pasywne"></svg><div class="tzoom"><button id="tIn" aria-label="Przybliż">+</button><button id="tOut" aria-label="Oddal">−</button><button class="fit" id="tFit" aria-label="Pokaż cały build">Cały</button></div></div>
@@ -237,7 +260,9 @@ ol.route::before{content:"";position:absolute;left:21px;top:14px;bottom:14px;wid
     <details class="tstats"><summary>Suma statystyk z drzewka <span id="tStatsN"></span></summary><ul id="tStats"></ul></details>
     <p class="toff" id="tOff"></p>
   </section>
-  <aside class="side"><h3>Build</h3><dl id="glob"></dl><details><summary>Źródła</summary><ul id="src"></ul></details></aside>
+  <section id="gearView" hidden><div class="acthead"><h2 id="gearName"></h2></div><p class="gnote" id="gearNote"></p><div class="gear" id="gearList"></div><p class="gsrc">Przedmioty z kodu Path of Building. Wartości modów to środek zakresu z PoB.</p></section>
+  <aside class="side"><h3>Build</h3><dl id="glob"></dl><details><summary>Źródła</summary><ul id="src"></ul></details>
+    <h3 style="margin-top:18px">Twoje czasy</h3><table class="tmt" id="tmTable"></table><p class="tmr" id="tmRuns"></p><p class="tmr">Czas aktu zamyka się sam, gdy odhaczysz jego ostatni krok (przy włączonym stoperze).</p><button class="btn" id="tmReset">Zacznij przejście od nowa</button></aside>
 </main>
 
 <script>
@@ -254,8 +279,8 @@ const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-');
 D.acts.forEach((a,i)=>a.steps.forEach(s=>s.key='a'+i+'-'+slug(s.loc)));
 const all=D.acts.flatMap(a=>a.steps);
 const LS='poeguide:'+D.id;
-let done={},act=0,gact=0,tact=0,view='route',rulesOpen=true,db=null,docRef=null,saveT=null;
-try{const L=JSON.parse(localStorage.getItem(LS)||'{}');done=L.done||{};act=L.act||0;gact=L.gact||0;tact=L.tact||0;view=L.view||'route';rulesOpen=L.rulesOpen!==false}catch(e){}
+let done={},act=0,gact=0,tact=0,rI=0,view='route',rulesOpen=true,db=null,docRef=null,saveT=null;
+try{const L=JSON.parse(localStorage.getItem(LS)||'{}');done=L.done||{};act=L.act||0;gact=L.gact||0;tact=L.tact||0;rI=L.rI||0;view=L.view||'route';rulesOpen=L.rulesOpen!==false}catch(e){}
 const $=id=>document.getElementById(id);
 $('title').textContent=D.build;
 $('sub').textContent=D.game+', patch '+D.patch;
@@ -267,6 +292,7 @@ const visible=s=>showOpt()||(s.type!=='O'&&s.type!=='P');
 const counted=all.filter(s=>s.type!=='O'&&s.type!=='P');
 function nextStep(){return counted.find(s=>!done[s.key])}
 function renderTabs(){
+  if(view==='gear'){$('tabs').innerHTML=D.gear.map((g,i)=>`<button class="tab" role="tab" data-i="${i}" aria-selected="${i===rI}">${esc(g.t)}</button>`).join('');return}
   if(view==='tree'){$('tabs').innerHTML=T.stages.map((g,i)=>`<button class="tab" role="tab" data-i="${i}" aria-selected="${i===tact}">${esc(g.t)}</button>`).join('');return}
   if(view==='gems'){$('tabs').innerHTML=(D.gems||[]).map((g,i)=>`<button class="tab" role="tab" data-i="${i}" aria-selected="${i===gact}">${esc(g.name)}</button>`).join('');return}
   $('tabs').innerHTML=D.acts.map((a,i)=>{const c=a.steps.filter(s=>s.type!=='O'&&s.type!=='P');const d=c.filter(s=>done[s.key]).length;
@@ -317,7 +343,7 @@ async function loadTree(){
   for(const e of TD.edges){const a=N[e[0]];if(a[5]){if(a[5]===T.asc)pa+=seg(e)}else pm+=seg(e);
     const x=String(e[0]),y=String(e[1]);(ADJ[x]=ADJ[x]||[]).push(y);(ADJ[y]=ADJ[y]||[]).push(x)}
   const dots=f=>Object.entries(N).filter(([id,n])=>f(n)).map(([id,n])=>`<circle class="n0${'NKJSA'.includes(n[2])||n[2]==='aN'?' k':''}" data-id="${id}" cx="${n[0]}" cy="${n[1]}" r="${RAD[n[2]]||26}"/>`).join('');
-  $('tSvg').innerHTML=`<path class="e0" d="${pm}"/><g>${dots(n=>!n[5])}</g><g id="tOver"></g><g id="tPrev"></g><g id="tFindG"></g>`;
+  $('tSvg').innerHTML=`<path class="e0" d="${pm}"/><g>${dots(n=>!n[5])}</g><g id="tOver"></g><g id="tNums"></g><g id="tPrev"></g><g id="tFindG"></g>`;
   $('tAsc').innerHTML=`<path class="e0" d="${pa}"/><g>${dots(n=>n[5]===T.asc)}</g><g id="tOverA"></g><g id="tPrevA"></g><g id="tFindA"></g>`;
   $('tAsc').setAttribute('viewBox',bbox(Object.values(N).filter(n=>n[5]===T.asc),160).join(' '));
   $('tAscH').textContent='Ascendancy: '+T.asc;
@@ -406,9 +432,19 @@ async function renderTree(){
   $('tLegEd').hidden=!ed;
   // lista zmian
   const big=id=>N[id]&&['N','K','J','aN'].includes(N[id][2]);
-  const add=[...cur].filter(id=>(tact===0||!prev.has(id))&&big(id)),rem=[...prev].filter(id=>!cur.has(id)&&big(id));
+  const rem=[...prev].filter(id=>!cur.has(id)&&big(id));
   const li=(id,c)=>{const n=N[id];return `<li class="${c}"><b>${esc(n[3])}<span class="tg">${n[2]==='aN'?'Ascendancy':TYP[n[2]]}</span></b><span>${esc(n[4].join(' · '))}</span></li>`};
-  $('tChg').innerHTML=(add.length?`<h3>${tact===0?'Najważniejsze węzły':'Nowe w tym etapie'}</h3><ul>${add.map(id=>li(id,'')).join('')}</ul>`:'')+(rem.length?`<h3 style="margin-top:14px">Zdejmujesz (respec)</h3><ul>${rem.map(id=>li(id,'rm')).join('')}</ul>`:'');
+  const pl=planOrder(cur,prev),lv=stageLevels(st),base=cnt(new Set([...prev].filter(x=>cur.has(x))));
+  const lvAt=i=>lv?Math.round(lv[0]+(lv[1]-lv[0])*(i+1)/Math.max(pl.main.length,1)):null;
+  const groups=[];pl.main.forEach((o,i)=>{const g=groups[groups.length-1];if(g&&g.goal===o.goal)g.to=i;else groups.push({goal:o.goal,from:i,to:i})});
+  const rng=(a,b)=>a===b?a:a+'–'+b;
+  const ordHtml=groups.map(g=>{const n=N[g.goal],l1=lvAt(g.from),l2=lvAt(g.to),k=g.to-g.from+1;
+    return `<li><span class="nr">${rng(g.from+1,g.to+1)}${l1?`<small>~lvl ${rng(l1,l2)}</small>`:''}</span><div><b>${esc(n[3])} <span class="tg">${TYP[n[2]]}</span></b><span class="d">${k>1?k+' pkt z dojściem · ':''}${esc(n[4].join(' · '))}</span></div></li>`}).join('');
+  const ascHtml=pl.asc.filter(o=>o.id===o.goal).map(o=>`<li><span class="nr">Asc.</span><div><b>${esc(N[o.id][3])}</b><span class="d">${esc(N[o.id][4].join(' · '))}</span></div></li>`).join('');
+  $('tChg').innerHTML=(ordHtml?`<h3>Kolejność punktów</h3><p class="tordn">Moja propozycja: zawsze najkrótsza droga do najbliższego notable z tego etapu. Kod PoB nie zapisuje kolejności autora${lv?', a poziomy są szacunkowe':''}.${base?` Zaczynasz od ${base} punktów z poprzedniego etapu.`:''}</p><ol class="tord">${ordHtml}</ol>`:'')
+    +(ascHtml?`<h3 style="margin-top:14px">Ascendancy w tym etapie</h3><ol class="tord">${ascHtml}</ol>`:'')
+    +(rem.length?`<h3 style="margin-top:14px">Zdejmujesz (respec)</h3><ul>${rem.map(id=>li(id,'rm')).join('')}</ul>`:'');
+  $('tNums').innerHTML=$('tOrd').checked?pl.main.map((o,i)=>{const n=N[o.id];return `<circle class="tnb" cx="${n[0]+52}" cy="${n[1]-52}" r="44"/><text class="tn" x="${n[0]+52}" y="${n[1]-50}">${i+1}</text>`}).join(''):'';
   const ss=statSum(cur,attr);
   $('tStats').innerHTML=ss.map(x=>`<li>${esc(x.t)}${x.c>1?`<span> ×${x.c}</span>`:''}</li>`).join('');$('tStatsN').textContent='('+ss.length+')';
   $('tOff').innerHTML=st.url&&!ed?`<a href="${esc(st.url)}" target="_blank" rel="noopener">Otwórz ten etap w oficjalnym drzewku</a>`:'';
@@ -451,31 +487,105 @@ if(T){
   $('tIn').addEventListener('click',()=>{const c=mid();zoomAt(1/1.5,c[0],c[1])});
   $('tOut').addEventListener('click',()=>{const c=mid();zoomAt(1.5,c[0],c[1])});
   $('tFit').addEventListener('click',()=>fitTo([...curSet()]));
+  $('tOrd').addEventListener('change',renderTree);
   $('tEdit').addEventListener('change',()=>{editOn=$('tEdit').checked;$('tBox').classList.toggle('edit',editOn);preview(null);if(sel)showNode(sel)});
   $('tReset').addEventListener('click',()=>{delete edits[tact];saveEd();renderTree()});
   $('tFind').addEventListener('input',()=>{findQ=$('tFind').value;doFind()});
   $('tFindGo').addEventListener('click',()=>fitTo(TD.found));
   $('tInfo').addEventListener('click',e=>{const b=e.target.closest('[data-at]');if(!b||!sel)return;const S=curSet(),a=Object.assign({},curAttr());a[sel]=b.dataset.at;setCur(S,a);renderTree()});
 }
+// ---- kolejność punktów ----
+function planOrder(cur,prev){
+  const N=TD.nodes,res={main:[],asc:[]};
+  for(const asc of [false,true]){
+    const root=asc?AROOT:ROOT;if(!root)continue;
+    const have=new Set([...prev].filter(x=>cur.has(x)&&N[x]&&!!N[x][5]===asc));have.add(root);
+    const rem=new Set([...cur].filter(x=>!have.has(x)&&N[x]&&!!N[x][5]===asc&&!'SA'.includes(N[x][2])));
+    const big=x=>['N','K','J','aN'].includes(N[x][2]),out=asc?res.asc:res.main;
+    while(rem.size){
+      const prv={},q=[];for(const h of have){prv[h]=null;q.push(h)}
+      let best=null;
+      for(let i=0;i<q.length;i++){const x=q[i];if(rem.has(x)&&big(x)){best=x;break}for(const y of ADJ[x]||[])if(!(y in prv)&&rem.has(y)){prv[y]=x;q.push(y)}}
+      if(!best)best=q.find(x=>rem.has(x))||[...rem].find(big)||[...rem][0];
+      const path=[];let c=best;while(c!=null&&!have.has(c)){path.push(c);c=prv[c]}
+      if(!path.length)path.push(best);
+      path.reverse();for(const x of path){have.add(x);rem.delete(x);out.push({id:x,goal:best})}
+    }
+  }
+  return res;
+}
+function stageLevels(st){
+  const acts=st.acts.map(i=>D.acts[i]).filter(Boolean);if(!acts.length)return null;
+  const a=String(acts[0].lvl).match(/\d+/g),b=String(acts[acts.length-1].lvl).match(/\d+/g);if(!a||!b)return null;
+  return [+a[0],+b[b.length-1]];
+}
+// ---- ekwipunek ----
+const SLOT={'Weapon 1':'Broń','Weapon 2':'Druga ręka','Weapon 1 Swap':'Broń (zestaw 2)','Weapon 2 Swap':'Druga ręka (zestaw 2)','Helmet':'Hełm','Body Armour':'Zbroja','Gloves':'Rękawice','Boots':'Buty','Amulet':'Amulet','Ring 1':'Pierścień 1','Ring 2':'Pierścień 2','Belt':'Pas','Charm 1':'Charm 1','Charm 2':'Charm 2','Charm 3':'Charm 3','Flask 1':'Flaszka życia','Flask 2':'Flaszka many'};
+const TAGPL={crafted:'craft',desecrated:'desecrated',rune:'runa',enchant:'enchant',fractured:'fractured',corrupted:'corrupted'};
+function renderGear(){
+  const g=(D.gear||[])[rI];if(!g)return;$('gearName').textContent=g.t;$('gearNote').textContent=g.note||'';
+  const mod=m=>Array.isArray(m)?`<li>${esc(m[0])} <span class="mt">${esc(m[1].split('/').map(t=>TAGPL[t]||t).filter((v,i,a)=>a.indexOf(v)===i).join(', '))}</span></li>`:`<li>${esc(m)}</li>`;
+  $('gearList').innerHTML=g.slots.map(s=>{const named=s.rarity==='Unique'||(s.name&&s.name!=='New Item'&&s.name!==s.base&&s.rarity!=='Rare');
+    return `<article class="gi r-${esc((s.rarity||'').toLowerCase())}"><header><span class="gs">${esc(SLOT[s.slot]||s.slot)}</span>${s.req?`<span class="gr">lvl ${s.req}</span>`:''}</header>
+    <h4>${esc(named?s.name:s.base)}</h4>${named&&s.base!==s.name?`<p class="gb">${esc(s.base)}</p>`:''}
+    ${s.implicits.length?`<ul class="gimp">${s.implicits.map(mod).join('')}</ul>`:''}<ul class="gmod">${s.mods.map(mod).join('')}</ul>
+    ${s.runes.length?`<p class="grun">Runy: ${esc(s.runes.join(', '))}</p>`:''}</article>`}).join('');
+}
+// ---- stoper ----
+let TM={cur:{act:0,splits:{},acc:0,t0:0,run:false},best:{},last:{},runs:[]};
+try{const x=JSON.parse(localStorage.getItem(LS+':timer')||'null');if(x)TM=Object.assign(TM,x)}catch(e){}
+const saveTM=()=>{try{localStorage.setItem(LS+':timer',JSON.stringify(TM))}catch(e){}};
+const fmt=ms=>{if(ms==null)return '–';const s=Math.floor(ms/1000),h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (h?h+':'+String(m).padStart(2,'0'):m)+':'+String(x).padStart(2,'0')};
+const tmNow=()=>TM.cur.acc+(TM.cur.run?Date.now()-TM.cur.t0:0);
+function tmTotal(){return Object.values(TM.cur.splits).reduce((a,b)=>a+b,0)+tmNow()}
+function tmFinishAct(){
+  const c=TM.cur,ms=tmNow();if(ms<1000)return;
+  c.splits[c.act]=ms;if(TM.best[c.act]==null||ms<TM.best[c.act])TM.best[c.act]=ms;
+  c.act++;c.acc=0;c.t0=Date.now();
+  if(c.act>=D.acts.length){const tot=Object.values(c.splits).reduce((a,b)=>a+b,0);TM.runs.unshift({date:new Date().toISOString().slice(0,10),total:tot,splits:c.splits});TM.runs=TM.runs.slice(0,10);TM.last=c.splits;
+    TM.cur={act:0,splits:{},acc:0,t0:0,run:false}}
+  saveTM();renderTimer();
+}
+function renderTimer(){
+  const c=TM.cur,a=D.acts[c.act];
+  $('tmAct').textContent=a?a.name:'';$('tmNow').textContent=fmt(tmNow());$('tmTot').textContent=fmt(tmTotal());
+  $('tmGo').textContent=c.run?'Pauza':(tmNow()>0||Object.keys(c.splits).length?'Wznów':'Start');
+  $('tmNext').disabled=!c.run&&tmNow()===0;
+  const b=TM.best[c.act],l=TM.last[c.act];$('tmCmp').textContent=(l!=null?'poprzednio '+fmt(l):'')+(b!=null?(l!=null?' · ':'')+'najlepszy '+fmt(b):'');
+  $('tmTable').innerHTML=`<tr><th>Akt</th><th>Teraz</th><th>Poprz.</th><th>Najlepszy</th></tr>`+D.acts.map((x,i)=>{const n=c.splits[i]!=null?c.splits[i]:(i===c.act&&tmNow()>0?tmNow():null);
+    const cls=c.splits[i]!=null&&TM.best[i]===c.splits[i]?' class="pb"':'';
+    return `<tr${i===c.act?' class="on"':''}><td>${esc(x.name)}</td><td${cls}>${fmt(n)}</td><td>${fmt(TM.last[i])}</td><td>${fmt(TM.best[i])}</td></tr>`}).join('');
+  $('tmRuns').innerHTML=TM.runs.length?'Ukończone przejścia: '+TM.runs.slice(0,5).map(r=>`${esc(r.date)} <b>${fmt(r.total)}</b>`).join(' · '):'';
+}
+$('tmGo').addEventListener('click',()=>{const c=TM.cur;if(c.run){c.acc+=Date.now()-c.t0;c.run=false}else{c.t0=Date.now();c.run=true}saveTM();renderTimer()});
+$('tmNext').addEventListener('click',tmFinishAct);
+$('tmReset').addEventListener('click',()=>{if(!confirmReset){confirmReset=true;$('tmReset').textContent='Na pewno? Kliknij jeszcze raz';setTimeout(()=>{confirmReset=false;$('tmReset').textContent='Zacznij przejście od nowa'},3000);return}
+  confirmReset=false;$('tmReset').textContent='Zacznij przejście od nowa';TM.cur={act:0,splits:{},acc:0,t0:0,run:false};saveTM();renderTimer()});
+let confirmReset=false;
+setInterval(()=>{if(TM.cur.run)renderTimer()},1000);
+function tmAuto(k){ // zaznaczenie ostatniego kroku aktu kończy jego czas
+  const c=TM.cur;if(!c.run||!done[k])return;const a=D.acts[c.act];if(!a||!a.steps.some(s=>s.key===k))return;
+  if(a.steps.filter(s=>s.type!=='O'&&s.type!=='P').every(s=>done[s.key]))tmFinishAct();
+}
 function render(){
   document.querySelectorAll('.vw').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===view));
-  $('routeView').hidden=view!=='route';$('gemView').hidden=view!=='gems';$('treeView').hidden=view!=='tree';$('tools').hidden=view!=='route';
-  renderTabs();renderProg();if(view==='route')renderRoute();else if(view==='gems')renderGems();else renderTree();
+  $('routeView').hidden=view!=='route';$('gemView').hidden=view!=='gems';$('treeView').hidden=view!=='tree';$('gearView').hidden=view!=='gear';$('tools').hidden=view!=='route';$('rxBox').hidden=view==='tree'||view==='gear'||!(D.regex&&D.regex.r);
+  renderTabs();renderProg();if(view==='route'){renderRoute();renderTimer()}else if(view==='gems')renderGems();else if(view==='gear')renderGear();else renderTree();
 }
 $('rulesBox').open=rulesOpen;$('rulesBox').addEventListener('toggle',()=>{rulesOpen=$('rulesBox').open;persist()});
 if(D.regex&&D.regex.r){$('rxBox').hidden=false;$('rxCode').textContent=D.regex.r;$('rxNote').textContent=(D.regex.note||'')+' Wklej w okno wyszukiwania u vendora (Ctrl+F).';
   $('rxParts').innerHTML=(D.regex.parts||[]).map(([a,b])=>`<li><code>${esc(a)}</code><span>${esc(b)}</span></li>`).join('');
   $('rxCopy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(D.regex.r);$('rxCopy').textContent='Skopiowane'}catch(e){const r=document.createRange();r.selectNodeContents($('rxCode'));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);$('rxCopy').textContent='Zaznaczone, Ctrl+C'}setTimeout(()=>$('rxCopy').textContent='Kopiuj',1800)});}
 $('rules').innerHTML=(D.gemRules||[]).map(r=>`<div><dt>${esc(r.t)}</dt><dd>${esc(r.d)}</dd></div>`).join('');
-document.querySelector('.views').addEventListener('click',e=>{const b=e.target.closest('.vw');if(!b)return;view=b.dataset.v;persist();render();if(view==='tree'){fitNext=true}location.hash=view==='gems'?'gemy':view==='tree'?'drzewko':'akt-'+(act+1)});
+document.querySelector('.views').addEventListener('click',e=>{const b=e.target.closest('.vw');if(!b)return;view=b.dataset.v;persist();render();if(view==='tree'){fitNext=true}location.hash=view==='gems'?'gemy':view==='tree'?'drzewko':view==='gear'?'ekwipunek':'akt-'+(act+1)});
 $('toTree').addEventListener('click',()=>{tact=+$('toTree').dataset.i;view='tree';fitNext=true;persist();render();location.hash='drzewko';scrollTo({top:0})});
 function persist(){
-  try{localStorage.setItem(LS,JSON.stringify({done,act,gact,tact,view,rulesOpen}))}catch(e){}
+  try{localStorage.setItem(LS,JSON.stringify({done,act,gact,tact,rI,view,rulesOpen}))}catch(e){}
   if(!docRef)return;clearTimeout(saveT);
   saveT=setTimeout(()=>{docRef.set({done}).then(()=>{$('sync').textContent='Zsynchronizowane'}).catch(()=>{$('sync').textContent='Zapis lokalny'})},600);
 }
-$('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;if(view==='tree'){tact=+b.dataset.i;fitNext=true}else if(view==='gems'){gact=+b.dataset.i}else{act=+b.dataset.i;location.hash='akt-'+(act+1)}persist();render();scrollTo({top:0})});
-$('route').addEventListener('click',e=>{const b=e.target.closest('.chk');if(!b)return;const k=b.dataset.k;if(done[k])delete done[k];else done[k]=true;persist();render()});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;if(view==='gear'){rI=+b.dataset.i}else if(view==='tree'){tact=+b.dataset.i;fitNext=true}else if(view==='gems'){gact=+b.dataset.i}else{act=+b.dataset.i;location.hash='akt-'+(act+1)}persist();render();scrollTo({top:0})});
+$('route').addEventListener('click',e=>{const b=e.target.closest('.chk');if(!b)return;const k=b.dataset.k;if(done[k])delete done[k];else done[k]=true;persist();tmAuto(k);render()});
 $('fOpt').addEventListener('change',renderRoute);
 $('fBuild').addEventListener('change',renderRoute);
 $('fHint').addEventListener('change',renderRoute);
@@ -485,6 +595,10 @@ if(location.hash==='#gemy')view='gems';
 if(location.hash==='#drzewko'&&T)view='tree';
 if(view==='tree'&&!T)view='route';
 if(T)$('vwTree').hidden=false;
+if(D.gear&&D.gear.length)$('vwGear').hidden=false;else if(view==='gear')view='route';
+if(location.hash==='#ekwipunek'&&D.gear&&D.gear.length)view='gear';
+if(rI>=(D.gear||[]).length)rI=0;
+{const v=[...document.querySelectorAll('.vw')].filter(b=>!b.hidden);v.forEach(b=>b.classList.remove('last'));if(v.length)v[v.length-1].classList.add('last')}
 if(tact>=(T?T.stages.length:0))tact=0;
 if((!D.gems||!D.gems.length)&&!T)document.querySelector('.views').hidden=true,view='route';
 if((!D.gems||!D.gems.length)){document.querySelector('.vw[data-v=gems]').hidden=true;if(view==='gems')view='route'}

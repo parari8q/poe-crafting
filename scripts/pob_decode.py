@@ -88,3 +88,67 @@ if __name__ == "__main__":
           f"specs={[ (s['title'], len(s['nodes'])) for s in data['specs'] ]} "
           f"skillSets={[ (s['title'], len(s['skills'])) for s in data['skillSets'] ]} "
           f"items={len(data['items'])} notes={len(data['notes'])} chars")
+
+
+META = ("Crafted:", "Prefix:", "Suffix:", "Quality:", "Sockets:", "Rune:", "LevelReq:", "Implicits:", "Unique ID:",
+        "Item Level:", "Selected Variant:", "Has Alt Variant", "Variant:", "League:", "Source:", "Catalyst", "Talisman Tier:",
+        "Corrupted", "Radius:", "Limited to:", "Requires", "Evasion:", "Armour:", "Energy Shield:", "Ward:", "Spirit:")
+
+
+def _roll(line):
+    m = re.search(r"\{range:([\d.]+)\}", line)
+    r = float(m.group(1)) if m else 0.5
+    tags = re.findall(r"\{(crafted|desecrated|enchant|rune|fractured|mutated|corrupted)\}", line)
+    line = re.sub(r"\{[^}]*\}", "", line)
+    def f(mm):
+        lo, hi = float(mm.group(1)), float(mm.group(2))
+        v = lo + (hi - lo) * r
+        return str(int(round(v))) if lo.is_integer() and hi.is_integer() else f"{v:.1f}"
+    line = re.sub(r"\((-?[\d.]+)-(-?[\d.]+)\)", f, line)
+    return line.strip(), tags
+
+
+def parse_item(text):
+    """PoB item text -> {rarity,name,base,req,sockets,runes,implicits,mods}"""
+    lines = [l.strip() for l in (text or "").strip().splitlines() if l.strip()]
+    out = {"rarity": "", "name": "", "base": "", "req": 0, "runes": [], "implicits": [], "mods": []}
+    if not lines:
+        return out
+    i = 0
+    if lines[0].startswith("Rarity:"):
+        out["rarity"] = lines[0].split(":", 1)[1].strip().title(); i = 1
+    out["name"] = lines[i] if i < len(lines) else ""
+    if out["rarity"] in ("Rare", "Unique") and i + 1 < len(lines) and not lines[i + 1].startswith(META):
+        out["base"] = lines[i + 1]; i += 2
+    else:
+        out["base"] = out["name"]; i += 1
+    nimp = 0
+    j = next((k for k in range(i, len(lines)) if lines[k].startswith("Implicits:")), None)
+    head = lines[i:j] if j is not None else []
+    for l in head:
+        if l.startswith("Rune:") and "None" not in l:
+            out["runes"].append(l.split(":", 1)[1].strip())
+        elif l.startswith("LevelReq:"):
+            out["req"] = int(re.sub(r"\D", "", l) or 0)
+    if j is not None:
+        nimp = int(re.sub(r"\D", "", lines[j]) or 0); i = j + 1
+    rest = lines[i:]
+    for k, l in enumerate(rest):
+        txt, tags = _roll(l)
+        if not txt:
+            continue
+        (out["implicits"] if k < nimp else out["mods"]).append([txt, "/".join(tags)] if tags else txt)
+    return out
+
+
+def item_sets(root):
+    it = root.find("Items")
+    if it is None:
+        return []
+    items = {i.get("id"): parse_item(i.text) for i in it.findall("Item")}
+    sets = []
+    for s in it.findall("ItemSet"):
+        slots = [{"slot": x.get("name"), **items.get(x.get("itemId"), {})} for x in s.findall("Slot")
+                 if x.get("itemId") not in (None, "0") and x.get("itemId") in items]
+        sets.append({"id": int(s.get("id") or 0), "title": re.sub(r"\^\w", "", s.get("title") or ""), "slots": slots})
+    return sets  # kolejność jak w PoB

@@ -70,6 +70,7 @@ input,select,textarea{font:16px "Alegreya Sans",sans-serif;background:var(--bg);
 input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:0}
 .row{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
 .msg{font-size:14px;color:var(--gold)}
+.hint{font-size:14px;color:var(--red);margin:-6px 0 0}
 .alt{text-align:right;font-size:14px}
 .alt button{background:none;border:0;color:var(--mute);font:inherit;text-decoration:underline;cursor:pointer;padding:0}
 .alt button:hover{color:var(--ink)}
@@ -148,17 +149,19 @@ function dialog(kind,g){
   const F=$('dlgFields');$('dlgMsg').hidden=true;$('dlgOk').className='btn';$('dlgOk').textContent='Otwórz nasz czat';$('dlgAlt').hidden=false;
   if(kind==='add'){
     $('dlgTitle').textContent='Dodaj build';
-    $('dlgIntro').textContent='Skopiuję gotową prośbę i otworzę nasz czat z Claude. Wklej ją tam (Ctrl+V), a Claude zbierze trasę i build i doda nową kartę.';
+    $('dlgIntro').textContent='Wklej kod PoB (najlepiej) albo link do poradnika. Skopiuję gotową prośbę i otworzę nasz czat z Claude: wklej ją tam (Ctrl+V).';
     F.innerHTML=`<label>Gra<select id="fGame"><option value="Path of Exile 1">Path of Exile 1</option><option value="Path of Exile 2">Path of Exile 2</option></select></label>
-      <label>Link do buildu albo nazwa<input id="fLink" required placeholder="np. https://maxroll.gg/poe/build-guides/..."></label>
-      <label>Drzewko (opcjonalnie)<textarea id="fTree" rows="3" placeholder="Najlepiej kod Path of Building: na Maxrollu Export → Path of Building, skopiuj i wklej tutaj. Może być też link."></textarea></label>
+      <label>Kod Path of Building<textarea id="fTree" rows="4" placeholder="Główne źródło: na Maxrollu Export → Path of Building, skopiuj kod i wklej tutaj. Z kodu biorę drzewko, gemy, przedmioty i notatki."></textarea></label>
+      <p class="hint" id="fTreeHint" hidden>To wygląda na link. Linków do pobb.in i Maxrolla Claude nie otworzy, wklej sam kod (długi ciąg znaków).</p>
+      <label>Link do poradnika (opcjonalnie)<input id="fLink" placeholder="np. https://maxroll.gg/poe2/build-guides/..."></label>
       <label>Komentarz (opcjonalnie)<textarea id="fNote" rows="3" placeholder="np. klasa, budżet, co ma być inaczej"></textarea></label>`;
     $('fGame').value=filter==='p2'?'Path of Exile 2':'Path of Exile 1';
   }else if(kind==='edit'){
     $('dlgTitle').textContent='Zmień: '+g.build;
     $('dlgIntro').textContent='Opisz, co zmienić. Claude poprawi ten prowadnik w miejscu, karta i postęp zostaną.';
     F.innerHTML=`<label>Co zmienić?<textarea id="fNote" rows="4" placeholder="np. zaktualizuj pod nowy patch, dodaj więcej wskazówek w Akcie 3, zmień regex"></textarea></label>
-      <label>Dodaj albo podmień drzewko (opcjonalnie)<textarea id="fTree" rows="3" placeholder="Najlepiej kod Path of Building: na Maxrollu Export → Path of Building, skopiuj i wklej tutaj. Może być też link."></textarea></label>`;
+      <label>Nowy kod Path of Building (opcjonalnie)<textarea id="fTree" rows="3" placeholder="Wklej kod PoB, żeby dodać albo podmienić drzewko, gemy i przedmioty."></textarea></label>
+      <p class="hint" id="fTreeHint" hidden>To wygląda na link. Linków do pobb.in i Maxrolla Claude nie otworzy, wklej sam kod (długi ciąg znaków).</p>`;
   }else{
     $('dlgTitle').textContent='Usuń: '+g.build;
     $('dlgIntro').textContent='Prowadnik zniknie z tej listy od razu u Ciebie, a Claude usunie go ze strony na stałe (plik z danymi i wpis na liście).';
@@ -166,17 +169,18 @@ function dialog(kind,g){
   }
   $('dlg').showModal();
   const first=F.querySelector('input,textarea');if(first)first.focus();
+  const ft=$('fTree');if(ft)ft.addEventListener('input',()=>{$('fTreeHint').hidden=!/^\s*https?:\/\//i.test(ft.value)});
 }
-const treeTxt=()=>{const t=($('fTree')&&$('fTree').value.trim())||'';return t?`\nDrzewko (kod PoB albo link): ${t}\nRozkoduj drzewko i dodaj je do prowadnika (zakładka Drzewko, etapy przypięte do aktów).`:''};
+const treeTxt=()=>{const t=($('fTree')&&$('fTree').value.trim())||'';return t?`\nKod Path of Building: ${t}\nRozkoduj kod i weź z niego wszystko o buildzie: drzewko (wszystkie etapy, zakładka Drzewko przypięta do aktów), zestawy gemów i linki, przedmioty, klasę/ascendancy i notatki autora. Trasę kampanii weź z danych o aktach.`:''};
 async function send(where){
   const {kind,g}=current;let text='';
   if(kind==='add'){
-    let link=$('fLink').value.trim();if(!link){$('fLink').focus();return}
-    const um=(link.match(/https?:\/\/\S+/g)||[]).map(u=>u.replace(/[.,;)"']+$/,'')).filter(u=>!u.includes('parari8q.github.io'));if(um.length&&link.length>um[0].length+5)link=um[0];
-    text=`Dodaj nowy prowadnik kampanii na moją stronę. Gra: ${$('fGame').value}. Build: ${link}.${$('fNote').value.trim()?' Komentarz: '+$('fNote').value.trim():''}${treeTxt()}\n${REPO} Zapisz dane w kampania/guides/, dopisz wpis w kampania/guides/index.json, przetestuj i wypchnij na main.`;
+    let link=$('fLink').value.trim();if(!link&&!$('fTree').value.trim()){$('fTree').focus();return}
+    const um=!link?[]:(link.match(/https?:\/\/\S+/g)||[]).map(u=>u.replace(/[.,;)"']+$/,'')).filter(u=>!u.includes('parari8q.github.io'));if(um.length&&link.length>um[0].length+5)link=um[0];
+    text=`Dodaj nowy prowadnik kampanii na moją stronę. Gra: ${$('fGame').value}. Build: ${link||'z kodu PoB'}.${$('fNote').value.trim()?' Komentarz: '+$('fNote').value.trim():''}${treeTxt()}\n${REPO} Zapisz dane w kampania/guides/, dopisz wpis w kampania/guides/index.json, przetestuj i wypchnij na main.`;
   }else if(kind==='edit'){
     const note=$('fNote').value.trim();if(!note&&!$('fTree').value.trim()){$('fNote').focus();return}
-    text=`Zmień prowadnik kampanii "${g.build}" (${g.game}, id: ${g.id}, plik kampania/guides/${g.id}.json). Co zmienić: ${note||'dodaj drzewko'}${treeTxt()}\n${REPO} Nadpisz ten sam plik (to samo id, żeby postęp został), zaktualizuj wpis w kampania/guides/index.json, przetestuj i wypchnij na main.`;
+    text=`Zmień prowadnik kampanii "${g.build}" (${g.game}, id: ${g.id}, plik kampania/guides/${g.id}.json). Co zmienić: ${note||'dodaj dane z kodu PoB'}${treeTxt()}\n${REPO} Nadpisz ten sam plik (to samo id, żeby postęp został), zaktualizuj wpis w kampania/guides/index.json, przetestuj i wypchnij na main.`;
   }else{
     text=`Usuń całkowicie prowadnik kampanii "${g.build}" (${g.game}, id: ${g.id}) z mojej strony: skasuj plik kampania/guides/${g.id}.json i jego wpis w kampania/guides/index.json.\n${REPO} Sprawdź, że lista na stronie dalej działa, i wypchnij na main.`;
     if(!hidden.includes(g.id))hidden.push(g.id);save();render();

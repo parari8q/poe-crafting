@@ -330,8 +330,8 @@ let TD=null,fitNext=true,sel=null,vb=null,ADJ=null,ROOT=null,AROOT=null,editOn=f
 let edits={};try{edits=JSON.parse(localStorage.getItem(LS+':tree')||'{}')}catch(e){}
 const saveEd=()=>{try{localStorage.setItem(LS+':tree',JSON.stringify(edits))}catch(e){}};
 const NS='http://www.w3.org/2000/svg';
-const RAD={n:26,T:26,N:44,K:62,J:42,S:70,A:56,a:30,aN:48};
-const TYP={n:'Mały węzeł',T:'Węzeł atrybutu',N:'Notable',K:'Keystone',J:'Gniazdo na jewel',S:'Start klasy',A:'Start ascendancy',a:'Ascendancy',aN:'Ascendancy notable'};
+const RAD={n:26,T:26,N:44,K:62,J:42,S:70,A:56,a:30,aN:48,O:30};
+const TYP={n:'Mały węzeł',T:'Węzeł atrybutu',N:'Notable',K:'Keystone',J:'Gniazdo na jewel',S:'Start klasy',A:'Start ascendancy',a:'Ascendancy',aN:'Ascendancy notable',O:'Wybór (darmowy)'};
 const ATTR={S:'Strength',D:'Dexterity',I:'Intelligence'};
 const PT='nNKJT',APT=['a','aN'];
 async function loadTree(){

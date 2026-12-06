@@ -1,6 +1,6 @@
 """Build compact PoE2 tree JSON from PathOfBuilding-PoE2 tree.json.
 out: {v, bounds, nodes:{id:[x,y,t,name,stats,asc|0]}, edges:[[a,b,r?,cx?,cy?,sweep?]], starts:{class:id}}
-t: n normal, N notable, K keystone, J jewel, S class start, A ascendancy start, a ascendancy, T attribute"""
+t: n normal, N notable, K keystone, J jewel, S class start, A ascendancy start, a ascendancy, O free choice option, T attribute"""
 import json, math, sys
 src, out, ver = sys.argv[1], sys.argv[2], sys.argv[3]
 t = json.load(open(src))
@@ -19,6 +19,7 @@ for k, v in t['nodes'].items():
     elif v.get('isAttribute'): ty = 'T'
     else: ty = 'n'
     if v.get('ascendancyName') and ty not in 'A': ty = 'a' if ty != 'N' else 'aN'
+    if v.get('isMultipleChoiceOption') or v.get('isFreeAllocate'): ty = 'O'
     name = v['name']
     if v.get('classesStart'): name = ' / '.join(v['classesStart'])
     nodes[int(k)] = [round(x), round(y), ty, name, v.get('stats', []), v.get('ascendancyName') or 0]

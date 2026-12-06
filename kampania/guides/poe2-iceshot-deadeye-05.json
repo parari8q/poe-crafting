@@ -3,12 +3,16 @@
  "game": "Path of Exile 2",
  "patch": "0.5.x (Akty 1-4 + Interludia)",
  "build": "Ice Shot Deadeye",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "note": "11.12.2026 wchodzi 1.0: Interludia znikają, dochodzą Akty 5-6. Ice Shot dopiero od 31 lvl, do tego czasu Lightning Arrow + Lightning Rod.",
  "buildGlobal": [
   {
    "t": "Ascendancy",
    "d": "1. Point Blank (Projectile Proximity Specialisation), 2. Endless Munitions, 3. Gathering Winds, 4. Mirage Deadeye (3 i 4 w endgame)."
+  },
+  {
+   "t": "Ascendancy w PoB (endgame)",
+   "d": "Kod PoB ma: Projectile Proximity Specialisation, Gathering Winds, Called Shots, Bullseye (bez Endless Munitions). Endgame: Ice Shot + Snipe + Freezing Salvo, Tornado Shot, Barrage, Rhoa Mount."
   },
   {
    "t": "Gear",
@@ -28,6 +32,10 @@
   }
  ],
  "sources": [
+  [
+   "Build endgame: kod PoB do Ice Shot Deadeye (Maxroll)",
+   "https://maxroll.gg/poe2/build-guides/ice-shot-deadeye-build-guide"
+  ],
   [
    "Akt 1 (GuyThatDies)",
    "https://mobalytics.gg/poe-2/guides/act-1-guide-guythatdies"
@@ -1222,6 +1230,66 @@
      ]
     }
    ]
+  },
+  {
+   "name": "Endgame (PoB)",
+   "groups": [
+    {
+     "t": "Setup z PoB",
+     "items": [
+      {
+       "lvl": "",
+       "t": "Ice Shot",
+       "d": "Elemental Armament II, Ricochet II, Ice Bite II, Stoicism II, Cold Attunement, Rakiata's Flow"
+      },
+      {
+       "lvl": "",
+       "t": "Snipe",
+       "d": "Window of Opportunity II, Elemental Armament II, Concentrated Area, Elemental Focus, Inexorable Critical I, Garukhan's Resolve"
+      },
+      {
+       "lvl": "",
+       "t": "Barrage",
+       "d": "Perpetual Charge, Cooldown Recovery II, Heightened Charges, Rapid Casting II"
+      },
+      {
+       "lvl": "",
+       "t": "Ice-Tipped Arrows",
+       "d": "Magnified Area II, Elemental Armament II, Short Fuse I, Blindside, Longshot II"
+      },
+      {
+       "lvl": "",
+       "t": "Tornado Shot",
+       "d": "Overabundance II, Prolonged Duration II, Durability, Blind II"
+      },
+      {
+       "lvl": "",
+       "t": "Wind Dancer",
+       "d": "Blind II, Pin II, Knockback"
+      },
+      {
+       "lvl": "",
+       "t": "Herald of Ice",
+       "d": "Cold Attunement, Longshot II, Elemental Armament II, Magnified Area II"
+      },
+      {
+       "lvl": "",
+       "t": "Rhoa Mount",
+       "d": "Loyalty, Meat Shield II, Elemental Army"
+      },
+      {
+       "lvl": "",
+       "t": "Called Shots",
+       "d": "Charged Mark, Freezing Mark, Sniper's Mark, Mark of Siphoning II, Charge Profusion II"
+      },
+      {
+       "lvl": "",
+       "t": "Freezing Salvo",
+       "d": "Elemental Armament II, Ice Bite II, Freeze, Cold Attunement"
+      }
+     ]
+    }
+   ]
   }
  ],
  "regex": {
@@ -1253,5 +1321,966 @@
    ]
   ],
   "note": "Regex z poradnika levelingu Fubguna. Mieści się w 50 znakach, więc działa nawet przy krótszym limicie wyszukiwarki."
- }
+ },
+ "tree": {
+  "file": "poe2-0_4",
+  "class": "Ranger",
+  "asc": "Deadeye",
+  "stages": [
+   {
+    "t": "Akt 1",
+    "acts": [
+     0
+    ],
+    "nodes": [
+     50459,
+     56651,
+     35234,
+     35660,
+     18548,
+     28992,
+     13783,
+     30695,
+     19808,
+     60505,
+     28050,
+     63888,
+     35901,
+     60735,
+     62464,
+     17854,
+     11825,
+     42794,
+     31433,
+     46990
+    ],
+    "attr": {
+     "11825": "S",
+     "60505": "S",
+     "35901": "S",
+     "28050": "S",
+     "63888": "S"
+    },
+    "url": "",
+    "auto": true
+   },
+   {
+    "t": "Akt 2",
+    "acts": [
+     1
+    ],
+    "nodes": [
+     50459,
+     56651,
+     35234,
+     35660,
+     18548,
+     28992,
+     13783,
+     30695,
+     19808,
+     60505,
+     28050,
+     63888,
+     35901,
+     60735,
+     62464,
+     17854,
+     11825,
+     42794,
+     31433,
+     47374,
+     18049,
+     5802,
+     54984,
+     36576,
+     25055,
+     41580,
+     34015,
+     23253,
+     65161,
+     3170,
+     22811,
+     24287,
+     5305,
+     3431,
+     43082,
+     24786,
+     30657,
+     46990,
+     61461,
+     42416,
+     41875
+    ],
+    "attr": {
+     "11825": "S",
+     "60505": "S",
+     "35901": "S",
+     "34015": "S",
+     "24287": "S",
+     "24786": "S",
+     "28050": "S",
+     "30657": "S",
+     "54984": "S",
+     "63888": "S"
+    },
+    "url": "",
+    "auto": true
+   },
+   {
+    "t": "Akt 3",
+    "acts": [
+     2
+    ],
+    "nodes": [
+     50459,
+     56651,
+     35234,
+     35660,
+     18548,
+     28992,
+     13783,
+     30695,
+     19808,
+     60505,
+     28050,
+     63888,
+     35901,
+     60735,
+     62464,
+     17854,
+     11825,
+     42794,
+     31433,
+     47374,
+     18049,
+     5802,
+     54984,
+     36576,
+     25055,
+     41580,
+     34015,
+     23253,
+     65161,
+     3170,
+     22811,
+     24287,
+     5305,
+     3431,
+     43082,
+     24786,
+     30657,
+     59064,
+     28258,
+     36976,
+     13624,
+     63830,
+     48116,
+     2582,
+     56847,
+     28835,
+     28044,
+     27705,
+     48773,
+     32763,
+     3543,
+     31825,
+     16142,
+     38493,
+     55621,
+     38537,
+     46990,
+     61461,
+     42416,
+     3987,
+     30,
+     41875
+    ],
+    "attr": {
+     "48773": "S",
+     "11825": "S",
+     "60505": "S",
+     "35901": "S",
+     "34015": "S",
+     "27705": "S",
+     "48116": "S",
+     "24287": "S",
+     "24786": "S",
+     "28050": "S",
+     "30657": "S",
+     "54984": "S",
+     "2582": "S",
+     "63888": "S"
+    },
+    "url": "",
+    "auto": true
+   },
+   {
+    "t": "Akt 4",
+    "acts": [
+     3
+    ],
+    "nodes": [
+     50459,
+     56651,
+     35234,
+     35660,
+     18548,
+     28992,
+     13783,
+     30695,
+     19808,
+     60505,
+     28050,
+     63888,
+     35901,
+     60735,
+     62464,
+     17854,
+     11825,
+     42794,
+     31433,
+     47374,
+     18049,
+     5802,
+     54984,
+     36576,
+     25055,
+     41580,
+     34015,
+     23253,
+     65161,
+     3170,
+     22811,
+     24287,
+     5305,
+     3431,
+     43082,
+     24786,
+     30657,
+     59064,
+     28258,
+     36976,
+     13624,
+     63830,
+     48116,
+     2582,
+     56847,
+     28835,
+     28044,
+     27705,
+     48773,
+     32763,
+     3543,
+     31825,
+     16142,
+     38493,
+     55621,
+     38537,
+     54983,
+     39369,
+     2936,
+     13407,
+     14262,
+     21945,
+     61718,
+     38342,
+     26572,
+     47514,
+     41017,
+     46990,
+     61461,
+     42416,
+     3987,
+     30,
+     41875
+    ],
+    "attr": {
+     "48773": "S",
+     "11825": "S",
+     "14262": "S",
+     "41017": "S",
+     "60505": "S",
+     "35901": "S",
+     "34015": "S",
+     "27705": "S",
+     "48116": "S",
+     "24287": "S",
+     "24786": "S",
+     "28050": "S",
+     "30657": "S",
+     "54984": "S",
+     "2582": "S",
+     "63888": "S"
+    },
+    "url": "",
+    "auto": true
+   },
+   {
+    "t": "Interludia",
+    "acts": [
+     4,
+     5,
+     6
+    ],
+    "nodes": [
+     50459,
+     56651,
+     35234,
+     35660,
+     18548,
+     28992,
+     13783,
+     30695,
+     19808,
+     60505,
+     28050,
+     63888,
+     35901,
+     60735,
+     62464,
+     17854,
+     11825,
+     42794,
+     31433,
+     47374,
+     18049,
+     5802,
+     54984,
+     36576,
+     25055,
+     41580,
+     34015,
+     23253,
+     65161,
+     3170,
+     22811,
+     24287,
+     5305,
+     3431,
+     43082,
+     24786,
+     30657,
+     59064,
+     28258,
+     36976,
+     13624,
+     63830,
+     48116,
+     2582,
+     56847,
+     28835,
+     28044,
+     27705,
+     48773,
+     32763,
+     3543,
+     31825,
+     16142,
+     38493,
+     55621,
+     38537,
+     54983,
+     39369,
+     2936,
+     13407,
+     14262,
+     21945,
+     61718,
+     38342,
+     26572,
+     47514,
+     41017,
+     1801,
+     60,
+     58426,
+     12253,
+     32183,
+     4806,
+     336,
+     44776,
+     14539,
+     38728,
+     51707,
+     1841,
+     9405,
+     59720,
+     52800,
+     57615,
+     32319,
+     33542,
+     49996,
+     33463,
+     41877,
+     24958,
+     46990,
+     61461,
+     42416,
+     3987,
+     30,
+     49165,
+     59913,
+     41875
+    ],
+    "attr": {
+     "48773": "S",
+     "11825": "S",
+     "14262": "S",
+     "41017": "S",
+     "60505": "S",
+     "35901": "S",
+     "33463": "S",
+     "32183": "S",
+     "34015": "S",
+     "49996": "S",
+     "27705": "S",
+     "24958": "S",
+     "48116": "S",
+     "24287": "S",
+     "24786": "S",
+     "28050": "S",
+     "30657": "S",
+     "12253": "S",
+     "41877": "S",
+     "54984": "S",
+     "2582": "S",
+     "63888": "S"
+    },
+    "url": "",
+    "auto": true
+   },
+   {
+    "t": "Endgame (PoB)",
+    "acts": [],
+    "nodes": [
+     33713,
+     26572,
+     35901,
+     65161,
+     35234,
+     36576,
+     61461,
+     4346,
+     56045,
+     28044,
+     34621,
+     12078,
+     28835,
+     62464,
+     24786,
+     535,
+     49165,
+     61601,
+     61196,
+     30695,
+     20677,
+     3170,
+     28050,
+     26107,
+     32545,
+     56453,
+     11825,
+     46990,
+     14725,
+     56651,
+     5305,
+     27705,
+     34168,
+     39369,
+     36976,
+     9050,
+     49220,
+     13419,
+     63888,
+     47374,
+     38493,
+     11604,
+     49996,
+     41580,
+     44776,
+     57615,
+     63830,
+     53471,
+     9405,
+     38342,
+     336,
+     41877,
+     54984,
+     48773,
+     2582,
+     17548,
+     60505,
+     33463,
+     32183,
+     3987,
+     1841,
+     2936,
+     30657,
+     51707,
+     23253,
+     16142,
+     32763,
+     14262,
+     37691,
+     22811,
+     48116,
+     59720,
+     32319,
+     24287,
+     11871,
+     43082,
+     13783,
+     38537,
+     3431,
+     4806,
+     13624,
+     50459,
+     61834,
+     38541,
+     3543,
+     41017,
+     55621,
+     18049,
+     60735,
+     57462,
+     58426,
+     18548,
+     14539,
+     59064,
+     25055,
+     54983,
+     56847,
+     61718,
+     47514,
+     5802,
+     34015,
+     4519,
+     24226,
+     34233,
+     11836,
+     17088,
+     13724,
+     35660,
+     31433,
+     16705,
+     1801,
+     33542,
+     60,
+     42416,
+     31825,
+     19808,
+     21945,
+     52800,
+     42794,
+     30,
+     17854,
+     29871,
+     59913,
+     41875,
+     24958,
+     55088,
+     38728,
+     28992,
+     32721,
+     14958,
+     28258,
+     12253,
+     13407
+    ],
+    "attr": {
+     "48773": "S",
+     "11825": "S",
+     "14262": "S",
+     "11604": "S",
+     "41017": "S",
+     "60505": "S",
+     "35901": "S",
+     "33463": "S",
+     "32183": "S",
+     "16705": "S",
+     "34015": "S",
+     "49996": "S",
+     "27705": "S",
+     "17088": "S",
+     "24958": "S",
+     "48116": "S",
+     "24287": "S",
+     "24786": "S",
+     "28050": "S",
+     "30657": "S",
+     "61196": "S",
+     "12253": "S",
+     "41877": "S",
+     "54984": "S",
+     "2582": "S",
+     "56045": "S",
+     "63888": "S"
+    },
+    "url": "https://www.pathofexile.com/passive-skill-tree/AAAABgIBg4OxZ8yMPf6JiaKO4PAVEPra7W2Mhz0vLnCj9ABg0gIXwA3woe8Md-dQxQxibZJl-38h3IUuMTmF3UsUuWw5hXiZyZBwI1rARDRr-ZC5DpZdLVTDTKJsrujhD_lW0N8kvZXGAVCjldbIvoUKFkSM7FmCt323D5MHMQt4d8HJ-1rVPw5_-ze2kztZG7v06Uh-P17fLl-oSjXXlokNZxLGNTjxipaNDdegOdlFRoHtP-B25DpIdDjL5rhh39bH3g_xFrmaFqqE3xGnXqKFuS48QsA1nItMeslBQQcJgwYAPKWwfFFNYFW5zkCnKgAeRb50r-oJo5Nhftcwl0hxQH_ROm5uYi_dNF8AAA=="
+   }
+  ],
+  "note": "Etapy Akt 1 – Interludia ułożyłam sama z drzewka docelowego (kod PoB ma tylko build końcowy): najkrótsza droga do najbliższego notable, liczba punktów szacunkowa na koniec aktu. Drzewko pokazuję w wersji 0.4, bo na niej autor zrobił kod; w 0.5 Crashing Wave, The Wild Cat i Deadly Force mają trochę inne staty, a jeden mały węzeł zmienił nazwę."
+ },
+ "gear": [
+  {
+   "t": "Endgame (PoB)",
+   "acts": [],
+   "note": "Jedyny zestaw w kodzie: docelowy gear z drugim łukiem na drugi zestaw broni. Na kampanię: łuk z flat damage, kołczan z +levelami Projectile Skills, buty z Movement Speed, Life i resy.",
+   "slots": [
+    {
+     "slot": "Weapon 1 Swap",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Obliterator Bow",
+     "req": 78,
+     "runes": [
+      "Greater Vision Rune",
+      "Greater Vision Rune"
+     ],
+     "implicits": [
+      [
+       "+240 to Accuracy Rating",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: Attacks have +2% to Critical Hit Chance",
+       "enchant/rune"
+      ],
+      "50% reduced Projectile Range"
+     ],
+     "mods": [
+      "139% increased Physical Damage",
+      "Adds 19 to 34 Physical Damage",
+      "+489 to Accuracy Rating",
+      "+2.7% to Critical Hit Chance",
+      "+16% to Critical Damage Bonus",
+      "+3 to Level of all Projectile Skills"
+     ]
+    },
+    {
+     "slot": "Weapon 2 Swap",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Visceral Quiver",
+     "req": 64,
+     "runes": [],
+     "implicits": [
+      "25% increased Critical Hit Chance for Attacks"
+     ],
+     "mods": [
+      "Adds 12 to 20 Cold damage to Attacks",
+      "+218 to Accuracy Rating",
+      "32% increased Projectile Speed",
+      "+1 to Level of all Projectile Skills",
+      "28% increased Critical Hit Chance for Attacks",
+      "29% increased Critical Damage Bonus for Attack Damage"
+     ]
+    },
+    {
+     "slot": "Weapon 1",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Gemini Bow",
+     "req": 78,
+     "runes": [
+      "Greater Iron Rune",
+      "Greater Iron Rune"
+     ],
+     "implicits": [
+      [
+       "36% increased Physical Damage",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 40% increased effect of Fully Broken Armour",
+       "enchant/rune"
+      ],
+      "+50% Surpassing chance to fire an additional Arrow"
+     ],
+     "mods": [
+      "151% increased Physical Damage",
+      "Adds 20 to 35 Physical Damage",
+      "Adds 42 to 65 Cold Damage",
+      "+4.01% to Critical Hit Chance",
+      "+20% to Critical Damage Bonus",
+      "+145% Surpassing chance to fire an additional Arrow"
+     ]
+    },
+    {
+     "slot": "Amulet",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Stellar Amulet",
+     "req": 24,
+     "runes": [],
+     "implicits": [
+      [
+       "Allocates Serrated Edges",
+       "enchant"
+      ],
+      "+6 to all Attributes"
+     ],
+     "mods": [
+      "41% increased Evasion Rating",
+      "+85 to maximum Life",
+      "+50 to Spirit",
+      "+2 to Level of all Projectile Skills"
+     ]
+    },
+    {
+     "slot": "Helmet",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Freebooter Cap",
+     "req": 80,
+     "runes": [
+      "Greater Iron Rune"
+     ],
+     "implicits": [
+      [
+       "18% increased Armour, Evasion and Energy Shield",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+96 to Evasion Rating",
+      "76% increased Evasion Rating",
+      "+112 to maximum Life",
+      "Gain Deflection Rating equal to 17% of Evasion Rating"
+     ]
+    },
+    {
+     "slot": "Weapon 2",
+     "rarity": "Unique",
+     "name": "Cadiro's Gambit",
+     "base": "Primed Quiver",
+     "req": 66,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "10% increased Attack Speed",
+      "Each Arrow fired is a Crescendo, Splinter, Reversing, Diamond, Covetous, or Blunt Arrow"
+     ]
+    },
+    {
+     "slot": "Body Armour",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Corsair Coat",
+     "req": 80,
+     "runes": [
+      "Greater Iron Rune",
+      "Greater Iron Rune"
+     ],
+     "implicits": [
+      [
+       "36% increased Armour, Evasion and Energy Shield",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +40 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +40 to maximum Mana",
+       "enchant/rune"
+      ],
+      "5% increased Movement Speed"
+     ],
+     "mods": [
+      "+203 to Evasion Rating",
+      "97% increased Evasion Rating",
+      "+188 to maximum Life",
+      "Gain Deflection Rating equal to 23% of Evasion Rating"
+     ]
+    },
+    {
+     "slot": "Gloves",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Polished Bracers",
+     "req": 80,
+     "runes": [
+      "Greater Iron Rune"
+     ],
+     "implicits": [
+      [
+       "18% increased Armour, Evasion and Energy Shield",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+64 to Evasion Rating",
+      "62% increased Evasion Rating",
+      "+105 to maximum Life",
+      "Gain Deflection Rating equal to 16% of Evasion Rating"
+     ]
+    },
+    {
+     "slot": "Boots",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Drakeskin Boots",
+     "req": 80,
+     "runes": [
+      "Greater Iron Rune"
+     ],
+     "implicits": [
+      [
+       "18% increased Armour, Evasion and Energy Shield",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "30% increased Movement Speed",
+      "+64 to Evasion Rating",
+      "76% increased Evasion Rating",
+      "Gain Deflection Rating equal to 16% of Evasion Rating"
+     ]
+    },
+    {
+     "slot": "Ring 1",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Amethyst Ring",
+     "req": 20,
+     "runes": [],
+     "implicits": [
+      "+10% to Chaos Resistance"
+     ],
+     "mods": [
+      "Adds 10 to 16 Cold damage to Attacks",
+      "+90 to maximum Life",
+      "Leech 6.45% of Physical Attack Damage as Life"
+     ]
+    },
+    {
+     "slot": "Ring 2",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Amethyst Ring",
+     "req": 20,
+     "runes": [],
+     "implicits": [
+      "+10% to Chaos Resistance"
+     ],
+     "mods": [
+      "Adds 10 to 16 Cold damage to Attacks",
+      "+93 to maximum Life",
+      "Leech 5.45% of Physical Attack Damage as Mana"
+     ]
+    },
+    {
+     "slot": "Charm 1",
+     "rarity": "Unique",
+     "name": "Valako's Roar",
+     "base": "Topaz Charm",
+     "req": 5,
+     "runes": [],
+     "implicits": [
+      "Used when you take Lightning damage from a Hit"
+     ],
+     "mods": [
+      "35% increased Charges gained",
+      "Grants a Frenzy Charge on use"
+     ]
+    },
+    {
+     "slot": "Charm 2",
+     "rarity": "Magic",
+     "name": "Examiner's Thawing Charm of the Mixologist",
+     "base": "Examiner's Thawing Charm of the Mixologist",
+     "req": 12,
+     "runes": [],
+     "implicits": [
+      "Used when you become Frozen"
+     ],
+     "mods": [
+      "28% increased Duration",
+      "23% reduced Charges per use"
+     ]
+    },
+    {
+     "slot": "Charm 3",
+     "rarity": "Magic",
+     "name": "Examiner's Stone Charm of the Mixologist",
+     "base": "Examiner's Stone Charm of the Mixologist",
+     "req": 8,
+     "runes": [],
+     "implicits": [
+      "Used when you become Stunned"
+     ],
+     "mods": [
+      "28% increased Duration",
+      "23% reduced Charges per use"
+     ]
+    },
+    {
+     "slot": "Flask 1",
+     "rarity": "Magic",
+     "name": "Hearty Ultimate Life Flask of the Plentiful",
+     "base": "Hearty Ultimate Life Flask of the Plentiful",
+     "req": 60,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "55% increased Recovery rate",
+      "46% increased Charges"
+     ]
+    },
+    {
+     "slot": "Flask 2",
+     "rarity": "Magic",
+     "name": "Hearty Ultimate Mana Flask of the Mixologist",
+     "base": "Hearty Ultimate Mana Flask of the Mixologist",
+     "req": 60,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "55% increased Recovery rate",
+      "23% reduced Charges per use"
+     ]
+    },
+    {
+     "slot": "Belt",
+     "rarity": "Rare",
+     "name": "New Item",
+     "base": "Rawhide Belt",
+     "req": 0,
+     "runes": [],
+     "implicits": [
+      "25% increased Life Recovery from Flasks",
+      "Has 2 Charm Slots"
+     ],
+     "mods": [
+      "+112 to maximum Life"
+     ]
+    }
+   ]
+  }
+ ]
 }

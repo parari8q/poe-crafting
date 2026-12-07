@@ -53,5 +53,16 @@
   "steps": 95,
   "counted": 92,
   "note": "Monk Martial Artist: Storm Wave + dzwony z Hollow Focus. Trasa 0.5, gemy, gear i drzewko z kodu PoB (etapy kampanii ułożone z drzewka docelowego)."
+ },
+ {
+  "id": "poe2-supportingfire-tactician-05",
+  "game": "Path of Exile 2",
+  "build": "Supporting Fire Tactician (Mercenary)",
+  "patch": "0.5.x (Akty 1-4 + Interludia)",
+  "updated": "2026-12-07",
+  "acts": 7,
+  "steps": 95,
+  "counted": 92,
+  "note": "Mercenary Tactician: kusza w Aktach 1-2, potem miniony z Supporting Fire. Drzewko, gemy i gear z kodu PoB, etapy od autora."
  }
 ]

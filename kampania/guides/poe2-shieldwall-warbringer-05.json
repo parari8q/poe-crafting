@@ -1,0 +1,1148 @@
+{
+ "id": "poe2-shieldwall-warbringer-05",
+ "game": "Path of Exile 2",
+ "patch": "0.5.x (Akty 1-4 + Interludia)",
+ "build": "Shield Wall Warbringer (Warrior)",
+ "updated": "2026-12-07",
+ "note": "Warrior → Warbringer: Akt 1 na buławie (Rolling Slam, Boneshatter), od Aktu 2 tarcza, Shield Wall i warcry, które ją wysadzają. Maxroll blokuje pobieranie, więc build złożony z innych poradników Shield Wall na 0.5. 11.12.2026 wchodzi PoE 2 1.0, wtedy do aktualizacji.",
+ "buildGlobal": [
+  {
+   "t": "Plan",
+   "d": "Akt 1: dwuręczna buława, Rolling Slam czyści, Boneshatter i Mace Strike (potem Perfect Strike) na bossy. Od Aktu 2: buława jednoręczna + tarcza. Stawiasz Shield Wall, a warcry (Infernal Cry, Fortifying Cry) albo slam ją wysadzają."
+  },
+  {
+   "t": "Ascendancy (moja kolejność)",
+   "d": "Warbringer: 1. Warcaller's Bellow (warcry bez cooldownu, wybuchające zwłoki), 2. Anvil's Weight (łamanie Armour), 3. Jade Heritage (Encase in Jade, obrona), 4. Imploding Impacts. Pierwsze trzy jak w poradniku Game8 na Shield Wall, czwarte to moja propozycja; Maxroll może mieć inaczej."
+  },
+  {
+   "t": "Ważne",
+   "d": "Nie dawaj Brutality do Shield Wall, bo blokuje bonus do ognia. Jeśli brakuje many, wstrzymaj podnoszenie warcry."
+  },
+  {
+   "t": "Gear",
+   "d": "Tarcza z jak najwyższym Armour i Iron Rune. Buława: +Level of all Melee Skills. Zbroja, hełm i buty pod Armour, buty z Movement Speed, Life i resy. Pierścienie i amulet: Mana Regeneration (min. 50%), potem resy. Spirit na zbroi i amulecie (War Banner)."
+  },
+  {
+   "t": "Drzewko",
+   "d": "Kodu PoB nie było, więc nie ma zakładki Drzewko. Priorytety: atak, melee, obszar, Attack Speed i tarcza. Armour Break i Fire na Weapon Set 1, węzły warcry na Weapon Set 2, resztę w Armour. Jeśli wkleisz kod PoB z Maxroll, dodam drzewko i ekwipunek."
+  }
+ ],
+ "sources": [
+  [
+   "Build: Shield Wall Warbringer (Maxroll, strona niedostępna dla Claude)",
+   "https://maxroll.gg/poe2/build-guides/shield-wall-warbringer-build-guide"
+  ],
+  [
+   "Leveling Shield Wall Warrior (Game8)",
+   "https://game8.co/games/Path-of-Exile-2/archives/572625"
+  ],
+  [
+   "EASY Warrior Leveling Build 0.5 (SpudTheKing, Mobalytics)",
+   "https://mobalytics.gg/poe-2/builds/warrior-leveling-build-spudtheking"
+  ],
+  [
+   "Shield Wall + Avatar of Fire Warbringer 0.5 (Lexd, Mobalytics)",
+   "https://mobalytics.gg/poe-2/profile/lexd/builds/avatar-of-fire-warbringer"
+  ],
+  [
+   "Ascendancy Warbringer: dane PathOfBuilding-PoE2 (TreeData 0_5)",
+   "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+  ],
+  [
+   "Trasa: GuyThatDies Akt 1 (Mobalytics)",
+   "https://mobalytics.gg/poe-2/guides/act-1-guide-guythatdies"
+  ],
+  [
+   "Trasa: GuyThatDies Akt 2 (Mobalytics)",
+   "https://mobalytics.gg/poe-2/guides/guythatdies-how-to-complete-act-2"
+  ],
+  [
+   "Akt 3 i 4 (poe2db)",
+   "https://poe2db.tw/us/Act_3"
+  ]
+ ],
+ "acts": [
+  {
+   "name": "Akt 1",
+   "lvl": "1-15",
+   "steps": [
+    {
+     "loc": "The Riverbank",
+     "type": "F",
+     "do": "Biegnij prosto do The Bloated Miller, resztę omijaj.",
+     "build": [
+      {
+       "lvl": "1",
+       "t": "Start",
+       "d": "Warrior z buławą. Na bossy Mace Strike z Rapid Attacks I + Rage I. Szukaj mocnej dwuręcznej buławy."
+      }
+     ]
+    },
+    {
+     "loc": "Clearfell Encampment",
+     "type": "M",
+     "do": "Gem od Renly."
+    },
+    {
+     "loc": "Clearfell",
+     "type": "F",
+     "do": "Gem z ogniska. Zabij Beirę (Frostblood Ritual).",
+     "reward": "+10% Cold Res",
+     "hint": "Boss jest na północ od startu. Mud Burrow i obóz z gemem są po lewej i prawej od startu (strony się zamieniają).",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 1 · Mysterious Campsite (skrzynia w obozowisku)",
+       "kind": "skill",
+       "do": "Wytnij Rolling Slam (czyszczenie)."
+      }
+     ]
+    },
+    {
+     "loc": "The Mud Burrow",
+     "type": "F",
+     "do": "W tym buildzie zrób: zabij The Devourer i zgłoś się w obozie po nagrodę (skill gem i support gem).",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 2 · The Devourer, nagroda po zgłoszeniu w obozie",
+       "kind": "skill",
+       "do": "Wytnij Boneshatter."
+      },
+      {
+       "src": "Uncut Support Gem lvl 1 · nagroda za The Devourer",
+       "kind": "support",
+       "do": "Rapid Attacks I → do Rolling Slam."
+      }
+     ]
+    },
+    {
+     "loc": "The Grelwood",
+     "type": "F",
+     "do": "Chata Areagne: kocioł, flaski, zabij Areagne. Brambleghasta pomiń.",
+     "hint": "4 miejsca w układzie rombu. Rzeka prowadzi do Red Vale, świecące korzenie do Tree of Souls, pomarańczowe grzyby do Grim Tangle. Wejście do Red Vale zwykle w tej samej ćwiartce co arena Brambleghasta.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · Areagne's Hut (zabij rare przy chacie)",
+       "kind": "support",
+       "do": "Brutality I → do Rolling Slam (nigdy do Shield Wall)."
+      }
+     ]
+    },
+    {
+     "loc": "The Red Vale",
+     "type": "F",
+     "do": "3 obeliski, trzeci przyzywa Rust Kinga. Portal, Runed Spikes od Renly.",
+     "hint": "Mapa mniej więcej okrągła, obeliski rozrzucone, idź pętlą. Jeden bywa w środku przy krwawej rzece.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 3 · The Rust King (boss)",
+       "kind": "skill",
+       "do": "Podnieś Rolling Slam do lvl 3."
+      }
+     ]
+    },
+    {
+     "loc": "The Grelwood (Tree of Souls)",
+     "type": "F",
+     "do": "Wbij Runed Spikes, uwolnij Hooded One. W mieście pogadaj z Uną."
+    },
+    {
+     "loc": "The Grim Tangle",
+     "type": "F",
+     "do": "Idź z Uną przez korzenie. Druida pomiń.",
+     "hint": "Start na jednym końcu, wyjście na drugim. Idź w stronę, w którą mapa się otwiera, albo przeciwnie do wejścia.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · The Rotten Druid (opcjonalny boss)",
+       "kind": "support",
+       "do": "Impact Shockwave → do Boneshatter."
+      }
+     ]
+    },
+    {
+     "loc": "Cemetery of the Eternals",
+     "type": "F",
+     "do": "Zbierz 2 klucze z grobowców, zabij Lachlanna. Pierścień zostaw na ziemi (bez cutscenki).",
+     "hint": "Grobowce są przy bocznych ścianach. Często jeden jest przy tej samej ścianie co arena Lachlanna, więc zacznij od niej.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 3 · Lachlann (boss)",
+       "kind": "skill",
+       "do": "Podnieś Boneshatter do lvl 3."
+      }
+     ]
+    },
+    {
+     "loc": "Tomb of the Consort",
+     "type": "F",
+     "do": "Zabij Asinię, klucz 1.",
+     "hint": "Asinia zwykle przy górnej krawędzi, czasem w środku. Idź korytarzami do środka, potem w górę.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · Haunted Treasure (zabij rare)",
+       "kind": "support",
+       "do": "Magnified Area I → do Boneshatter."
+      }
+     ]
+    },
+    {
+     "loc": "Mausoleum of the Praetor",
+     "type": "F",
+     "do": "Zabij Dravena, klucz 2.",
+     "hint": "Wchodzisz przy rogu. Poprowadź linię od wejścia przez środkowy kafel z kołem do drugiego końca: tam zwykle jest Draven. Arena ma charakterystyczną żebrowaną krawędź."
+    },
+    {
+     "loc": "The Hunting Grounds",
+     "type": "F",
+     "do": "Zabij The Crowbell.",
+     "reward": "+2 skill pointy",
+     "hint": "Ważne miejsca są przy rogach, trzymaj się krawędzi. Do Crowbella prowadzą krwawe ślady i wąski przesmyk. Drogowskaz wskazuje Ogham Farmlands.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · Dryadic Ritual (zabij dryady)",
+       "kind": "support",
+       "do": "Rage I → do Mace Strike."
+      }
+     ]
+    },
+    {
+     "loc": "Freythorn",
+     "type": "B",
+     "do": "3 rytuały, ostatni przyzywa King in the Mists. W mieście Sapphire Charm od Finna.",
+     "reward": "+30 Spirit",
+     "hint": "Po rytuale szarańcza leci do najbliższego następnego. Arena bossa często naprzeciw wejścia.",
+     "build": [
+      {
+       "lvl": "~11",
+       "t": "Spirit → Herald of Ash",
+       "d": "Herald of Ash przyspiesza czyszczenie (wg Game8)."
+      }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Spirit Gem · The King in the Mists (razem z +30 Spirit)",
+       "kind": "spirit",
+       "do": "Wytnij Herald of Ash."
+      }
+     ]
+    },
+    {
+     "loc": "Ogham Farmlands",
+     "type": "F",
+     "do": "Una's Lute z domu Uny, oddaj jej w mieście.",
+     "reward": "+2 skill pointy",
+     "hint": "Wyjście zawsze na ścianie naprzeciw wejścia. Dom Uny jest za długą chatą i wozem blokującym drogę.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 4 · zasadzka przy Crop Circle",
+       "kind": "skill",
+       "do": "Podnieś Rolling Slam do lvl 4."
+      }
+     ]
+    },
+    {
+     "loc": "Ogham Village",
+     "type": "F",
+     "do": "Renly's Tools. Przed Executionerem portal: runa, broń, socket. Uwolnij Leitis.",
+     "reward": "Salvage Bench",
+     "hint": "Arena Executionera zawsze na północy: trzymaj się prawej ściany od wejścia. Renly's Tools w pokoju przy checkpoincie, zwykle przy północnej ścianie.",
+     "build": [
+      {
+       "lvl": "~13",
+       "t": "Perfect Strike",
+       "d": "Gem lvl 5 → Perfect Strike na bossy. Rolling Slam dalej czyści."
+      }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · The Executioner (boss)",
+       "kind": "support",
+       "do": "Rapid Attacks I (druga kopia) → do Mace Strike albo Perfect Strike."
+      },
+      {
+       "src": "Uncut Skill Gem lvl 5 · uratowanie Leitis (quest)",
+       "kind": "skill",
+       "do": "Wytnij Perfect Strike (bossy)."
+      }
+     ]
+    },
+    {
+     "loc": "The Manor Ramparts",
+     "type": "F",
+     "do": "Support gem z szubienicy.",
+     "hint": "Ścieżka w kształcie U. Gdy mapa otwiera się na południowy zachód, wejście do Manor jest na północy lub północnym wschodzie.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · The Gallows (wisielec)",
+       "kind": "support",
+       "do": "Prolonged Duration → do Herald of Ash."
+      }
+     ]
+    },
+    {
+     "loc": "Ogham Manor",
+     "type": "F",
+     "do": "Zabij Candlemassa, potem Geonora (Sapphire Charm na zimne promienie). Hooded One, Akt 2.",
+     "reward": "+20 Life",
+     "hint": "Piętro 1: na północny wschód, przez most, Candlemass przy NE lub NW ścianie, schody na SE od niego. Piętra 2-3: idź przeciwnie do wejścia przez most. Count krzyczy, zjedź windą.",
+     "build": [
+      {
+       "lvl": "~15",
+       "t": "Boss",
+       "d": "Count Geonor: Perfect Strike, między nimi Rolling Slam."
+      }
+     ]
+    }
+   ],
+   "hintNote": "Patch 0.5 przerobił część lokacji Aktu 1, wskazówki mogą się trochę różnić."
+  },
+  {
+   "name": "Akt 2",
+   "lvl": "16-29",
+   "steps": [
+    {
+     "loc": "Vastiri Outskirts",
+     "type": "F",
+     "do": "Gem z Raided Camp, idź za włóczniami do Rathbreakera. Zarka: gem lvl 5.",
+     "hint": "Sprawdź, w którą stronę przechyla się obóz, i trzymaj się tej ściany aż do wąskiego kanionu z areną.",
+     "build": [
+      {
+       "lvl": "~16",
+       "t": "Tarcza",
+       "d": "Zbieraj tarczę z wysokim Armour i jednoręczną buławę. Przejście na Shield Wall w Akcie 2."
+      }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 2 · Devastated Camp (obóz)",
+       "kind": "support",
+       "do": "Tireless → zachowaj do Infernal Cry (Akt 2)."
+      }
+     ]
+    },
+    {
+     "loc": "The Ardura Caravan",
+     "type": "M",
+     "do": "Sprzedaj, mapa pustyni, jedź do Mawdun Quarry."
+    },
+    {
+     "loc": "Mawdun Quarry",
+     "type": "F",
+     "do": "Tylko przejście.",
+     "hint": "Kształt S lub Z z góry na dół. Idź przeciwnie do wejścia i za mostami. Ostatni most z checkpointem prowadzi do kopalni."
+    },
+    {
+     "loc": "Mawdun Mine",
+     "type": "F",
+     "do": "Zabij Rudję, uwolnij Risu.",
+     "hint": "Układ rombu: startujesz na dole, boss na górze. Cały czas na północ."
+    },
+    {
+     "loc": "Traitor's Passage",
+     "type": "F",
+     "do": "Za papierami do Balbali, weź Balbala's Barya.",
+     "hint": "Idź za żółtymi papierowymi pieczęciami na ścianach. W połowie skrzyżowanie z filarem: jedna droga do Balbali, druga do Halani Gates.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 6 · Bellchest (skrzynia z dzwonem)",
+       "kind": "skill",
+       "do": "Wytnij Shield Wall (przejście na tarczę w Akcie 2), jeśli jeszcze nie masz. Jeśli masz: Infernal Cry albo Fortifying Cry."
+      }
+     ]
+    },
+    {
+     "loc": "Trial of the Sekhemas",
+     "type": "B",
+     "do": "Przejdź trial z Balbala's Barya.",
+     "reward": "Ascendancy 1",
+     "build": [
+      {
+       "lvl": "~22",
+       "t": "Ascendancy 1",
+       "d": "Warbringer: Warcaller's Bellow (warcry ignorują cooldown)."
+      }
+     ]
+    },
+    {
+     "loc": "The Halani Gates",
+     "type": "F",
+     "do": "Asala przy bramie, walka z Jamanrą, portal przy burzy.",
+     "hint": "Stały, wąski układ. Przeciwnie do wejścia, za mostami. Jamanra bije prądem: miej ponad 50% Lightning Res."
+    },
+    {
+     "loc": "Mastodon Badlands",
+     "type": "F",
+     "do": "Wzdłuż ściany do The Bone Pits.",
+     "hint": "Brak wzoru, trzymaj się ściany. Ściana naprzeciw waypointa częściej szybciej prowadzi do Bone Pits."
+    },
+    {
+     "loc": "The Bone Pits",
+     "type": "F",
+     "do": "Hieny do Sun Clan Relic, Iktab przed Ekbabem, Mastodon Tusks.",
+     "hint": "Boss mniej więcej w linii z wejściem: za łukiem z kości idź do przeciwległej ściany i szukaj przejścia.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 2 · quest A Theft of Ivory (nagroda w karawanie)",
+       "kind": "support",
+       "do": "Raging Cry → do Infernal Cry."
+      }
+     ]
+    },
+    {
+     "loc": "Keth",
+     "type": "F",
+     "do": "Węże do Kabala Clan Relic, zabij Kabalę.",
+     "reward": "+2 skill pointy",
+     "hint": "Kabala w Venom Pit, punkty pojawiania się na rogach kwadratu w środku mapy. Wyjście zwykle w przeciwnym rogu. Biegnij jedną krawędzią, potem drugą."
+    },
+    {
+     "loc": "The Lost City",
+     "type": "F",
+     "do": "Przejście. Spirit Gem z rare sarkofagu, jeśli widzisz.",
+     "hint": "Dwa prostokąty połączone mostem w kształcie V. Za mostem szukaj wyjścia przy dalekiej ścianie drugiego prostokąta, często w rogu (kafel w kształcie skrzydła)."
+    },
+    {
+     "loc": "Buried Shrines",
+     "type": "F",
+     "do": "Zabij Azariana, Essence of Water dla Zarki.",
+     "hint": "Dwa prostokąty i para mostów. Kafel bossa wygląda jak korona, zwykle skierowany na północny wschód.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 2 · quest The City of Seven Waters (nagroda w karawanie)",
+       "kind": "support",
+       "do": "Magnified Area II → do Shield Wall (moja propozycja)."
+      }
+     ]
+    },
+    {
+     "loc": "Valley of the Titans",
+     "type": "B",
+     "do": "3 pieczęcie, oba relikty na Relic Altar.",
+     "reward": "+1 Charm slot",
+     "hint": "Pieczęcie przy zewnętrznych krawędziach obok checkpointów. Wejście do Grotto zwykle w linii prostej od wejścia (kamera lekko się oddala)."
+    },
+    {
+     "loc": "The Titan Grotto",
+     "type": "F",
+     "do": "Zabij Zalmaratha, Flame Ruby dla Zarki, róg, Deshar.",
+     "hint": "Startujesz na jednym końcu, Zalmarath na drugim. Długie schody na moście do niego są przy dalekiej ścianie."
+    },
+    {
+     "loc": "Deshar",
+     "type": "F",
+     "do": "Final Letter z ciała, oddaj Shambrinowi.",
+     "reward": "+2 skill pointy",
+     "hint": "Dwie części: pusta i z dużymi budynkami. Ciało przy podstawie jednego z budynków. Wyjście na dalekim końcu części z budynkami.",
+     "build": [
+      {
+       "lvl": "~24",
+       "t": "Shield Wall + warcry",
+       "d": "Buława + tarcza. Shield Wall, Infernal Cry (Rage, wysadza ścianę, dodaje ogień) i Fortifying Cry jako główne obrażenia. Bez Brutality na Shield Wall."
+      }
+     ]
+    },
+    {
+     "loc": "Path of Mourning",
+     "type": "F",
+     "do": "Tylko przejście.",
+     "hint": "Okrągłe budynki i wąskie mosty. Wyjście zwykle po przeciwnej stronie."
+    },
+    {
+     "loc": "Spires of Deshar",
+     "type": "F",
+     "do": "NAJPIERW Sisters of Garukhan, potem Torgul.",
+     "reward": "+10% Lightning Res",
+     "hint": "Torgul w linii prostej naprzeciw wejścia. Kafel Sisters of Garukhan ma kształt litery G."
+    },
+    {
+     "loc": "The Dreadnought",
+     "type": "F",
+     "do": "Wejdź z ok. 28-29 lvl. Zabij Jamanrę.",
+     "hint": "Liniowa karawana. Cały czas przeciwnie do wejścia.",
+     "build": [
+      {
+       "lvl": "~28",
+       "t": "Przed Jamanrą",
+       "d": "Weź Topaz Ring (Lightning Resistance)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akt 3",
+   "lvl": "30-45",
+   "steps": [
+    {
+     "loc": "Sandswept Marsh",
+     "type": "F",
+     "do": "Przez bagno do miasta. Rootdredge opcjonalnie (gem lvl 9).",
+     "hint": "Liniowa. Miasto po przeciwnej stronie od wejścia: idź do dalekiej ściany i wzdłuż niej. Rootdredge zwykle w pierwszej 1/3.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 9 · Rootridge (rare przy rytuale)",
+       "kind": "skill",
+       "do": "Podnieś Shield Wall do lvl 9."
+      },
+      {
+       "src": "Lesser Jeweller's Orb · Orok Campfire",
+       "kind": "jew",
+       "do": "Czwarte gniazdo w Shield Wall."
+      }
+     ]
+    },
+    {
+     "loc": "Ziggurat Encampment",
+     "type": "M",
+     "do": "Alva, Oswald, Hooded One."
+    },
+    {
+     "loc": "Jungle Ruins",
+     "type": "F",
+     "do": "Zabij Mighty Silverfista.",
+     "reward": "+2 skill pointy",
+     "hint": "Wejście do Infested Barrens na ścianie naprzeciw. Silverfist zwykle w górnej 1/3. Jad do Venom Crypts nie ma wzoru.",
+     "build": [
+      {
+       "lvl": "~31",
+       "t": "Charm",
+       "d": "Thawing Charm przeciw zamrożeniu. Linen Belt, jeśli brakuje many z flasków."
+      }
+     ]
+    },
+    {
+     "loc": "The Venom Crypts",
+     "type": "B",
+     "do": "Corpse-snake Venom dla Servi. Wybór na stałe.",
+     "reward": "Stały wybór"
+    },
+    {
+     "loc": "Infested Barrens",
+     "type": "F",
+     "do": "Waypoint, przywołaj Alvę. Hub dla kolejnych lokacji.",
+     "hint": "Wszystkie ważne checkpointy na zewnętrznej krawędzi, biegaj bocznymi ścianami. Azak Bog na końcu długiego mostu, Matlan Waterways obok waypointa."
+    },
+    {
+     "loc": "The Azak Bog",
+     "type": "B",
+     "do": "Zabij Ignagduk, Gembloom Skull.",
+     "reward": "+30 Spirit",
+     "hint": "Podziel mapę na 4 części: Ignagduk zwykle w prawej górnej.",
+     "gems": [
+      {
+       "src": "Uncut Spirit Gem · Ignagduk (razem z +30 Spirit)",
+       "kind": "spirit",
+       "do": "Wytnij Berserk albo War Banner (War Banner, gdy masz więcej Spirit z gearu)."
+      }
+     ]
+    },
+    {
+     "loc": "Chimeral Wetlands",
+     "type": "F",
+     "do": "Zabij Xycluciana, weź Ultimatum.",
+     "hint": "Arena Xycluciana i wejście do Machinarium są zawsze skierowane na zachód (w lewo). Temple of Chaos zawsze na górze mapy."
+    },
+    {
+     "loc": "Temple of Chaos",
+     "type": "B",
+     "do": "Trial z Inscribed Ultimatum.",
+     "reward": "Ascendancy 2",
+     "hint": "Zawsze na górze Chimeral Wetlands, skierowany na północ.",
+     "build": [
+      {
+       "lvl": "~38",
+       "t": "Ascendancy 2",
+       "d": "Warbringer: Anvil's Weight (łamie Armour bez Armour Break I)."
+      }
+     ]
+    },
+    {
+     "loc": "Jiquani's Machinarium",
+     "type": "F",
+     "do": "Small Soul Cores. Zabij Blackjawa.",
+     "reward": "+10% Fire Res",
+     "hint": "Pierwszy Small Soul Core w lewym lub prawym pokoju bocznym. Do Sanctum: linia prosta od początku drugiej części. Blackjaw daleko po lewej lub prawej."
+    },
+    {
+     "loc": "Jiquani's Sanctum",
+     "type": "F",
+     "do": "2 Medium Soul Cores, zabij Zicoatla. Large Soul Core na ołtarz w Barrens.",
+     "hint": "Dwie lustrzane połowy, każda z generatorem z tyłu. Nie respawnuj się z Soul Core w ekwipunku, bo go stracisz."
+    },
+    {
+     "loc": "The Matlan Waterways",
+     "type": "F",
+     "do": "Przełączniki kanałów i duża dźwignia. Wróć do Alvy."
+    },
+    {
+     "loc": "The Drowned City",
+     "type": "F",
+     "do": "Unikaj kul, idź do Apex of Filth.",
+     "hint": "Dwa duże bloki połączone małą zasadzką. Za zasadzką wejście do Apex po lewej lub prawej. Molten Vault w dalekim dolnym rogu pierwszego bloku albo z prawej w drugim."
+    },
+    {
+     "loc": "The Molten Vault",
+     "type": "O",
+     "do": "Mektul w 4 minuty, Reforging Bench. Można pominąć."
+    },
+    {
+     "loc": "Apex of Filth",
+     "type": "F",
+     "do": "Zabij Queen of Filth, Temple Door Idol.",
+     "hint": "Od wejścia do środkowej platformy z Lore Book, dalej w jego kierunku pod łukiem do checkpointu. Boss przy górnej ścianie, daleko z lewej lub prawej."
+    },
+    {
+     "loc": "Temple of Kopec",
+     "type": "F",
+     "do": "Na szczyt, zabij Ketzuli.",
+     "hint": "Trójkąt, wejście na wyższe piętro w jednym z rogów. Na 2. piętrze: gdy przejdziesz przez szczelinę, boss jest w tamtą stronę."
+    },
+    {
+     "loc": "Utzaal",
+     "type": "F",
+     "do": "Zabij Napuatzi. Sacrificial Heart z Vaal Goliatha.",
+     "hint": "To samo miejsce co Drowned City, w przeszłości. Do Napuatzi prowadzą płaskie kamienne bloki. Wejście do Aggorat zaraz za checkpointem.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 10 · quest Treasures of Utzaal",
+       "kind": "skill",
+       "do": "Podnieś Shield Wall do lvl 10."
+      }
+     ]
+    },
+    {
+     "loc": "Aggorat",
+     "type": "F",
+     "do": "Serce na ołtarz, sztylet.",
+     "reward": "+2 skill pointy",
+     "hint": "Idź w górę na platformę kultu (słychać śpiewy), wzdłuż niej do łuku z checkpointem. Jedna strona to ślepy zaułek."
+    },
+    {
+     "loc": "The Black Chambers",
+     "type": "F",
+     "do": "Zabij Doryaniego. Akt 4.",
+     "hint": "Trzy części oddzielone mostami. Doryani naprzeciw wejścia, trzymaj się środka."
+    }
+   ]
+  },
+  {
+   "name": "Akt 4",
+   "lvl": "45-53",
+   "steps": [
+    {
+     "loc": "Kingsmarch",
+     "type": "M",
+     "do": "Boat Charter od Roga. Wyspy w dowolnej kolejności.",
+     "build": [
+      {
+       "lvl": "~45",
+       "t": "Gear",
+       "d": "Tarcza z najwyższym Armour + Iron Rune, buława z +Melee Skills, Mana Regeneration na biżuterii."
+      }
+     ]
+    },
+    {
+     "loc": "Isle of Kin",
+     "type": "F",
+     "do": "Przejście. Blind Beast pomiń.",
+     "hint": "Zejdź z doku i idź w przeciwną stronę. Wejście do Volcanic Warrens na ścianie najdalszej od startu.",
+     "gems": [
+      {
+       "src": "Lesser Jeweller's Orb · interakcja przy zewnętrznym murze",
+       "kind": "jew",
+       "do": "Czwarte gniazdo w Infernal Cry albo Fortifying Cry."
+      }
+     ]
+    },
+    {
+     "loc": "Volcanic Warrens",
+     "type": "F",
+     "do": "Zabij Krutoga, odblokuj Eye of Hinekora.",
+     "hint": "Boss po przeciwnej stronie od wejścia. Łatwo się zgubić."
+    },
+    {
+     "loc": "Eye of Hinekora",
+     "type": "B",
+     "do": "Silent Hall.",
+     "reward": "+5% Mana",
+     "hint": "Wąski korytarz, trudno się zgubić. Za 3 pokojami rozgałęzienie: Silent Hall albo Halls of the Dead."
+    },
+    {
+     "loc": "Halls of the Dead",
+     "type": "F",
+     "do": "3 testy po tatuaże, zabij Yamę.",
+     "reward": "+2 skill pointy",
+     "hint": "Pionowy prostokąt, 3 totemy w rogach. Wejdź przy lewej ścianie i idź nią dookoła, Yama dalej na obwodzie.",
+     "build": [
+      {
+       "lvl": "~48",
+       "t": "Spirit",
+       "d": "Gdy masz +Spirit na zbroi i amulecie: War Banner na burst."
+      }
+     ]
+    },
+    {
+     "loc": "Trial of the Ancestors",
+     "type": "O",
+     "do": "Opcjonalny trial."
+    },
+    {
+     "loc": "Kedge Bay",
+     "type": "F",
+     "do": "Przejście do Journey's End.",
+     "hint": "Idź ścieżką na drugą stronę, boki opcjonalne."
+    },
+    {
+     "loc": "Journey's End",
+     "type": "F",
+     "do": "Zabij Hartlina i Omniphobię.",
+     "reward": "+2 skill pointy",
+     "hint": "Cel po stronie najdalszej od wejścia. Długo, ale mapa sama prowadzi."
+    },
+    {
+     "loc": "Whakapanu Island",
+     "type": "B",
+     "do": "Zabij rekina, Shark Fin dla Kaimany w Ngakanu.",
+     "reward": "Stały wybór",
+     "hint": "Skomplikowane wyjście, zależy od kilku wskazówek w layoucie. Traktuj jako miejsce do nadrobienia expa."
+    },
+    {
+     "loc": "Singing Caverns",
+     "type": "F",
+     "do": "Zabij Diamorę.",
+     "hint": "Kształt rombu, boss po przeciwnej stronie. Małż zwykle naprzeciw Egg Cave."
+    },
+    {
+     "loc": "Abandoned Prison",
+     "type": "B",
+     "do": "Goddess of Justice: bonus do flasek.",
+     "reward": "Flaski"
+    },
+    {
+     "loc": "Solitary Confinement",
+     "type": "F",
+     "do": "Prisoner: balista na regenerację.",
+     "hint": "Trzymaj się ściany, w którą biją fale."
+    },
+    {
+     "loc": "Shrike Island",
+     "type": "F",
+     "do": "Zabij Scourge of the Skies.",
+     "hint": "Bardzo liniowa, boss na końcu długiej drogi."
+    },
+    {
+     "loc": "Arastas",
+     "type": "F",
+     "do": "Zabij Torviana.",
+     "hint": "Od miasta grzbietem wybrzeża do Downtown. Torvian w dół główną ścieżką. Dzwony: jeden przy górnej ścianie za miastem, drugi naprzeciw przez grzbiet."
+    },
+    {
+     "loc": "The Excavation",
+     "type": "F",
+     "do": "Zabij Benedictusa.",
+     "hint": "Dwa bloki połączone małym placem z checkpointem. Przejdź pierwszy blok i plac, potem sprawdź dalekie krawędzie drugiego."
+    },
+    {
+     "loc": "Ngakanu",
+     "type": "F",
+     "do": "Shark Fin dla Kaimany.",
+     "hint": "Po łodzi przez duży budynek i drzwi w płocie. Trzymaj się zewnętrznej krawędzi na północ do Heart of the Tribe."
+    },
+    {
+     "loc": "Heart of the Tribe",
+     "type": "F",
+     "do": "Zabij Tavakaia. Koniec aktu.",
+     "hint": "Ogólnie na północ. Gdy widzisz checkpoint, idź w przeciwną stronę."
+    },
+    {
+     "loc": "Plunder's Point",
+     "type": "P",
+     "do": "Expedition za mapy, pomiń."
+    }
+   ]
+  },
+  {
+   "name": "Curse of Holten",
+   "lvl": "54-65",
+   "steps": [
+    {
+     "loc": "The Refuge",
+     "type": "M",
+     "do": "Interludia w dowolnej kolejności."
+    },
+    {
+     "loc": "Scorched Farmlands",
+     "type": "F",
+     "do": "Zabij Isolde i Heldrę."
+    },
+    {
+     "loc": "Stones of Serle",
+     "type": "F",
+     "do": "6 megalithów, Siora. W ciemności biegnij do świecącego kamienia.",
+     "hint": "6 megalithów na krawędzi mapy, Siora w kamiennym kręgu w środku."
+    },
+    {
+     "loc": "The Blackwood",
+     "type": "F",
+     "do": "Znajdź wejście do Holten."
+    },
+    {
+     "loc": "Holten",
+     "type": "F",
+     "do": "Wejścia do Wolvenhold i Estate. Sigberta i Godwina pomiń."
+    },
+    {
+     "loc": "Wolvenhold",
+     "type": "B",
+     "do": "Zabij Oswina, Warden's Ledger.",
+     "reward": "+2 skill pointy",
+     "build": [
+      {
+       "lvl": "~58",
+       "t": "Ascendancy 3",
+       "d": "Warbringer: Jade Heritage (Encase in Jade, mniej obrażeń fizycznych)."
+      }
+     ]
+    },
+    {
+     "loc": "Holten Estate",
+     "type": "F",
+     "do": "Zabij Wulfrica i Elswyth."
+    }
+   ]
+  },
+  {
+   "name": "Stolen Barya",
+   "lvl": "54-65",
+   "steps": [
+    {
+     "loc": "The Khari Bazaar",
+     "type": "M",
+     "do": "Hooded One i Asala."
+    },
+    {
+     "loc": "The Khari Crossing",
+     "type": "F",
+     "do": "Zabij Akthi i Anundra, zgłoś się do Risu. Zbierz waypointy.",
+     "reward": "+2 skill pointy",
+     "hint": "Arena bossów jest otwarta, z checkpointem obok. Wejścia z bazaru są ze wszystkich 4 stron."
+    },
+    {
+     "loc": "Skullmaw Stairway",
+     "type": "B",
+     "do": "Przy Molten Shrine. Molten One's Gift.",
+     "reward": "+5% Life",
+     "hint": "Wejście w zewnętrznej ścianie Khari Crossing, na północ od bazaru."
+    },
+    {
+     "loc": "Pools of Khatal",
+     "type": "F",
+     "do": "Tylko przejście."
+    },
+    {
+     "loc": "Sel Khari Sanctuary",
+     "type": "F",
+     "do": "Zabij Elzarah."
+    },
+    {
+     "loc": "The Galai Gates",
+     "type": "F",
+     "do": "Zabij Vornasa."
+    },
+    {
+     "loc": "Qimah",
+     "type": "B",
+     "do": "Orbala's Pillar: wybierz boon. Jado.",
+     "reward": "Boon",
+     "hint": "Jeden z filarów jest schowany w niszy przy krawędzi mapy."
+    },
+    {
+     "loc": "Qimah Reservoir",
+     "type": "F",
+     "do": "Zabij Azmadiego, Grand Barya."
+    }
+   ]
+  },
+  {
+   "name": "Doryani's Contingency",
+   "lvl": "54-65",
+   "steps": [
+    {
+     "loc": "The Glade",
+     "type": "M",
+     "do": "Pogadaj z NPC."
+    },
+    {
+     "loc": "Ashen Forest",
+     "type": "F",
+     "do": "Wejście do Kriar Village."
+    },
+    {
+     "loc": "Kriar Village",
+     "type": "F",
+     "do": "Zabij Lytharę szybko, Gemcrust Skull.",
+     "reward": "+40 Spirit"
+    },
+    {
+     "loc": "Glacial Tarn",
+     "type": "F",
+     "do": "Zabij Rakkara."
+    },
+    {
+     "loc": "Howling Caves",
+     "type": "B",
+     "do": "Zabij Yeti, Icy Tusks dla Hildy.",
+     "reward": "+2 skill pointy"
+    },
+    {
+     "loc": "Kriar Peaks",
+     "type": "F",
+     "do": "Darmowy unique od Madoxa.",
+     "hint": "Wejdź na szczyt, platforma w dół prowadzi do Etched Ravine."
+    },
+    {
+     "loc": "Etched Ravine",
+     "type": "F",
+     "do": "Zabij Stormgore."
+    },
+    {
+     "loc": "The Cuachic Vault",
+     "type": "F",
+     "do": "Zabij Zelinę i Zolina."
+    },
+    {
+     "loc": "Kingsmarch",
+     "type": "F",
+     "do": "Po 3 interludiach: Hooded One, Oriath, endgame.",
+     "reward": "+2 skill pointy",
+     "build": [
+      {
+       "lvl": "~65",
+       "t": "Endgame",
+       "d": "Ascendancy 4 (moja propozycja): Imploding Impacts. Endgame w poradnikach: Resonating Shield, Shield Charge, Magma Barrier, Berserk."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "gemRules": [
+  {
+   "t": "Uncut Skill Gem",
+   "d": "Gem lvl X: albo wycinasz nowy skill (tier do X), albo podnosisz istniejący skill do lvl X. Tiery skilli: 1, 3, 5, 7, 9, 11, 13."
+  },
+  {
+   "t": "Kiedy podnosić",
+   "d": "Najpierw główny skill do czyszczenia, potem skill na bossa, potem herald. Nie podnoś skilla, który i tak wymienisz."
+  },
+  {
+   "t": "Odkładaj wysokie gemy",
+   "d": "Gem wyższego poziomu nie musi iść od razu. Zostaw go na skill, który dopiero dojdzie (tu: lvl 7 na Freezing Mark, lvl 9 na Ice Shot)."
+  },
+  {
+   "t": "Support gemy",
+   "d": "Nie mają leveli. Wyższy tier to osobny, mocniejszy gem (np. Elemental Armament I i II). Uncut Support tier N daje dostęp do supportów do N."
+  },
+  {
+   "t": "Kiedy dodawać supporty",
+   "d": "Od razu, gdy masz uncut. Pusty slot to stracone obrażenia. Kolejność: główny skill, skill na bossa, herald."
+  },
+  {
+   "t": "Sloty",
+   "d": "Każdy skill ma 2 sloty. Lesser / Greater / Perfect Jeweller's Orb ustawia 3 / 4 / 5. Dawaj na główne skille."
+  },
+  {
+   "t": "Atrybuty",
+   "d": "Każdy support dodaje +5 do wymagań atrybutu skilla w swoim kolorze. Brakuje Dex/Int? Weź atrybuty w drzewku albo support innego koloru."
+  },
+  {
+   "t": "Duplikaty",
+   "d": "Ten sam support możesz dać na kilka skilli naraz."
+  },
+  {
+   "t": "Spirit gemy",
+   "d": "Też się levelują (Uncut Spirit Gem). Supporty na nich mogą zwiększać rezerwację Spirit."
+  },
+  {
+   "t": "Kalguuran skille",
+   "d": "Grim Pillars i inne Kalguuran skille nie są z uncut gemów: craftujesz je z Remnants po queście Farrowa w Akcie 4, z trzech run."
+  }
+ ],
+ "gems": [
+  {
+   "name": "Akt 1",
+   "groups": [
+    {
+     "t": "Skille",
+     "items": [
+      {
+       "lvl": "1",
+       "t": "Mace Strike",
+       "d": "Start, na bossy."
+      },
+      {
+       "lvl": "~2",
+       "t": "Rolling Slam",
+       "d": "Czyszczenie. Pierwszy gem lvl 3 na niego."
+      },
+      {
+       "lvl": "~3",
+       "t": "Boneshatter",
+       "d": "Pakiety i stun."
+      },
+      {
+       "lvl": "~13",
+       "t": "Perfect Strike",
+       "d": "Gem lvl 5, na bossy."
+      }
+     ]
+    },
+    {
+     "t": "Supporty",
+     "items": [
+      {
+       "lvl": "~3",
+       "t": "Rapid Attacks I + Brutality I",
+       "d": "Na Rolling Slam."
+      },
+      {
+       "lvl": "~5",
+       "t": "Impact Shockwave + Magnified Area I",
+       "d": "Na Boneshatter."
+      },
+      {
+       "lvl": "~9",
+       "t": "Rage I",
+       "d": "Na Mace Strike."
+      }
+     ]
+    },
+    {
+     "t": "Spirit",
+     "items": [
+      {
+       "lvl": "~11",
+       "t": "Herald of Ash",
+       "d": "Freythorn (+30 Spirit). Magnified Area + Prolonged Duration, gdy masz supporty."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akt 2",
+   "groups": [
+    {
+     "t": "Skille",
+     "items": [
+      {
+       "lvl": "~20",
+       "t": "Shield Wall",
+       "d": "Główne obrażenia od Aktu 2."
+      },
+      {
+       "lvl": "~20",
+       "t": "Infernal Cry",
+       "d": "Rage, wysadza Shield Wall, dodaje ogień."
+      },
+      {
+       "lvl": "~22",
+       "t": "Fortifying Cry",
+       "d": "Guard i Shield Wave przy trafieniu tarczą."
+      }
+     ]
+    },
+    {
+     "t": "Supporty",
+     "items": [
+      {
+       "lvl": "",
+       "t": "Tireless + Raging Cry",
+       "d": "Na Infernal Cry (wg SpudTheKing)."
+      },
+      {
+       "lvl": "",
+       "t": "Bez Brutality",
+       "d": "Na Shield Wall nie dawaj Brutality."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akt 3-4",
+   "groups": [
+    {
+     "t": "Podnoszenie",
+     "items": [
+      {
+       "lvl": "",
+       "t": "Shield Wall > warcry",
+       "d": "Najpierw Shield Wall, warcry podnoś, gdy starcza many."
+      }
+     ]
+    },
+    {
+     "t": "Spirit",
+     "items": [
+      {
+       "lvl": "~36",
+       "t": "Berserk albo War Banner",
+       "d": "Z Azak Bog. War Banner, gdy masz więcej Spirit z gearu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Endgame",
+   "groups": [
+    {
+     "t": "Skille z poradników",
+     "items": [
+      {
+       "lvl": "",
+       "t": "Shield Wall, Resonating Shield, Fortifying Cry, Infernal Cry",
+       "d": "Rdzeń buildu."
+      },
+      {
+       "lvl": "",
+       "t": "Shield Charge",
+       "d": "Ruch."
+      },
+      {
+       "lvl": "",
+       "t": "Magma Barrier, Berserk, Encase in Jade",
+       "d": "Obrona i buffy."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "regex": {
+  "r": "\\d+% i.+mov|lee skills$|s: shi|maces|d armo",
+  "parts": [
+   [
+    "\\d+% i.+mov",
+    "Movement Speed (buty)"
+   ],
+   [
+    "lee skills$",
+    "+# to Level of all Melee Skills"
+   ],
+   [
+    "s: shi",
+    "każda tarcza (Item Class: Shields)"
+   ],
+   [
+    "maces",
+    "każda buława, jedno- i dwuręczna"
+   ],
+   [
+    "d armo",
+    "% increased Armour"
+   ]
+  ],
+  "note": "Ułożony pod ten build (43 znaki), przetestowany na przykładowych itemach. Nie łapie Energy Shield, Spell, Minion ani samego Life/resów."
+ }
+}

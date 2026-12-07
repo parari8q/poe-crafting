@@ -64,5 +64,16 @@
   "steps": 95,
   "counted": 92,
   "note": "Mercenary Tactician: kusza w Aktach 1-2, potem miniony z Supporting Fire. Drzewko, gemy i gear z kodu PoB, etapy od autora."
+ },
+ {
+  "id": "poe2-shieldwall-warbringer-05",
+  "game": "Path of Exile 2",
+  "build": "Shield Wall Warbringer (Warrior)",
+  "patch": "0.5.x (Akty 1-4 + Interludia)",
+  "updated": "2026-12-07",
+  "acts": 7,
+  "steps": 95,
+  "counted": 92,
+  "note": "Warrior Warbringer: buława w Akcie 1, od Aktu 2 tarcza, Shield Wall i warcry. Złożony z kilku poradników (bez kodu PoB)."
  }
 ]

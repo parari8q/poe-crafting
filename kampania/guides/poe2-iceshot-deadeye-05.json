@@ -119,18 +119,44 @@
        "d": "Rapid Attacks I i Elemental Armament I na Lightning Arrow, Concentrated Area na Lightning Rod, drugi Elemental Armament I na Rod."
       }
      ],
-     "hint": "Boss jest na północ od startu. Mud Burrow i obóz z gemem są po lewej i prawej od startu (strony się zamieniają)."
+     "hint": "Boss jest na północ od startu. Mud Burrow i obóz z gemem są po lewej i prawej od startu (strony się zamieniają).",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 1 · Mysterious Campsite (skrzynia w obozowisku)",
+       "kind": "skill",
+       "do": "Wytnij Frost Bomb (na bossy, exposure)."
+      }
+     ]
     },
     {
      "loc": "The Mud Burrow",
      "type": "P",
-     "do": "The Devourer daje tylko słaby gem."
+     "do": "The Devourer daje tylko słaby gem.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 2 · The Devourer, nagroda po zgłoszeniu w obozie",
+       "kind": "skill",
+       "do": "Lokacja opcjonalna w tym prowadniku. Jeśli tu wejdziesz: podnieś główny skill do poziomu tego gemu albo zachowaj."
+      },
+      {
+       "src": "Uncut Support Gem lvl 1 · nagroda za The Devourer",
+       "kind": "support",
+       "do": "Lokacja opcjonalna w tym prowadniku. Jeśli tu wejdziesz: zachowaj: przyda się, gdy dojdzie nowy skill."
+      }
+     ]
     },
     {
      "loc": "The Grelwood",
      "type": "F",
      "do": "Chata Areagne: kocioł, flaski, zabij Areagne. Brambleghasta pomiń.",
-     "hint": "4 miejsca w układzie rombu. Rzeka prowadzi do Red Vale, świecące korzenie do Tree of Souls, pomarańczowe grzyby do Grim Tangle. Wejście do Red Vale zwykle w tej samej ćwiartce co arena Brambleghasta."
+     "hint": "4 miejsca w układzie rombu. Rzeka prowadzi do Red Vale, świecące korzenie do Tree of Souls, pomarańczowe grzyby do Grim Tangle. Wejście do Red Vale zwykle w tej samej ćwiartce co arena Brambleghasta.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · Areagne's Hut (zabij rare przy chacie)",
+       "kind": "support",
+       "do": "Rapid Attacks I → do Lightning Arrow."
+      }
+     ]
     },
     {
      "loc": "The Red Vale",
@@ -143,7 +169,14 @@
        "d": "Lightning Arrow."
       }
      ],
-     "hint": "Mapa mniej więcej okrągła, obeliski rozrzucone, idź pętlą. Jeden bywa w środku przy krwawej rzece."
+     "hint": "Mapa mniej więcej okrągła, obeliski rozrzucone, idź pętlą. Jeden bywa w środku przy krwawej rzece.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 3 · The Rust King (boss)",
+       "kind": "skill",
+       "do": "Podnieś Lightning Arrow do lvl 3."
+      }
+     ]
     },
     {
      "loc": "The Grelwood (Tree of Souls)",
@@ -154,7 +187,14 @@
      "loc": "The Grim Tangle",
      "type": "F",
      "do": "Idź z Uną przez korzenie. Druida pomiń.",
-     "hint": "Start na jednym końcu, wyjście na drugim. Idź w stronę, w którą mapa się otwiera, albo przeciwnie do wejścia."
+     "hint": "Start na jednym końcu, wyjście na drugim. Idź w stronę, w którą mapa się otwiera, albo przeciwnie do wejścia.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · The Rotten Druid (opcjonalny boss)",
+       "kind": "support",
+       "do": "Elemental Armament I → do Lightning Arrow."
+      }
+     ]
     },
     {
      "loc": "Cemetery of the Eternals",
@@ -167,13 +207,27 @@
        "d": "Lightning Rod."
       }
      ],
-     "hint": "Grobowce są przy bocznych ścianach. Często jeden jest przy tej samej ścianie co arena Lachlanna, więc zacznij od niej."
+     "hint": "Grobowce są przy bocznych ścianach. Często jeden jest przy tej samej ścianie co arena Lachlanna, więc zacznij od niej.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 3 · Lachlann (boss)",
+       "kind": "skill",
+       "do": "Podnieś Lightning Rod do lvl 3."
+      }
+     ]
     },
     {
      "loc": "Tomb of the Consort",
      "type": "F",
      "do": "Zabij Asinię, klucz 1.",
-     "hint": "Asinia zwykle przy górnej krawędzi, czasem w środku. Idź korytarzami do środka, potem w górę."
+     "hint": "Asinia zwykle przy górnej krawędzi, czasem w środku. Idź korytarzami do środka, potem w górę.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · Haunted Treasure (zabij rare)",
+       "kind": "support",
+       "do": "Concentrated Area → do Lightning Rod."
+      }
+     ]
     },
     {
      "loc": "Mausoleum of the Praetor",
@@ -193,7 +247,14 @@
        "d": "Escape Shot."
       }
      ],
-     "hint": "Ważne miejsca są przy rogach, trzymaj się krawędzi. Do Crowbella prowadzą krwawe ślady i wąski przesmyk. Drogowskaz wskazuje Ogham Farmlands."
+     "hint": "Ważne miejsca są przy rogach, trzymaj się krawędzi. Do Crowbella prowadzą krwawe ślady i wąski przesmyk. Drogowskaz wskazuje Ogham Farmlands.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · Dryadic Ritual (zabij dryady)",
+       "kind": "support",
+       "do": "Elemental Armament I (druga kopia) → do Lightning Rod."
+      }
+     ]
     },
     {
      "loc": "Freythorn",
@@ -207,14 +268,28 @@
        "d": "Herald of Thunder. Mocno poprawia czyszczenie."
       }
      ],
-     "hint": "Po rytuale szarańcza leci do najbliższego następnego. Arena bossa często naprzeciw wejścia."
+     "hint": "Po rytuale szarańcza leci do najbliższego następnego. Arena bossa często naprzeciw wejścia.",
+     "gems": [
+      {
+       "src": "Uncut Spirit Gem · The King in the Mists (razem z +30 Spirit)",
+       "kind": "spirit",
+       "do": "Wytnij Herald of Thunder."
+      }
+     ]
     },
     {
      "loc": "Ogham Farmlands",
      "type": "F",
      "do": "Una's Lute z domu Uny, oddaj jej w mieście.",
      "reward": "+2 skill pointy",
-     "hint": "Wyjście zawsze na ścianie naprzeciw wejścia. Dom Uny jest za długą chatą i wozem blokującym drogę."
+     "hint": "Wyjście zawsze na ścianie naprzeciw wejścia. Dom Uny jest za długą chatą i wozem blokującym drogę.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 4 · zasadzka przy Crop Circle",
+       "kind": "skill",
+       "do": "Wytnij Ice-Tipped Arrows albo podnieś Lightning Arrow do lvl 4."
+      }
+     ]
     },
     {
      "loc": "Ogham Village",
@@ -228,13 +303,32 @@
        "d": "Załóż, ale nie wkładaj currency. Regal/Alch/Exalt chowaj do 16 lvl."
       }
      ],
-     "hint": "Arena Executionera zawsze na północy: trzymaj się prawej ściany od wejścia. Renly's Tools w pokoju przy checkpoincie, zwykle przy północnej ścianie."
+     "hint": "Arena Executionera zawsze na północy: trzymaj się prawej ściany od wejścia. Renly's Tools w pokoju przy checkpoincie, zwykle przy północnej ścianie.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · The Executioner (boss)",
+       "kind": "support",
+       "do": "Concentrated Area (druga kopia) → zachowaj do Herald of Thunder (Freythorn)."
+      },
+      {
+       "src": "Uncut Skill Gem lvl 5 · uratowanie Leitis (quest)",
+       "kind": "skill",
+       "do": "Podnieś Lightning Rod albo Lightning Arrow do lvl 5. Jeśli są niżej niż 3: Barrage."
+      }
+     ]
     },
     {
      "loc": "The Manor Ramparts",
      "type": "F",
      "do": "Support gem z szubienicy.",
-     "hint": "Ścieżka w kształcie U. Gdy mapa otwiera się na południowy zachód, wejście do Manor jest na północy lub północnym wschodzie."
+     "hint": "Ścieżka w kształcie U. Gdy mapa otwiera się na południowy zachód, wejście do Manor jest na północy lub północnym wschodzie.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · The Gallows (wisielec)",
+       "kind": "support",
+       "do": "Magnified Area I → zachowaj do Ice-Tipped Arrows (ok. 14 lvl)."
+      }
+     ]
     },
     {
      "loc": "Ogham Manor",
@@ -273,7 +367,14 @@
        "d": "Chain II na Lightning Arrow, Elemental Armament II na Rod, Lightning Arrow i Herald."
       }
      ],
-     "hint": "Sprawdź, w którą stronę przechyla się obóz, i trzymaj się tej ściany aż do wąskiego kanionu z areną."
+     "hint": "Sprawdź, w którą stronę przechyla się obóz, i trzymaj się tej ściany aż do wąskiego kanionu z areną.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 2 · Devastated Camp (obóz)",
+       "kind": "support",
+       "do": "Zachowaj na tier II."
+      }
+     ]
     },
     {
      "loc": "The Ardura Caravan",
@@ -308,7 +409,14 @@
      "loc": "Traitor's Passage",
      "type": "F",
      "do": "Za papierami do Balbali, weź Balbala's Barya.",
-     "hint": "Idź za żółtymi papierowymi pieczęciami na ścianach. W połowie skrzyżowanie z filarem: jedna droga do Balbali, druga do Halani Gates."
+     "hint": "Idź za żółtymi papierowymi pieczęciami na ścianach. W połowie skrzyżowanie z filarem: jedna droga do Balbali, druga do Halani Gates.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 6 · Bellchest (skrzynia z dzwonem)",
+       "kind": "skill",
+       "do": "Odłóż (gemy lvl 6-7 przydadzą się na 31 lvl)."
+      }
+     ]
     },
     {
      "loc": "Trial of the Sekhemas",
@@ -339,7 +447,14 @@
      "loc": "The Bone Pits",
      "type": "F",
      "do": "Hieny do Sun Clan Relic, Iktab przed Ekbabem, Mastodon Tusks.",
-     "hint": "Boss mniej więcej w linii z wejściem: za łukiem z kości idź do przeciwległej ściany i szukaj przejścia."
+     "hint": "Boss mniej więcej w linii z wejściem: za łukiem z kości idź do przeciwległej ściany i szukaj przejścia.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 2 · quest A Theft of Ivory (nagroda w karawanie)",
+       "kind": "support",
+       "do": "Chain II → do Lightning Arrow."
+      }
+     ]
     },
     {
      "loc": "Keth",
@@ -372,7 +487,14 @@
        "d": "Zachowaj na Snipe."
       }
      ],
-     "hint": "Dwa prostokąty i para mostów. Kafel bossa wygląda jak korona, zwykle skierowany na północny wschód."
+     "hint": "Dwa prostokąty i para mostów. Kafel bossa wygląda jak korona, zwykle skierowany na północny wschód.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 2 · quest The City of Seven Waters (nagroda w karawanie)",
+       "kind": "support",
+       "do": "Elemental Armament II → do Lightning Rod."
+      }
+     ]
     },
     {
      "loc": "Valley of the Titans",
@@ -451,7 +573,19 @@
        "d": "Freezing Mark lvl 7, Freezing Salvo lvl 7-8, dwa gemy lvl 5-6, 4-5 supportów."
       }
      ],
-     "hint": "Liniowa. Miasto po przeciwnej stronie od wejścia: idź do dalekiej ściany i wzdłuż niej. Rootdredge zwykle w pierwszej 1/3."
+     "hint": "Liniowa. Miasto po przeciwnej stronie od wejścia: idź do dalekiej ściany i wzdłuż niej. Rootdredge zwykle w pierwszej 1/3.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 9 · Rootridge (rare przy rytuale)",
+       "kind": "skill",
+       "do": "Wytnij Ice Shot (zamiana z Lightning Arrow na 31 lvl)."
+      },
+      {
+       "src": "Lesser Jeweller's Orb · Orok Campfire",
+       "kind": "jew",
+       "do": "Na Snipe, jeśli nie ma jeszcze 4. gniazda. Inaczej na Ice Shot."
+      }
+     ]
     },
     {
      "loc": "Ziggurat Encampment",
@@ -496,7 +630,14 @@
      "type": "B",
      "do": "Zabij Ignagduk, Gembloom Skull.",
      "reward": "+30 Spirit",
-     "hint": "Podziel mapę na 4 części: Ignagduk zwykle w prawej górnej."
+     "hint": "Podziel mapę na 4 części: Ignagduk zwykle w prawej górnej.",
+     "gems": [
+      {
+       "src": "Uncut Spirit Gem · Ignagduk (razem z +30 Spirit)",
+       "kind": "spirit",
+       "do": "Wytnij Herald of Ice i odłóż (zamiana na 31 lvl), jeśli nie zrobiłaś tego w The Lost City."
+      }
+     ]
     },
     {
      "loc": "Chimeral Wetlands",
@@ -577,7 +718,14 @@
        "d": "Stawiaj na miejscu bossa. Charged Mark na Freezing Mark z pierwszego supportu lvl 5."
       }
      ],
-     "hint": "To samo miejsce co Drowned City, w przeszłości. Do Napuatzi prowadzą płaskie kamienne bloki. Wejście do Aggorat zaraz za checkpointem."
+     "hint": "To samo miejsce co Drowned City, w przeszłości. Do Napuatzi prowadzą płaskie kamienne bloki. Wejście do Aggorat zaraz za checkpointem.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 10 · quest Treasures of Utzaal",
+       "kind": "skill",
+       "do": "Podnieś Ice Shot albo Snipe do lvl 10."
+      }
+     ]
     },
     {
      "loc": "Aggorat",
@@ -607,7 +755,14 @@
      "loc": "Isle of Kin",
      "type": "F",
      "do": "Przejście. Blind Beast pomiń.",
-     "hint": "Zejdź z doku i idź w przeciwną stronę. Wejście do Volcanic Warrens na ścianie najdalszej od startu."
+     "hint": "Zejdź z doku i idź w przeciwną stronę. Wejście do Volcanic Warrens na ścianie najdalszej od startu.",
+     "gems": [
+      {
+       "src": "Lesser Jeweller's Orb · interakcja przy zewnętrznym murze",
+       "kind": "jew",
+       "do": "Na Ice Shot albo Freezing Mark."
+      }
+     ]
     },
     {
      "loc": "Volcanic Warrens",

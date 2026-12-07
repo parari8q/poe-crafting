@@ -96,7 +96,14 @@
      "type": "F",
      "do": "Gem z ogniska. Zabij Beirę (Frostblood Ritual).",
      "reward": "+10% Cold Res",
-     "hint": "Boss jest na północ od startu. Mud Burrow i obóz z gemem są po lewej i prawej od startu (strony się zamieniają)."
+     "hint": "Boss jest na północ od startu. Mud Burrow i obóz z gemem są po lewej i prawej od startu (strony się zamieniają).",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 1 · Mysterious Campsite (skrzynia w obozowisku)",
+       "kind": "skill",
+       "do": "Zachowaj albo podnieś skill startowy."
+      }
+     ]
     },
     {
      "loc": "The Mud Burrow",
@@ -107,6 +114,18 @@
        "lvl": "~3",
        "t": "Support z Devourera",
        "d": "Brutality I (pod skill obrażeń)."
+      }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 2 · The Devourer, nagroda po zgłoszeniu w obozie",
+       "kind": "skill",
+       "do": "Zachowaj (pierwszy mocny gem to Bone Cage z Rust Kinga)."
+      },
+      {
+       "src": "Uncut Support Gem lvl 1 · nagroda za The Devourer",
+       "kind": "support",
+       "do": "Brutality I → do Bone Cage."
       }
      ]
     },
@@ -121,6 +140,13 @@
        "t": "Support od Areagne",
        "d": "Spell Cascade, zachowaj pod Bone Cage."
       }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · Areagne's Hut (zabij rare przy chacie)",
+       "kind": "support",
+       "do": "Spell Cascade → do Bone Cage."
+      }
      ]
     },
     {
@@ -133,6 +159,13 @@
        "lvl": "~8",
        "t": "Gem lvl 3 (Rust King)",
        "d": "Bone Cage + Brutality I + Spell Cascade. Bone Cage przypina moby do ziemi."
+      }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 3 · The Rust King (boss)",
+       "kind": "skill",
+       "do": "Wytnij Bone Cage (główny skill Aktu 1)."
       }
      ]
     },
@@ -152,6 +185,13 @@
        "t": "Support z Rotten Druida",
        "d": "Corrosion, później na Ravenous Swarm. Warto zabić druida."
       }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · The Rotten Druid (opcjonalny boss)",
+       "kind": "support",
+       "do": "Corrosion → zachowaj do Ravenous Swarm (Freythorn)."
+      }
      ]
     },
     {
@@ -165,13 +205,27 @@
        "t": "Darmowy ring",
        "d": "Otwórz dwa duże groby przy checkpoincie, ring daj Transmutation i Augmentation."
       }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 3 · Lachlann (boss)",
+       "kind": "skill",
+       "do": "Podnieś Bone Cage do lvl 3."
+      }
      ]
     },
     {
      "loc": "Tomb of the Consort",
      "type": "F",
      "do": "Zabij Asinię, klucz 1.",
-     "hint": "Asinia zwykle przy górnej krawędzi, czasem w środku. Idź korytarzami do środka, potem w górę."
+     "hint": "Asinia zwykle przy górnej krawędzi, czasem w środku. Idź korytarzami do środka, potem w górę.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · Haunted Treasure (zabij rare)",
+       "kind": "support",
+       "do": "Multishot I → zachowaj do Bonestorm (od Leitis)."
+      }
+     ]
     },
     {
      "loc": "Mausoleum of the Praetor",
@@ -184,7 +238,14 @@
      "type": "F",
      "do": "Zabij The Crowbell.",
      "reward": "+2 skill pointy",
-     "hint": "Ważne miejsca są przy rogach, trzymaj się krawędzi. Do Crowbella prowadzą krwawe ślady i wąski przesmyk. Drogowskaz wskazuje Ogham Farmlands."
+     "hint": "Ważne miejsca są przy rogach, trzymaj się krawędzi. Do Crowbella prowadzą krwawe ślady i wąski przesmyk. Drogowskaz wskazuje Ogham Farmlands.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · Dryadic Ritual (zabij dryady)",
+       "kind": "support",
+       "do": "Brutality I (druga kopia) → zachowaj do Bonestorm."
+      }
+     ]
     },
     {
      "loc": "Freythorn",
@@ -198,6 +259,13 @@
        "t": "Spirit",
        "d": "Ravenous Swarm + Corrosion (armour break, ok. 20% więcej obrażeń)."
       }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Spirit Gem · The King in the Mists (razem z +30 Spirit)",
+       "kind": "spirit",
+       "do": "Wytnij Ravenous Swarm (z Corrosion)."
+      }
      ]
     },
     {
@@ -205,7 +273,14 @@
      "type": "F",
      "do": "Una's Lute z domu Uny, oddaj jej w mieście.",
      "reward": "+2 skill pointy",
-     "hint": "Wyjście zawsze na ścianie naprzeciw wejścia. Dom Uny jest za długą chatą i wozem blokującym drogę."
+     "hint": "Wyjście zawsze na ścianie naprzeciw wejścia. Dom Uny jest za długą chatą i wozem blokującym drogę.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 4 · zasadzka przy Crop Circle",
+       "kind": "skill",
+       "do": "Podnieś Bone Cage do lvl 4."
+      }
+     ]
     },
     {
      "loc": "Ogham Village",
@@ -219,6 +294,18 @@
        "t": "Gem lvl 5 (Leitis)",
        "d": "Bonestorm + Brutality I + Multishot I. Bone Cage podnieś do lvl 5."
       }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · The Executioner (boss)",
+       "kind": "support",
+       "do": "Zachowaj na Entangle."
+      },
+      {
+       "src": "Uncut Skill Gem lvl 5 · uratowanie Leitis (quest)",
+       "kind": "skill",
+       "do": "Wytnij Bonestorm (rare i bossy). Bone Cage podnieś do lvl 5 kolejnym gemem."
+      }
      ]
     },
     {
@@ -231,6 +318,13 @@
        "lvl": "~13",
        "t": "Support z szubienicy",
        "d": "Rapid Casting I na Bonestorm albo Armour Demolisher I na Ravenous Swarm."
+      }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · The Gallows (wisielec)",
+       "kind": "support",
+       "do": "Rapid Casting I → do Bonestorm (albo Armour Demolisher I do Ravenous Swarm)."
       }
      ]
     },
@@ -266,6 +360,13 @@
        "t": "Drzewko",
        "d": "Wildsurge Incantation (Accelerated Growth). Węzły podróży na zmianę Str i Int pod Entangle."
       }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 2 · Devastated Camp (obóz)",
+       "kind": "support",
+       "do": "Accelerated Growth → do Entangle."
+      }
      ]
     },
     {
@@ -296,7 +397,14 @@
      "loc": "Traitor's Passage",
      "type": "F",
      "do": "Za papierami do Balbali, weź Balbala's Barya.",
-     "hint": "Idź za żółtymi papierowymi pieczęciami na ścianach. W połowie skrzyżowanie z filarem: jedna droga do Balbali, druga do Halani Gates."
+     "hint": "Idź za żółtymi papierowymi pieczęciami na ścianach. W połowie skrzyżowanie z filarem: jedna droga do Balbali, druga do Halani Gates.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 6 · Bellchest (skrzynia z dzwonem)",
+       "kind": "skill",
+       "do": "Wytnij Entangle, jeśli jeszcze nie masz. Jeśli masz: Spell Totem."
+      }
+     ]
     },
     {
      "loc": "Trial of the Sekhemas",
@@ -327,7 +435,14 @@
      "loc": "The Bone Pits",
      "type": "F",
      "do": "Hieny do Sun Clan Relic, Iktab przed Ekbabem, Mastodon Tusks.",
-     "hint": "Boss mniej więcej w linii z wejściem: za łukiem z kości idź do przeciwległej ściany i szukaj przejścia."
+     "hint": "Boss mniej więcej w linii z wejściem: za łukiem z kości idź do przeciwległej ściany i szukaj przejścia.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 2 · quest A Theft of Ivory (nagroda w karawanie)",
+       "kind": "support",
+       "do": "Urgent Totems → do Spell Totem."
+      }
+     ]
     },
     {
      "loc": "Keth",
@@ -353,7 +468,14 @@
      "loc": "Buried Shrines",
      "type": "F",
      "do": "Zabij Azariana, Essence of Water dla Zarki.",
-     "hint": "Dwa prostokąty i para mostów. Kafel bossa wygląda jak korona, zwykle skierowany na północny wschód."
+     "hint": "Dwa prostokąty i para mostów. Kafel bossa wygląda jak korona, zwykle skierowany na północny wschód.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 2 · quest The City of Seven Waters (nagroda w karawanie)",
+       "kind": "support",
+       "do": "Efficiency → do Spell Totem."
+      }
+     ]
     },
     {
      "loc": "Valley of the Titans",
@@ -411,7 +533,19 @@
      "loc": "Sandswept Marsh",
      "type": "F",
      "do": "Przez bagno do miasta. Rootdredge opcjonalnie (gem lvl 9).",
-     "hint": "Liniowa. Miasto po przeciwnej stronie od wejścia: idź do dalekiej ściany i wzdłuż niej. Rootdredge zwykle w pierwszej 1/3."
+     "hint": "Liniowa. Miasto po przeciwnej stronie od wejścia: idź do dalekiej ściany i wzdłuż niej. Rootdredge zwykle w pierwszej 1/3.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 9 · Rootridge (rare przy rytuale)",
+       "kind": "skill",
+       "do": "Wytnij Spark (od 31 lvl w totemach)."
+      },
+      {
+       "src": "Lesser Jeweller's Orb · Orok Campfire",
+       "kind": "jew",
+       "do": "Czwarte gniazdo w Spell Totem."
+      }
+     ]
     },
     {
      "loc": "Ziggurat Encampment",
@@ -455,6 +589,13 @@
        "lvl": "~33",
        "t": "Belly of the Beast",
        "d": "Od 33 lvl, jeśli obecny chest nie jest lepszy albo nie łata resów."
+      }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Spirit Gem · Ignagduk (razem z +30 Spirit)",
+       "kind": "spirit",
+       "do": "Więcej Spirit na totemy: wytnij aurę albo buff, który daje Spirit (zostaw miejsce na 2 totemy)."
       }
      ]
     },
@@ -523,7 +664,14 @@
      "loc": "Utzaal",
      "type": "F",
      "do": "Zabij Napuatzi. Sacrificial Heart z Vaal Goliatha.",
-     "hint": "To samo miejsce co Drowned City, w przeszłości. Do Napuatzi prowadzą płaskie kamienne bloki. Wejście do Aggorat zaraz za checkpointem."
+     "hint": "To samo miejsce co Drowned City, w przeszłości. Do Napuatzi prowadzą płaskie kamienne bloki. Wejście do Aggorat zaraz za checkpointem.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 10 · quest Treasures of Utzaal",
+       "kind": "skill",
+       "do": "Podnieś Spell Totem albo Spark do lvl 10."
+      }
+     ]
     },
     {
      "loc": "Aggorat",
@@ -560,7 +708,14 @@
      "loc": "Isle of Kin",
      "type": "F",
      "do": "Przejście. Blind Beast pomiń.",
-     "hint": "Zejdź z doku i idź w przeciwną stronę. Wejście do Volcanic Warrens na ścianie najdalszej od startu."
+     "hint": "Zejdź z doku i idź w przeciwną stronę. Wejście do Volcanic Warrens na ścianie najdalszej od startu.",
+     "gems": [
+      {
+       "src": "Lesser Jeweller's Orb · interakcja przy zewnętrznym murze",
+       "kind": "jew",
+       "do": "Czwarte gniazdo w Entangle."
+      }
+     ]
     },
     {
      "loc": "Volcanic Warrens",

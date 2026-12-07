@@ -88,6 +88,13 @@
        "t": "Rolling Magma",
        "d": "Od Nessy, zamiast Fireballa."
       }
+     ],
+     "gems": [
+      {
+       "src": "Gemy po quescie Enemy at the Gate (nagroda albo zakup u NPC w mieście)",
+       "kind": "quest",
+       "do": "• Fireball (lvl 1): Start Witch, też Nessa po Hillocku (Enemy at the Gate). Start.\n• Rolling Magma (lvl 2): Nagroda lub Nessa po Hillocku (Enemy at the Gate). Od Nessy, zamiast Fireballa.\n• Holy Flame Totem, Frostblink, Raise Zombie (lvl 4): Raise Zombie: nagroda lub Nessa po Hillocku (Enemy at the Gate). Kup, jeśli masz scrolle. Frostblink nisko."
+      }
      ]
     },
     {
@@ -107,6 +114,13 @@
        "t": "Nagroda",
        "d": "Summon Raging Spirit i Frostblink za nagrodę. Kup Holy Flame Totem i Animate Weapon (do offhandu, na Labirynt)."
       }
+     ],
+     "gems": [
+      {
+       "src": "Gemy po quescie Breaking Some Eggs (nagroda albo zakup u NPC w mieście)",
+       "kind": "quest",
+       "do": "• Summon Raging Spirit (lvl 4): Nagroda lub Nessa po Mud Flats (Breaking Some Eggs). Nagroda z Mud Flats.\n• Holy Flame Totem, Frostblink, Raise Zombie (lvl 4): Frostblink: tylko nagroda po Mud Flats (Breaking Some Eggs). Holy Flame Totem: Nessa po Mud Flats (Breaking Some Eggs). Kup, jeśli masz scrolle. Frostblink nisko.\n• Animate Weapon (lvl ~5): Nessa po Mud Flats (Breaking Some Eggs). Kup i leveluj, potrzebny do Divine Font w Labiryncie (szansa na Ranged Arms)."
+      }
      ]
     },
     {
@@ -124,6 +138,13 @@
        "lvl": "~5",
        "t": "Nagroda",
        "d": "Summon Phantasm albo Chance to Poison (do offhandu pod PrAW). Drugi kup u Nessy, jeśli jest."
+      }
+     ],
+     "gems": [
+      {
+       "src": "Gemy po quescie Mercy Mission (nagroda albo zakup u NPC w mieście)",
+       "kind": "quest",
+       "do": "• Summon Phantasm (lvl ~5): Nagroda lub Nessa po Hailrake (Mercy Mission). Nagroda z Mud Flats.\n• Chance to Poison (lvl ~5): Nagroda po Hailrake (Mercy Mission). Weź za Hailrake i leveluj w offhandzie od Aktu 1."
       }
      ]
     },
@@ -170,6 +191,13 @@
        "t": "Linki",
        "d": "SRS + Minion Damage + Melee Splash w dowolnym 3-linku. Void Manipulation i Unbound Ailments z The Caged Brute do offhandu."
       }
+     ],
+     "gems": [
+      {
+       "src": "Gemy po quescie The Caged Brute (nagroda albo zakup u NPC w mieście)",
+       "kind": "quest",
+       "do": "• Vitality, Clarity (lvl 10): Clarity: nagroda po Lower Prison / Brutusie (The Caged Brute). Vitality: kup u Nessy po Lower Prison / Brutusie (The Caged Brute). Clarity za nagrodę (trzymaj nisko), Vitality kup.\n• Minion Damage + Melee Splash (lvl 8): Minion Damage: nagroda lub Nessa po Lower Prison / Brutusie (The Caged Brute). Melee Splash: Nessa po Lower Prison / Brutusie (The Caged Brute). Z Summon Raging Spirit w dowolnym 3-linku.\n• Absolution + Minion Damage + Added Lightning (lvl 10): Added Lightning: nagroda lub Nessa po Lower Prison / Brutusie (The Caged Brute). Zamiast SRS.\n• Void Manipulation, Unbound Ailments (lvl ~8): Nagroda lub Nessa po Lower Prison / Brutusie (The Caged Brute). Też do offhandu."
+      }
      ]
     },
     {
@@ -205,6 +233,13 @@
        "lvl": "12",
        "t": "Absolution",
        "d": "Quest The Siren's Cadence startuje tutaj: wróć do miasta i kup Absolution, Flesh i Bone Offering u Nessy. Absolution + Minion Damage + Added Lightning."
+      }
+     ],
+     "gems": [
+      {
+       "src": "Gemy po quescie The Siren's Cadence (nagroda albo zakup u NPC w mieście)",
+       "kind": "quest",
+       "do": "• Absolution (lvl 12): Kup u Nessy od Cavern of Wrath (The Siren's Cadence). Od tej pory główny skill. Wymaga Str i Int.\n• Flesh Offering, Bone Offering (lvl 10): Flesh Offering: nagroda lub Nessa, Bone Offering: Nessa, oba od Cavern of Wrath (The Siren's Cadence). Flesh Offering do użycia, Bone Offering w offhandzie do levelowania."
       }
      ]
     },
@@ -268,7 +303,14 @@
      "type": "F",
      "do": "Trial, potem Fidelitas. Baleful Gem dla Heleny.",
      "reward": "Trial 2/6, gemy lvl 16",
-     "hint": "Trial jest po przeciwnej stronie niż boss. Fidelitas na końcu długiej wąskiej ścieżki."
+     "hint": "Trial jest po przeciwnej stronie niż boss. Fidelitas na końcu długiej wąskiej ścieżki.",
+     "gems": [
+      {
+       "src": "Gemy po quescie Intruders in Black (nagroda albo zakup u NPC w mieście)",
+       "kind": "quest",
+       "do": "• Raise Zombie, Desecrate (lvl ~17): Desecrate: nagroda po Fidelitas (Intruders in Black) albo Yeena po dotarciu do Vaal Ruins (The Root of the Problem). Zombie w gearze, Desecrate w dowolnym sockecie, nisko."
+      }
+     ]
     },
     {
      "loc": "The Broken Bridge",
@@ -325,7 +367,14 @@
      "loc": "The Weaver's Chambers",
      "type": "F",
      "do": "Do Weaver's Nest, zabij The Weaver.",
-     "reward": "Gemy lvl 18"
+     "reward": "Gemy lvl 18",
+     "gems": [
+      {
+       "src": "Gemy po quescie Sharp and Cruel (nagroda albo zakup u NPC w mieście)",
+       "kind": "quest",
+       "do": "• Faster Casting (lvl ~17): Nagroda lub Yeena po Weaver (Sharp and Cruel). Zamiast Added Lightning na Absolution.\n• Minion Life (lvl ~17): Yeena po Weaver (Sharp and Cruel). Na zombie.\n• Controlled Destruction (lvl ~17): Nagroda lub Yeena po Weaver (Sharp and Cruel). Kup na 4-link Absolution."
+      }
+     ]
     },
     {
      "loc": "The Wetlands",
@@ -336,7 +385,14 @@
     {
      "loc": "The Vaal Ruins",
      "type": "F",
-     "do": "Kliknij Ancient Seal (fioletowa kula), wyjście do Northern Forest."
+     "do": "Kliknij Ancient Seal (fioletowa kula), wyjście do Northern Forest.",
+     "gems": [
+      {
+       "src": "Gemy po quescie The Root of the Problem (nagroda albo zakup u NPC w mieście)",
+       "kind": "quest",
+       "do": "• Summon Skitterbots (lvl 13): Yeena po dotarciu do Vaal Ruins (The Root of the Problem). Od Yeeny.\n• Raise Zombie, Desecrate (lvl ~17): Desecrate: nagroda po Fidelitas (Intruders in Black) albo Yeena po dotarciu do Vaal Ruins (The Root of the Problem). Zombie w gearze, Desecrate w dowolnym sockecie, nisko."
+      }
+     ]
     },
     {
      "loc": "The Northern Forest",
@@ -386,7 +442,14 @@
      "loc": "The Crematorium",
      "type": "F",
      "do": "Trial, zabij Piety, Tolman's Bracelet do Clarissy po Sewer Keys.",
-     "reward": "Trial 4/6"
+     "reward": "Trial 4/6",
+     "gems": [
+      {
+       "src": "Gemy po quescie Lost in Love (nagroda albo zakup u NPC w mieście)",
+       "kind": "quest",
+       "do": "• Purity of Elements (lvl 23): Nagroda po Piety w Crematorium (Lost in Love). Od Maramoi.\n• Convocation (lvl 31): Siosa w Library po Lost in Love (Lost in Love). Z Library. Przyciąga miniony."
+      }
+     ]
     },
     {
      "loc": "The Sewers",
@@ -436,6 +499,13 @@
        "t": "Hideout i bench",
        "d": "Zrób hideout, postaw crafting bench i craftuj resy na wolnych suffixach."
       }
+     ],
+     "gems": [
+      {
+       "src": "Gemy po quescie Sever the Right Hand (nagroda albo zakup u NPC w mieście)",
+       "kind": "quest",
+       "do": "• Bladefall (lvl 28): Clarissa po Gravicius (Sever the Right Hand). Wersja zwykła, Bladefall of Trarthus jest z Mercenaries / trade.\n• Raise Spectre (lvl 28): Nagroda lub Clarissa po Gravicius (Sever the Right Hand). Opcjonalnie na spectre."
+      }
      ]
     },
     {
@@ -463,6 +533,13 @@
        "lvl": "31",
        "t": "Library",
        "d": "Kup Convocation, Feeding Frenzy, Physical to Lightning (zamiast Controlled Destruction na 4-linku)."
+      }
+     ],
+     "gems": [
+      {
+       "src": "Gemy po quescie A Fixture of Fate (nagroda albo zakup u NPC w mieście)",
+       "kind": "quest",
+       "do": "• Feeding Frenzy (lvl 31): Nagroda od Siosy albo Clarissa po Library (A Fixture of Fate). Z Library.\n• Physical to Lightning (lvl 31): Witch nie dostaje go wcześniej: Siosa po Library (A Fixture of Fate) albo Lilly Roth (Akt 6). Zamiast Controlled Destruction (4-link) albo Faster Casting (3-link).\n• Pierce (lvl 31): Witch: Siosa po Library (A Fixture of Fate) albo Lilly Roth."
       }
      ]
     },
@@ -523,7 +600,14 @@
      "type": "B",
      "do": "Kliknij Deshret's Spirit przy Hammerstormie.",
      "reward": "+1 skill point",
-     "hint": "Idź torami do żółtego znacznika."
+     "hint": "Idź torami do żółtego znacznika.",
+     "gems": [
+      {
+       "src": "Gemy po quescie Breaking the Seal (nagroda albo zakup u NPC w mieście)",
+       "kind": "quest",
+       "do": "• Summon Stone Golem (lvl 34): Nagroda lub Petarus i Vanja po Deshret's Seal (Breaking the Seal). Nagroda za Deshret's Seal w Akcie 4."
+      }
+     ]
     },
     {
      "loc": "The Crystal Veins",
@@ -562,6 +646,13 @@
        "lvl": "~40",
        "t": "Spell Echo",
        "d": "Nagroda albo Petarus i Vanja: Spell Echo zamiast Faster Casting."
+      }
+     ],
+     "gems": [
+      {
+       "src": "Gemy po quescie The Eternal Nightmare (nagroda albo zakup u NPC w mieście)",
+       "kind": "quest",
+       "do": "• Spell Echo (lvl ~40): Nagroda lub Petarus i Vanja po Malachaiu (The Eternal Nightmare) (koniec Aktu 4). Zamiast Faster Casting na Absolution.\n• Greater Multiple Projectiles (lvl ~40): Nagroda lub Petarus i Vanja po Malachaiu (The Eternal Nightmare)."
       }
      ]
     }

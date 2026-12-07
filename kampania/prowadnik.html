@@ -76,6 +76,7 @@ h1{font-size:clamp(26px,4.4vw,40px);line-height:1.05;letter-spacing:-.01em;margi
 </div>
   <div class="tools" id="tools">
     <label><input type="checkbox" id="fOpt"> Pokaż opcjonalne i „pomiń”</label>
+    <label><input type="checkbox" id="fGem" checked> Gemy przy krokach</label>
     <label><input type="checkbox" id="fBuild" checked> Checkpointy buildu</label>
     <label><input type="checkbox" id="fHint" checked> Gdzie szukać</label>
     <button class="btn" id="next">Następny krok</button>
@@ -114,6 +115,11 @@ ol.route::before{content:"";position:absolute;left:21px;top:14px;bottom:14px;wid
 .bld b{color:var(--ice)}
 .bld .lv{font:700 12px "Alegreya Sans",sans-serif;color:var(--bg);background:var(--ice);border-radius:4px;padding:0 6px;margin-right:6px;white-space:nowrap}
 .hideb .bld{display:none}
+.gemx{margin-top:8px;border-left:3px solid var(--gold);background:light-dark(#f6ecd2,#2a2213);border-radius:0 8px 8px 0;padding:6px 10px}
+.gemx .gs{margin:0;font-size:13px;color:var(--mute)}
+.gemx .gd{margin:2px 0 0;font-weight:700;font-size:15px;white-space:pre-line}
+.gemx.k-support{border-left-color:var(--ice)}.gemx.k-spirit{border-left-color:var(--moss)}.gemx.k-jew{border-left-color:var(--warn)}
+.hideg .gemx{display:none}
 .hint{margin:4px 0 0;font-size:15px;color:var(--mute)}
 .hint b{color:var(--gold);font-weight:700}
 .hideh .hint{display:none}
@@ -306,9 +312,11 @@ function renderRoute(){
     <button class="chk" data-k="${s.key}" aria-pressed="${!!done[s.key]}" aria-label="Zrobione: ${esc(s.loc)}"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="var(--bg)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     <div class="body"><div class="head"><span class="loc">${esc(s.loc)}</span><span class="chip t-${s.type}">${TYPE[s.type]}</span></div>
     <p class="do">${esc(s.do)}</p>${s.hint?`<p class="hint"><b>Gdzie:</b> ${esc(s.hint)}</p>`:''}${s.reward?`<span class="rw">${esc(s.reward)}</span>`:''}
+    ${(s.gems||[]).map(g=>`<div class="gemx k-${esc(g.kind)}"><p class="gs">💎 ${esc(g.src)}</p><p class="gd">${esc(g.do)}</p></div>`).join('')}
     ${(s.build||[]).map(b=>`<div class="bld"><p><span class="lv">lvl ${esc(b.lvl)}</span><b>${esc(b.t)}</b></p><p>${esc(b.d)}</p></div>`).join('')}</div></li>`);
   $('route').innerHTML=rows.join('')||'<li class="empty">Brak kroków.</li>';
   $('route').classList.toggle('hideb',!$('fBuild').checked);
+  $('route').classList.toggle('hideg',!$('fGem').checked);
   $('route').classList.toggle('hideh',!$('fHint').checked);
   $('hnote').hidden=!a.hintNote||!$('fHint').checked;$('hnote').textContent=a.hintNote||'';
   const si=T?T.stages.findIndex(g=>g.acts.includes(act)):-1;
@@ -590,6 +598,7 @@ $('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)re
 $('route').addEventListener('click',e=>{const b=e.target.closest('.chk');if(!b)return;const k=b.dataset.k;if(done[k])delete done[k];else done[k]=true;persist();tmAuto(k);render()});
 $('fOpt').addEventListener('change',renderRoute);
 $('fBuild').addEventListener('change',renderRoute);
+$('fGem').addEventListener('change',renderRoute);
 $('fHint').addEventListener('change',renderRoute);
 $('next').addEventListener('click',()=>{const n=nextStep();if(!n)return;view='route';act=D.acts.findIndex(a=>a.steps.includes(n));render();persist();const el=$('s-'+n.key);if(el)el.scrollIntoView({block:'center',behavior:'smooth'})});
 const h=/^#akt-(\d+)$/.exec(location.hash);if(h&&D.acts[h[1]-1]){act=h[1]-1;view='route'}

@@ -76,17 +76,36 @@
      "type": "F",
      "do": "Gem z ogniska. Zabij Beirę (Frostblood Ritual).",
      "reward": "+10% Cold Res",
-     "hint": "Boss jest na północ od startu. Mud Burrow i obóz z gemem są po lewej i prawej od startu (strony się zamieniają)."
+     "hint": "Boss jest na północ od startu. Mud Burrow i obóz z gemem są po lewej i prawej od startu (strony się zamieniają).",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 1 · Mysterious Campsite (skrzynia w obozowisku)",
+       "kind": "skill",
+       "do": "Wytnij Fragmentation Rounds (pakiety)."
+      }
+     ]
     },
     {
      "loc": "The Mud Burrow",
      "type": "F",
-     "do": "W tym buildzie zrób: zabij The Devourer, daje support gem (Brutality I).",
+     "do": "W tym buildzie zrób: zabij The Devourer i zgłoś się w obozie po nagrodę (skill gem i support gem).",
      "build": [
       {
        "lvl": "~3",
        "t": "Supporty",
        "d": "Fragmentation Rounds: Concentrated Area + Elemental Armament I. Permafrost Bolts: Ice Bite I + Elemental Armament I."
+      }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 2 · The Devourer, nagroda po zgłoszeniu w obozie",
+       "kind": "skill",
+       "do": "Wytnij Permafrost Bolts (bossy, mrożenie)."
+      },
+      {
+       "src": "Uncut Support Gem lvl 1 · nagroda za The Devourer",
+       "kind": "support",
+       "do": "Elemental Armament I → do Fragmentation Rounds."
       }
      ]
     },
@@ -101,13 +120,27 @@
        "t": "Frost Bomb",
        "d": "Frost Bomb na rare i bossy (Cold Exposure)."
       }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · Areagne's Hut (zabij rare przy chacie)",
+       "kind": "support",
+       "do": "Concentrated Area → do Fragmentation Rounds."
+      }
      ]
     },
     {
      "loc": "The Red Vale",
      "type": "F",
      "do": "3 obeliski, trzeci przyzywa Rust Kinga. Portal, Runed Spikes od Renly.",
-     "hint": "Mapa mniej więcej okrągła, obeliski rozrzucone, idź pętlą. Jeden bywa w środku przy krwawej rzece."
+     "hint": "Mapa mniej więcej okrągła, obeliski rozrzucone, idź pętlą. Jeden bywa w środku przy krwawej rzece.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 3 · The Rust King (boss)",
+       "kind": "skill",
+       "do": "Wytnij Frost Bomb (Cold Exposure)."
+      }
+     ]
     },
     {
      "loc": "The Grelwood (Tree of Souls)",
@@ -118,19 +151,40 @@
      "loc": "The Grim Tangle",
      "type": "F",
      "do": "Idź z Uną przez korzenie. Druida pomiń.",
-     "hint": "Start na jednym końcu, wyjście na drugim. Idź w stronę, w którą mapa się otwiera, albo przeciwnie do wejścia."
+     "hint": "Start na jednym końcu, wyjście na drugim. Idź w stronę, w którą mapa się otwiera, albo przeciwnie do wejścia.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · The Rotten Druid (opcjonalny boss)",
+       "kind": "support",
+       "do": "Ice Bite I → do Permafrost Bolts."
+      }
+     ]
     },
     {
      "loc": "Cemetery of the Eternals",
      "type": "F",
      "do": "Zbierz 2 klucze z grobowców, zabij Lachlanna. Pierścień zostaw na ziemi (bez cutscenki).",
-     "hint": "Grobowce są przy bocznych ścianach. Często jeden jest przy tej samej ścianie co arena Lachlanna, więc zacznij od niej."
+     "hint": "Grobowce są przy bocznych ścianach. Często jeden jest przy tej samej ścianie co arena Lachlanna, więc zacznij od niej.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 3 · Lachlann (boss)",
+       "kind": "skill",
+       "do": "Podnieś Fragmentation Rounds do lvl 3."
+      }
+     ]
     },
     {
      "loc": "Tomb of the Consort",
      "type": "F",
      "do": "Zabij Asinię, klucz 1.",
-     "hint": "Asinia zwykle przy górnej krawędzi, czasem w środku. Idź korytarzami do środka, potem w górę."
+     "hint": "Asinia zwykle przy górnej krawędzi, czasem w środku. Idź korytarzami do środka, potem w górę.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · Haunted Treasure (zabij rare)",
+       "kind": "support",
+       "do": "Elemental Armament I (druga kopia) → do Permafrost Bolts."
+      }
+     ]
     },
     {
      "loc": "Mausoleum of the Praetor",
@@ -143,7 +197,14 @@
      "type": "F",
      "do": "Zabij The Crowbell.",
      "reward": "+2 skill pointy",
-     "hint": "Ważne miejsca są przy rogach, trzymaj się krawędzi. Do Crowbella prowadzą krwawe ślady i wąski przesmyk. Drogowskaz wskazuje Ogham Farmlands."
+     "hint": "Ważne miejsca są przy rogach, trzymaj się krawędzi. Do Crowbella prowadzą krwawe ślady i wąski przesmyk. Drogowskaz wskazuje Ogham Farmlands.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · Dryadic Ritual (zabij dryady)",
+       "kind": "support",
+       "do": "Elemental Armament I (trzecia kopia) → do Herald of Ice."
+      }
+     ]
     },
     {
      "loc": "Freythorn",
@@ -157,6 +218,13 @@
        "t": "Spirit → Herald of Ice",
        "d": "Uncut Spirit Gem → Herald of Ice z Elemental Armament I + Magnified Area I."
       }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Spirit Gem · The King in the Mists (razem z +30 Spirit)",
+       "kind": "spirit",
+       "do": "Wytnij Herald of Ice."
+      }
      ]
     },
     {
@@ -164,20 +232,46 @@
      "type": "F",
      "do": "Una's Lute z domu Uny, oddaj jej w mieście.",
      "reward": "+2 skill pointy",
-     "hint": "Wyjście zawsze na ścianie naprzeciw wejścia. Dom Uny jest za długą chatą i wozem blokującym drogę."
+     "hint": "Wyjście zawsze na ścianie naprzeciw wejścia. Dom Uny jest za długą chatą i wozem blokującym drogę.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 4 · zasadzka przy Crop Circle",
+       "kind": "skill",
+       "do": "Podnieś Fragmentation Rounds albo Permafrost Bolts do lvl 4."
+      }
+     ]
     },
     {
      "loc": "Ogham Village",
      "type": "F",
      "do": "Renly's Tools. Przed Executionerem portal: runa, broń, socket. Uwolnij Leitis.",
      "reward": "Salvage Bench",
-     "hint": "Arena Executionera zawsze na północy: trzymaj się prawej ściany od wejścia. Renly's Tools w pokoju przy checkpoincie, zwykle przy północnej ścianie."
+     "hint": "Arena Executionera zawsze na północy: trzymaj się prawej ściany od wejścia. Renly's Tools w pokoju przy checkpoincie, zwykle przy północnej ścianie.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · The Executioner (boss)",
+       "kind": "support",
+       "do": "Magnified Area I → do Herald of Ice."
+      },
+      {
+       "src": "Uncut Skill Gem lvl 5 · uratowanie Leitis (quest)",
+       "kind": "skill",
+       "do": "Podnieś Fragmentation Rounds albo Permafrost Bolts do lvl 5."
+      }
+     ]
     },
     {
      "loc": "The Manor Ramparts",
      "type": "F",
      "do": "Support gem z szubienicy.",
-     "hint": "Ścieżka w kształcie U. Gdy mapa otwiera się na południowy zachód, wejście do Manor jest na północy lub północnym wschodzie."
+     "hint": "Ścieżka w kształcie U. Gdy mapa otwiera się na południowy zachód, wejście do Manor jest na północy lub północnym wschodzie.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · The Gallows (wisielec)",
+       "kind": "support",
+       "do": "Deliberation → do Fragmentation Rounds."
+      }
+     ]
     },
     {
      "loc": "Ogham Manor",
@@ -204,7 +298,14 @@
      "loc": "Vastiri Outskirts",
      "type": "F",
      "do": "Gem z Raided Camp, idź za włóczniami do Rathbreakera. Zarka: gem lvl 5.",
-     "hint": "Sprawdź, w którą stronę przechyla się obóz, i trzymaj się tej ściany aż do wąskiego kanionu z areną."
+     "hint": "Sprawdź, w którą stronę przechyla się obóz, i trzymaj się tej ściany aż do wąskiego kanionu z areną.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 2 · Devastated Camp (obóz)",
+       "kind": "support",
+       "do": "Cold Attunement → do Permafrost Bolts."
+      }
+     ]
     },
     {
      "loc": "The Ardura Caravan",
@@ -234,7 +335,14 @@
      "loc": "Traitor's Passage",
      "type": "F",
      "do": "Za papierami do Balbali, weź Balbala's Barya.",
-     "hint": "Idź za żółtymi papierowymi pieczęciami na ścianach. W połowie skrzyżowanie z filarem: jedna droga do Balbali, druga do Halani Gates."
+     "hint": "Idź za żółtymi papierowymi pieczęciami na ścianach. W połowie skrzyżowanie z filarem: jedna droga do Balbali, druga do Halani Gates.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 6 · Bellchest (skrzynia z dzwonem)",
+       "kind": "skill",
+       "do": "Podnieś Frost Bomb albo zachowaj na później."
+      }
+     ]
     },
     {
      "loc": "Trial of the Sekhemas",
@@ -265,7 +373,14 @@
      "loc": "The Bone Pits",
      "type": "F",
      "do": "Hieny do Sun Clan Relic, Iktab przed Ekbabem, Mastodon Tusks.",
-     "hint": "Boss mniej więcej w linii z wejściem: za łukiem z kości idź do przeciwległej ściany i szukaj przejścia."
+     "hint": "Boss mniej więcej w linii z wejściem: za łukiem z kości idź do przeciwległej ściany i szukaj przejścia.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 2 · quest A Theft of Ivory (nagroda w karawanie)",
+       "kind": "support",
+       "do": "Potent Exposure → do Frost Bomb."
+      }
+     ]
     },
     {
      "loc": "Keth",
@@ -284,7 +399,14 @@
      "loc": "Buried Shrines",
      "type": "F",
      "do": "Zabij Azariana, Essence of Water dla Zarki.",
-     "hint": "Dwa prostokąty i para mostów. Kafel bossa wygląda jak korona, zwykle skierowany na północny wschód."
+     "hint": "Dwa prostokąty i para mostów. Kafel bossa wygląda jak korona, zwykle skierowany na północny wschód.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 2 · quest The City of Seven Waters (nagroda w karawanie)",
+       "kind": "support",
+       "do": "Bidding I → zachowaj do Supporting Fire (dostaniesz go pod koniec Aktu 2)."
+      }
+     ]
     },
     {
      "loc": "Valley of the Titans",
@@ -349,7 +471,19 @@
      "loc": "Sandswept Marsh",
      "type": "F",
      "do": "Przez bagno do miasta. Rootdredge opcjonalnie (gem lvl 9).",
-     "hint": "Liniowa. Miasto po przeciwnej stronie od wejścia: idź do dalekiej ściany i wzdłuż niej. Rootdredge zwykle w pierwszej 1/3."
+     "hint": "Liniowa. Miasto po przeciwnej stronie od wejścia: idź do dalekiej ściany i wzdłuż niej. Rootdredge zwykle w pierwszej 1/3.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 9 · Rootridge (rare przy rytuale)",
+       "kind": "skill",
+       "do": "Wytnij Skeletal Sniper (Akt 3, miniony)."
+      },
+      {
+       "src": "Lesser Jeweller's Orb · Orok Campfire",
+       "kind": "jew",
+       "do": "Czwarte gniazdo w Supporting Fire → Fire Attunement."
+      }
+     ]
     },
     {
      "loc": "Ziggurat Encampment",
@@ -400,6 +534,13 @@
        "lvl": "~36",
        "t": "Spirit i klątwa",
        "d": "Purity of Fire (Upwelling I, Vitality I, Clarity I). Elemental Weakness z Cursed Ground + Heightened Curse. Frost Bomb: Potent Exposure + Prolonged Duration II."
+      }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Spirit Gem · Ignagduk (razem z +30 Spirit)",
+       "kind": "spirit",
+       "do": "Wytnij Purity of Fire (Akt 3, z sceptrem)."
       }
      ]
     },
@@ -468,7 +609,14 @@
      "loc": "Utzaal",
      "type": "F",
      "do": "Zabij Napuatzi. Sacrificial Heart z Vaal Goliatha.",
-     "hint": "To samo miejsce co Drowned City, w przeszłości. Do Napuatzi prowadzą płaskie kamienne bloki. Wejście do Aggorat zaraz za checkpointem."
+     "hint": "To samo miejsce co Drowned City, w przeszłości. Do Napuatzi prowadzą płaskie kamienne bloki. Wejście do Aggorat zaraz za checkpointem.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 10 · quest Treasures of Utzaal",
+       "kind": "skill",
+       "do": "Wytnij Wolf Pack."
+      }
+     ]
     },
     {
      "loc": "Aggorat",
@@ -512,7 +660,14 @@
      "loc": "Isle of Kin",
      "type": "F",
      "do": "Przejście. Blind Beast pomiń.",
-     "hint": "Zejdź z doku i idź w przeciwną stronę. Wejście do Volcanic Warrens na ścianie najdalszej od startu."
+     "hint": "Zejdź z doku i idź w przeciwną stronę. Wejście do Volcanic Warrens na ścianie najdalszej od startu.",
+     "gems": [
+      {
+       "src": "Lesser Jeweller's Orb · interakcja przy zewnętrznym murze",
+       "kind": "jew",
+       "do": "Czwarte gniazdo w Skeletal Sniper → Fire Attunement."
+      }
+     ]
     },
     {
      "loc": "Volcanic Warrens",

@@ -1239,5 +1239,29 @@
    ]
   ],
   "note": "Na bazie regexu z poradnika Allie (Spell Totem Oracle), z Cold Spell pod Grim Pillars, skrócony do 48 znaków (mieści się w limicie 50). Nie łapie Fire/Lightning Spell, Minion ani Melee."
+ },
+ "filter": {
+  "name": "NeverSink's filter (FilterBlade)",
+  "url": "https://www.filterblade.xyz/",
+  "strict": "Regular albo Semi-Strict na kampanię",
+  "steps": [
+   "Wejdź na filterblade.xyz i wybierz Path of Exile 2 (zaloguj się kontem PoE).",
+   "Ustaw strictness: Regular albo Semi-Strict na kampanię (Strict dopiero w mapach).",
+   "Kliknij „Auto-Adjust for build”: wybierz swoją postać, filtr sam dopasuje klasy broni i pancerzy.",
+   "Popraw ręcznie według listy niżej (Pokaż / Ukryj).",
+   "Export → nadaj nazwę → wyślij na konto, potem w grze: Opcje → Gra → Item Filter."
+  ],
+  "show": [
+   "sceptre, różdżki, foki (focus)",
+   "Energy Shield i Evasion/Energy Shield",
+   "buty (Movement Speed)",
+   "pierścienie, amulety, pasy"
+  ],
+  "hide": [
+   "łuki, kusze, kołczany, bronie do walki wręcz",
+   "czyste Armour"
+  ],
+  "alt": "Bez zmian: na pathofexile.com → konto → Item Filter Ladder → Path of Exile 2 → NeverSink (Semi-Strict) → Follow. Aktualizuje się sam, ale nie da się go dopasować do buildu.",
+  "note": "Maxroll blokuje mi odczyt poradnika, więc nie wiem, czy ma filtr pod ten build. Polecam standard: filtr NeverSinka, który Maxroll też promuje."
  }
 }

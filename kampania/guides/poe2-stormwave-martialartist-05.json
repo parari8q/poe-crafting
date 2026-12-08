@@ -2126,5 +2126,30 @@
     }
    ]
   }
- ]
+ ],
+ "filter": {
+  "name": "NeverSink's filter (FilterBlade)",
+  "url": "https://www.filterblade.xyz/",
+  "strict": "Regular albo Semi-Strict na kampanię",
+  "steps": [
+   "Wejdź na filterblade.xyz i wybierz Path of Exile 2 (zaloguj się kontem PoE).",
+   "Ustaw strictness: Regular albo Semi-Strict na kampanię (Strict dopiero w mapach).",
+   "Kliknij „Auto-Adjust for build”: wybierz swoją postać, filtr sam dopasuje klasy broni i pancerzy.",
+   "Popraw ręcznie według listy niżej (Pokaż / Ukryj).",
+   "Export → nadaj nazwę → wyślij na konto, potem w grze: Opcje → Gra → Item Filter."
+  ],
+  "show": [
+   "quarterstaffy",
+   "talizmany (drugi zestaw broni)",
+   "Evasion i Evasion/Energy Shield",
+   "buty (Movement Speed)",
+   "pierścienie (Adds Cold Damage to Attacks) i amulety"
+  ],
+  "hide": [
+   "łuki, kusze, różdżki, kostury, sceptre, tarcze",
+   "czyste Armour"
+  ],
+  "alt": "Bez zmian: na pathofexile.com → konto → Item Filter Ladder → Path of Exile 2 → NeverSink (Semi-Strict) → Follow. Aktualizuje się sam, ale nie da się go dopasować do buildu.",
+  "note": "Maxroll blokuje mi odczyt poradnika, więc nie wiem, czy ma filtr pod ten build. Polecam standard: filtr NeverSinka, który Maxroll też promuje."
+ }
 }

@@ -221,6 +221,11 @@ ol.route::before{content:"";position:absolute;left:21px;top:14px;bottom:14px;wid
 .tord .nr{font:700 13px "Alegreya Sans",sans-serif;color:var(--ice);padding-top:2px}.tord .nr small{display:block;color:var(--mute);font-weight:400}
 .tord b{display:block}.tord span.d{color:var(--mute)}
 .tordn{font-size:13px;color:var(--mute);margin:4px 0 8px}
+.lf{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 14px;margin:0 0 16px}
+.lf summary{cursor:pointer;font-size:15px;padding:4px 0}.lf summary b{font-family:Cinzel,Georgia,serif;color:var(--gold)}.lf summary span{color:var(--mute);font-size:13px}
+.lf ol{margin:6px 0;padding-left:20px;font-size:15px}.lf li{margin:2px 0}
+.lfc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:4px 16px}.lfc h4{margin:6px 0 2px;font:700 14px Cinzel,serif;color:var(--ice)}.lfc ul{margin:0;padding-left:18px;font-size:14px}
+.lfn{font-size:13px;color:var(--mute);margin:6px 0}.lf a{color:var(--gold)}
 .toff{font-size:14px;margin:10px 0 0}.toff a{color:var(--gold)}
 .tctl{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:0 0 6px}
 .tsw{display:flex;gap:8px;align-items:center;font-weight:700;cursor:pointer;min-height:40px}
@@ -245,6 +250,10 @@ ol.route::before{content:"";position:absolute;left:21px;top:14px;bottom:14px;wid
 .tstats ul{margin:4px 0 8px;padding-left:18px;font-size:15px;columns:2 260px}
 .tstats li{break-inside:avoid;padding:1px 0}.tstats li span{color:var(--mute);font-size:13px}
 </style>
+<details class="lf" id="lfBox" hidden><summary>🧹 Loot filter: <b id="lfName"></b> <span id="lfStrict"></span></summary>
+  <ol id="lfSteps"></ol>
+  <div class="lfc"><div><h4>Pokaż</h4><ul id="lfShow"></ul></div><div><h4>Ukryj</h4><ul id="lfHide"></ul></div></div>
+  <p class="lfn" id="lfAlt"></p><p class="lfn" id="lfNote"></p><p><a id="lfLink" target="_blank" rel="noopener">Otwórz FilterBlade</a></p></details>
 <section class="rx" id="rxBox" hidden><div>
   <div class="rxh"><b>Regex do vendorów</b><button class="btn" id="rxCopy">Kopiuj</button></div>
   <code id="rxCode"></code>
@@ -579,10 +588,12 @@ function tmAuto(k){ // zaznaczenie ostatniego kroku aktu kończy jego czas
 }
 function render(){
   document.querySelectorAll('.vw').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===view));
-  $('routeView').hidden=view!=='route';$('gemView').hidden=view!=='gems';$('treeView').hidden=view!=='tree';$('gearView').hidden=view!=='gear';$('tools').hidden=view!=='route';$('rxBox').hidden=view==='tree'||view==='gear'||!(D.regex&&D.regex.r);
+  $('routeView').hidden=view!=='route';$('gemView').hidden=view!=='gems';$('treeView').hidden=view!=='tree';$('gearView').hidden=view!=='gear';$('tools').hidden=view!=='route';$('rxBox').hidden=view==='tree'||view==='gear'||!(D.regex&&D.regex.r);$('lfBox').hidden=view!=='route'||!D.filter;
   renderTabs();renderProg();if(view==='route'){renderRoute();renderTimer()}else if(view==='gems')renderGems();else if(view==='gear')renderGear();else renderTree();
 }
 $('rulesBox').open=rulesOpen;$('rulesBox').addEventListener('toggle',()=>{rulesOpen=$('rulesBox').open;persist()});
+if(D.filter){const f=D.filter,li=x=>`<li>${esc(x)}</li>`;$('lfName').textContent=f.name;$('lfStrict').textContent='· '+(f.strict||'');$('lfSteps').innerHTML=(f.steps||[]).map(li).join('');
+  $('lfShow').innerHTML=(f.show||[]).map(li).join('');$('lfHide').innerHTML=(f.hide||[]).map(li).join('');$('lfAlt').textContent=f.alt||'';$('lfNote').textContent=f.note||'';$('lfLink').href=f.url;}
 if(D.regex&&D.regex.r){$('rxBox').hidden=false;$('rxCode').textContent=D.regex.r;$('rxNote').textContent=(D.regex.note||'')+' Wklej w okno wyszukiwania u vendora (Ctrl+F).';
   $('rxParts').innerHTML=(D.regex.parts||[]).map(([a,b])=>`<li><code>${esc(a)}</code><span>${esc(b)}</span></li>`).join('');
   $('rxCopy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(D.regex.r);$('rxCopy').textContent='Skopiowane'}catch(e){const r=document.createRange();r.selectNodeContents($('rxCode'));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);$('rxCopy').textContent='Zaznaczone, Ctrl+C'}setTimeout(()=>$('rxCopy').textContent='Kopiuj',1800)});}

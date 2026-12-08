@@ -1460,5 +1460,28 @@
    ]
   ],
   "note": "Do kampanii, gdy grasz Absolution. Od 3.29 kolory socketów nie mają znaczenia, więc regex patrzy tylko na linki. Sprawdzony na przykładowych itemach: nie łapie 2-linków, samego Spell Damage ani broni fizycznej."
+ },
+ "filter": {
+  "name": "NeverSink's filter (FilterBlade)",
+  "url": "https://www.filterblade.xyz/",
+  "strict": "Regular albo Semi-Strict na kampanię",
+  "steps": [
+   "Wejdź na filterblade.xyz (Path of Exile 1, zaloguj się kontem PoE).",
+   "Strictness: Regular albo Semi-Strict na kampanię.",
+   "Popraw według listy niżej (Pokaż / Ukryj).",
+   "Export → wyślij na konto, w grze: Options → Game → Item Filter."
+  ],
+  "show": [
+   "łuki i kołczany (Animate Weapon / Ranged Arms)",
+   "różdżki i sceptre z +Minion lub poison",
+   "rękawice, pierścienie, amulety (Dex)",
+   "buty (Movement Speed)"
+  ],
+  "hide": [
+   "bronie białe do walki wręcz",
+   "tarcze z Energy Shield tylko pod Int"
+  ],
+  "alt": "Bez zmian: na pathofexile.com → konto → Item Filter Ladder → Path of Exile → NeverSink (Semi-Strict) → Follow. Aktualizuje się sam, ale nie da się go dopasować do buildu.",
+  "note": "NeverSink ma osobny filtr do PoE 1. Maxroll blokuje mi odczyt poradnika, więc nie wiem, czy ma filtr pod ten build. Polecam standard: filtr NeverSinka, który Maxroll też promuje."
  }
 }

@@ -154,7 +154,13 @@ function openClaude(text,where){
 const b64e=str=>{const u=new TextEncoder().encode(str);let b='';for(let i=0;i<u.length;i+=8192)b+=String.fromCharCode.apply(null,u.subarray(i,i+8192));return btoa(b)};
 const b64d=b=>new TextDecoder().decode(Uint8Array.from(atob(b.replace(/\s/g,'')),c=>c.charCodeAt(0)));
 async function gh(path,opt={}){const r=await fetch(GH+path,{...opt,headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(opt.body?{'Content-Type':'application/json'}:{})}});
-  if(!r.ok){const e=new Error(r.status===401?'Token nie działa albo wygasł (połącz GitHub jeszcze raz).':r.status===403||r.status===404?'Token nie ma prawa zapisu do repo poe-crafting.':'GitHub odpowiedział błędem '+r.status+'.');e.status=r.status;throw e}return r.status===204?null:r.json()}
+  if(!r.ok){let m='';try{m=(await r.json()).message||''}catch(_){}
+    const need=r.headers.get('x-accepted-github-permissions')||'';
+    const t=r.status===401?'Token nie działa albo wygasł. Wklej go jeszcze raz (cały, zaczyna się od github_pat_ albo ghp_).'
+      :r.status===404?'GitHub nie widzi repo poe-crafting z tym tokenem. W ustawieniach tokenu: Repository access → Only select repositories → poe-crafting, i Permissions → Contents: Read and write.'
+      :r.status===403?'Token widzi repo, ale nie ma uprawnień. W ustawieniach tokenu: Permissions → Repository permissions → Contents: Read and write.'
+      :'GitHub odpowiedział błędem.';
+    const e=new Error(t+' (GitHub: '+r.status+(m?', '+m:'')+(need?', wymagane: '+need:'')+')');e.status=r.status;throw e}return r.status===204?null:r.json()}
 async function ghDelete(g){
   for(let t=0;t<2;t++){try{
     const f=await gh('index.json?ref=main');const idx=JSON.parse(b64d(f.content)).filter(x=>x.id!==g.id);

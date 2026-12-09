@@ -93,7 +93,8 @@
       {
        "src": "Uncut Skill Gem lvl 1 · Mysterious Campsite (skrzynia w obozowisku)",
        "kind": "skill",
-       "do": "Wytnij Contagion (z Unleash)."
+       "do": "Wybierz z listy skill: Contagion. (dołożysz do niego Unleash)",
+       "raw": "Wytnij Contagion (z Unleash)."
       }
      ]
     },
@@ -105,12 +106,14 @@
       {
        "src": "Uncut Skill Gem lvl 2 · The Devourer, nagroda po zgłoszeniu w obozie",
        "kind": "skill",
-       "do": "Wytnij Volcano."
+       "do": "Wybierz z listy skill: Volcano.",
+       "raw": "Wytnij Volcano."
       },
       {
        "src": "Uncut Support Gem lvl 1 · nagroda za The Devourer",
        "kind": "support",
-       "do": "Unleash → do Contagion."
+       "do": "Wybierz z listy support: Unleash i włóż go w wolne gniazdo pod skillem Contagion.",
+       "raw": "Unleash → do Contagion."
       }
      ]
     },
@@ -123,7 +126,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · Areagne's Hut (zabij rare przy chacie)",
        "kind": "support",
-       "do": "Controlled Destruction → do Volcano."
+       "do": "Wybierz z listy support: Controlled Destruction i włóż go w wolne gniazdo pod skillem Volcano.",
+       "raw": "Controlled Destruction → do Volcano."
       }
      ]
     },
@@ -143,7 +147,8 @@
       {
        "src": "Uncut Skill Gem lvl 3 · The Rust King (boss)",
        "kind": "skill",
-       "do": "Wytnij Bone Cage (główny skill Aktu 1)."
+       "do": "Wybierz z listy skill: Bone Cage. (główny skill Aktu 1)",
+       "raw": "Wytnij Bone Cage (główny skill Aktu 1)."
       }
      ]
     },
@@ -161,7 +166,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · The Rotten Druid (opcjonalny boss)",
        "kind": "support",
-       "do": "Spell Cascade → zachowaj do Bone Cage (Red Vale)."
+       "do": "Wybierz z listy support: Spell Cascade. Na razie go odłóż: włożysz go pod Bone Cage (Red Vale).",
+       "raw": "Spell Cascade → zachowaj do Bone Cage (Red Vale)."
       }
      ]
     },
@@ -181,7 +187,8 @@
       {
        "src": "Uncut Skill Gem lvl 3 · Lachlann (boss)",
        "kind": "skill",
-       "do": "Wytnij Entangle (na razie pomocniczo, od Aktu 2 główny)."
+       "do": "Wybierz z listy skill: Entangle. (na razie pomocniczo, od Aktu 2 główny)",
+       "raw": "Wytnij Entangle (na razie pomocniczo, od Aktu 2 główny)."
       }
      ]
     },
@@ -194,7 +201,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · Haunted Treasure (zabij rare)",
        "kind": "support",
-       "do": "Upheaval I → zachowaj do Entangle."
+       "do": "Wybierz z listy support: Upheaval I. Na razie go odłóż: włożysz go pod Entangle.",
+       "raw": "Upheaval I → zachowaj do Entangle."
       }
      ]
     },
@@ -214,7 +222,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · Dryadic Ritual (zabij dryady)",
        "kind": "support",
-       "do": "Corrosion → zachowaj do Ravenous Swarm (Freythorn)."
+       "do": "Wybierz z listy support: Corrosion. Na razie go odłóż: włożysz go pod Ravenous Swarm (Freythorn).",
+       "raw": "Corrosion → zachowaj do Ravenous Swarm (Freythorn)."
       }
      ]
     },
@@ -235,7 +244,8 @@
       {
        "src": "Uncut Spirit Gem · The King in the Mists (razem z +30 Spirit)",
        "kind": "spirit",
-       "do": "Wytnij Ravenous Swarm (z Corrosion)."
+       "do": "Wybierz z listy: Ravenous Swarm. To skill działający cały czas, zużywa Spirit. (dołożysz do niego Corrosion)",
+       "raw": "Wytnij Ravenous Swarm (z Corrosion)."
       }
      ]
     },
@@ -249,7 +259,8 @@
       {
        "src": "Uncut Skill Gem lvl 4 · zasadzka przy Crop Circle",
        "kind": "skill",
-       "do": "Wytnij Frost Bomb albo podnieś Bone Cage do lvl 4."
+       "do": "Wybierz z listy skill: Frost Bomb albo użyj gemu, żeby podnieść Bone Cage do poziomu 4.",
+       "raw": "Wytnij Frost Bomb albo podnieś Bone Cage do lvl 4."
       }
      ]
     },
@@ -270,12 +281,14 @@
       {
        "src": "Uncut Support Gem lvl 1 · The Executioner (boss)",
        "kind": "support",
-       "do": "Rapid Casting I → zachowaj do Bonestorm (od Leitis)."
+       "do": "Wybierz z listy support: Rapid Casting I. Na razie go odłóż: włożysz go pod Bonestorm (od Leitis).",
+       "raw": "Rapid Casting I → zachowaj do Bonestorm (od Leitis)."
       },
       {
        "src": "Uncut Skill Gem lvl 5 · uratowanie Leitis (quest)",
        "kind": "skill",
-       "do": "Wytnij Bonestorm (rare i bossy)."
+       "do": "Wybierz z listy skill: Bonestorm. (rare i bossy)",
+       "raw": "Wytnij Bonestorm (rare i bossy)."
       }
      ]
     },
@@ -288,7 +301,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · The Gallows (wisielec)",
        "kind": "support",
-       "do": "Burgeon I → do Bonestorm."
+       "do": "Wybierz z listy support: Burgeon I i włóż go w wolne gniazdo pod skillem Bonestorm.",
+       "raw": "Burgeon I → do Bonestorm."
       }
      ]
     },
@@ -322,7 +336,8 @@
       {
        "src": "Uncut Support Gem lvl 2 · Devastated Camp (obóz)",
        "kind": "support",
-       "do": "Accelerated Growth → do Entangle."
+       "do": "Wybierz z listy support: Accelerated Growth i włóż go w wolne gniazdo pod skillem Entangle.",
+       "raw": "Accelerated Growth → do Entangle."
       }
      ]
     },
@@ -359,7 +374,8 @@
       {
        "src": "Uncut Skill Gem lvl 6 · Bellchest (skrzynia z dzwonem)",
        "kind": "skill",
-       "do": "Wytnij Thunderstorm (przerasta rośliny z Entangle)."
+       "do": "Wybierz z listy skill: Thunderstorm. (przerasta rośliny z Entangle)",
+       "raw": "Wytnij Thunderstorm (przerasta rośliny z Entangle)."
       }
      ]
     },
@@ -397,7 +413,8 @@
       {
        "src": "Uncut Support Gem lvl 2 · quest A Theft of Ivory (nagroda w karawanie)",
        "kind": "support",
-       "do": "Living Lightning → do Thunderstorm."
+       "do": "Wybierz z listy support: Living Lightning i włóż go w wolne gniazdo pod skillem Thunderstorm.",
+       "raw": "Living Lightning → do Thunderstorm."
       }
      ]
     },
@@ -423,7 +440,8 @@
       {
        "src": "Uncut Support Gem lvl 2 · quest The City of Seven Waters (nagroda w karawanie)",
        "kind": "support",
-       "do": "Lightning Attunement → do Bonestorm, potem drugi do Thrashing Vines."
+       "do": "Wybierz z listy support: Lightning Attunement i włóż go w wolne gniazdo pod skillem Bonestorm, potem drugi do Thrashing Vines.",
+       "raw": "Lightning Attunement → do Bonestorm, potem drugi do Thrashing Vines."
       }
      ]
     },
@@ -495,12 +513,14 @@
       {
        "src": "Uncut Skill Gem lvl 9 · Rootridge (rare przy rytuale)",
        "kind": "skill",
-       "do": "Wytnij Thrashing Vines, jeśli jeszcze nie masz. Jeśli masz: podnieś Entangle."
+       "do": "Wybierz z listy skill: Thrashing Vines. Jeśli już go masz: użyj gemu, żeby podnieść Entangle.",
+       "raw": "Wytnij Thrashing Vines, jeśli jeszcze nie masz. Jeśli masz: podnieś Entangle."
       },
       {
        "src": "Lesser Jeweller's Orb · Orok Campfire",
        "kind": "jew",
-       "do": "Czwarte gniazdo w Entangle → Branching Fissures I."
+       "do": "Użyj orba na skillu Entangle (dostaje 4. gniazdo na support) i włóż tam Branching Fissures I.",
+       "raw": "Czwarte gniazdo w Entangle → Branching Fissures I."
       }
      ]
     },
@@ -545,7 +565,8 @@
       {
        "src": "Uncut Spirit Gem · Ignagduk (razem z +30 Spirit)",
        "kind": "spirit",
-       "do": "Zachowaj: w Akcie 4 Spirit idzie na aurę z Shrine Sceptre (Purity of Fire) i totemy."
+       "do": "Odłóż ten gem. W Akcie 4 Spirit pójdzie na aurę z Shrine Sceptre (Purity of Fire) i na totemy.",
+       "raw": "Zachowaj: w Akcie 4 Spirit idzie na aurę z Shrine Sceptre (Purity of Fire) i totemy."
       }
      ]
     },
@@ -619,7 +640,8 @@
       {
        "src": "Uncut Skill Gem lvl 10 · quest Treasures of Utzaal",
        "kind": "skill",
-       "do": "Podnieś Entangle do lvl 10."
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Entangle do poziomu 10.",
+       "raw": "Podnieś Entangle do lvl 10."
       }
      ]
     },
@@ -670,7 +692,8 @@
       {
        "src": "Lesser Jeweller's Orb · interakcja przy zewnętrznym murze",
        "kind": "jew",
-       "do": "Czwarte gniazdo w Spell Totem z Grim Pillars → Magnified Area II."
+       "do": "Użyj orba na skillu Spell Totem z Grim Pillars (dostaje 4. gniazdo na support) i włóż tam Magnified Area II.",
+       "raw": "Czwarte gniazdo w Spell Totem z Grim Pillars → Magnified Area II."
       }
      ]
     },
@@ -4763,5 +4786,6 @@
   ],
   "alt": "Bez zmian: na pathofexile.com → konto → Item Filter Ladder → Path of Exile 2 → NeverSink (Semi-Strict) → Follow. Aktualizuje się sam, ale nie da się go dopasować do buildu.",
   "note": "Maxroll blokuje mi odczyt poradnika, więc nie wiem, czy ma filtr pod ten build. Polecam standard: filtr NeverSinka, który Maxroll też promuje."
- }
+ },
+ "gemMain": "Akt 1: Bone Cage, Akty 2-3: Entangle, od Aktu 4: Grim Pillars (w Spell Totem)"
 }

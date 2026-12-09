@@ -124,7 +124,8 @@
       {
        "src": "Uncut Skill Gem lvl 1 · Mysterious Campsite (skrzynia w obozowisku)",
        "kind": "skill",
-       "do": "Wytnij Frost Bomb (na bossy, exposure)."
+       "do": "Wybierz z listy skill: Frost Bomb. (na bossy, exposure)",
+       "raw": "Wytnij Frost Bomb (na bossy, exposure)."
       }
      ]
     },
@@ -136,12 +137,14 @@
       {
        "src": "Uncut Skill Gem lvl 2 · The Devourer, nagroda po zgłoszeniu w obozie",
        "kind": "skill",
-       "do": "Lokacja opcjonalna w tym prowadniku. Jeśli tu wejdziesz: podnieś główny skill do poziomu tego gemu albo zachowaj."
+       "do": "Lokacja opcjonalna w tym prowadniku. Jeśli tu wejdziesz: podnieś główny skill do poziomu tego gemu albo zachowaj.",
+       "raw": "Lokacja opcjonalna w tym prowadniku. Jeśli tu wejdziesz: podnieś główny skill do poziomu tego gemu albo zachowaj."
       },
       {
        "src": "Uncut Support Gem lvl 1 · nagroda za The Devourer",
        "kind": "support",
-       "do": "Lokacja opcjonalna w tym prowadniku. Jeśli tu wejdziesz: zachowaj: przyda się, gdy dojdzie nowy skill."
+       "do": "Lokacja opcjonalna w tym prowadniku. Jeśli tu wejdziesz: wybierz dowolny support i odłóż go, przyda się przy kolejnym skillu.",
+       "raw": "Lokacja opcjonalna w tym prowadniku. Jeśli tu wejdziesz: zachowaj: przyda się, gdy dojdzie nowy skill."
       }
      ]
     },
@@ -154,7 +157,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · Areagne's Hut (zabij rare przy chacie)",
        "kind": "support",
-       "do": "Rapid Attacks I → do Lightning Arrow."
+       "do": "Wybierz z listy support: Rapid Attacks I i włóż go w wolne gniazdo pod skillem Lightning Arrow.",
+       "raw": "Rapid Attacks I → do Lightning Arrow."
       }
      ]
     },
@@ -174,7 +178,8 @@
       {
        "src": "Uncut Skill Gem lvl 3 · The Rust King (boss)",
        "kind": "skill",
-       "do": "Podnieś Lightning Arrow do lvl 3."
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Lightning Arrow do poziomu 3.",
+       "raw": "Podnieś Lightning Arrow do lvl 3."
       }
      ]
     },
@@ -192,7 +197,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · The Rotten Druid (opcjonalny boss)",
        "kind": "support",
-       "do": "Elemental Armament I → do Lightning Arrow."
+       "do": "Wybierz z listy support: Elemental Armament I i włóż go w wolne gniazdo pod skillem Lightning Arrow.",
+       "raw": "Elemental Armament I → do Lightning Arrow."
       }
      ]
     },
@@ -212,7 +218,8 @@
       {
        "src": "Uncut Skill Gem lvl 3 · Lachlann (boss)",
        "kind": "skill",
-       "do": "Podnieś Lightning Rod do lvl 3."
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Lightning Rod do poziomu 3.",
+       "raw": "Podnieś Lightning Rod do lvl 3."
       }
      ]
     },
@@ -225,7 +232,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · Haunted Treasure (zabij rare)",
        "kind": "support",
-       "do": "Concentrated Area → do Lightning Rod."
+       "do": "Wybierz z listy support: Concentrated Area i włóż go w wolne gniazdo pod skillem Lightning Rod.",
+       "raw": "Concentrated Area → do Lightning Rod."
       }
      ]
     },
@@ -252,7 +260,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · Dryadic Ritual (zabij dryady)",
        "kind": "support",
-       "do": "Elemental Armament I (druga kopia) → do Lightning Rod."
+       "do": "Wybierz z listy support: Elemental Armament I (druga kopia) i włóż go w wolne gniazdo pod skillem Lightning Rod.",
+       "raw": "Elemental Armament I (druga kopia) → do Lightning Rod."
       }
      ]
     },
@@ -273,7 +282,8 @@
       {
        "src": "Uncut Spirit Gem · The King in the Mists (razem z +30 Spirit)",
        "kind": "spirit",
-       "do": "Wytnij Herald of Thunder."
+       "do": "Wybierz z listy: Herald of Thunder. To skill działający cały czas, zużywa Spirit.",
+       "raw": "Wytnij Herald of Thunder."
       }
      ]
     },
@@ -287,7 +297,8 @@
       {
        "src": "Uncut Skill Gem lvl 4 · zasadzka przy Crop Circle",
        "kind": "skill",
-       "do": "Wytnij Ice-Tipped Arrows albo podnieś Lightning Arrow do lvl 4."
+       "do": "Wybierz z listy skill: Ice-Tipped Arrows albo użyj gemu, żeby podnieść Lightning Arrow do poziomu 4.",
+       "raw": "Wytnij Ice-Tipped Arrows albo podnieś Lightning Arrow do lvl 4."
       }
      ]
     },
@@ -308,12 +319,14 @@
       {
        "src": "Uncut Support Gem lvl 1 · The Executioner (boss)",
        "kind": "support",
-       "do": "Concentrated Area (druga kopia) → zachowaj do Herald of Thunder (Freythorn)."
+       "do": "Wybierz z listy support: Concentrated Area (druga kopia). Na razie go odłóż: włożysz go pod Herald of Thunder (Freythorn).",
+       "raw": "Concentrated Area (druga kopia) → zachowaj do Herald of Thunder (Freythorn)."
       },
       {
        "src": "Uncut Skill Gem lvl 5 · uratowanie Leitis (quest)",
        "kind": "skill",
-       "do": "Podnieś Lightning Rod albo Lightning Arrow do lvl 5. Jeśli są niżej niż 3: Barrage."
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Lightning Rod albo Lightning Arrow do poziomu 5. Jeśli są niżej niż 3: Barrage.",
+       "raw": "Podnieś Lightning Rod albo Lightning Arrow do lvl 5. Jeśli są niżej niż 3: Barrage."
       }
      ]
     },
@@ -326,7 +339,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · The Gallows (wisielec)",
        "kind": "support",
-       "do": "Magnified Area I → zachowaj do Ice-Tipped Arrows (ok. 14 lvl)."
+       "do": "Wybierz z listy support: Magnified Area I. Na razie go odłóż: włożysz go pod Ice-Tipped Arrows (ok. 14 lvl).",
+       "raw": "Magnified Area I → zachowaj do Ice-Tipped Arrows (ok. 14 lvl)."
       }
      ]
     },
@@ -372,7 +386,8 @@
       {
        "src": "Uncut Support Gem lvl 2 · Devastated Camp (obóz)",
        "kind": "support",
-       "do": "Zachowaj na tier II."
+       "do": "Wybierz dowolny support i odłóż go. Lepsze wersje (tier II) dostaniesz w Akcie 2.",
+       "raw": "Zachowaj na tier II."
       }
      ]
     },
@@ -414,7 +429,8 @@
       {
        "src": "Uncut Skill Gem lvl 6 · Bellchest (skrzynia z dzwonem)",
        "kind": "skill",
-       "do": "Odłóż (gemy lvl 6-7 przydadzą się na 31 lvl)."
+       "do": "Nie otwieraj jeszcze tego gemu. Odłóż go: przyda się na 31 lvl przy zmianie na Ice Shot.",
+       "raw": "Odłóż (gemy lvl 6-7 przydadzą się na 31 lvl)."
       }
      ]
     },
@@ -452,7 +468,8 @@
       {
        "src": "Uncut Support Gem lvl 2 · quest A Theft of Ivory (nagroda w karawanie)",
        "kind": "support",
-       "do": "Chain II → do Lightning Arrow."
+       "do": "Wybierz z listy support: Chain II i włóż go w wolne gniazdo pod skillem Lightning Arrow.",
+       "raw": "Chain II → do Lightning Arrow."
       }
      ]
     },
@@ -492,7 +509,8 @@
       {
        "src": "Uncut Support Gem lvl 2 · quest The City of Seven Waters (nagroda w karawanie)",
        "kind": "support",
-       "do": "Elemental Armament II → do Lightning Rod."
+       "do": "Wybierz z listy support: Elemental Armament II i włóż go w wolne gniazdo pod skillem Lightning Rod.",
+       "raw": "Elemental Armament II → do Lightning Rod."
       }
      ]
     },
@@ -578,12 +596,14 @@
       {
        "src": "Uncut Skill Gem lvl 9 · Rootridge (rare przy rytuale)",
        "kind": "skill",
-       "do": "Wytnij Ice Shot (zamiana z Lightning Arrow na 31 lvl)."
+       "do": "Wybierz z listy skill: Ice Shot. (zamiana z Lightning Arrow na 31 lvl)",
+       "raw": "Wytnij Ice Shot (zamiana z Lightning Arrow na 31 lvl)."
       },
       {
        "src": "Lesser Jeweller's Orb · Orok Campfire",
        "kind": "jew",
-       "do": "Na Snipe, jeśli nie ma jeszcze 4. gniazda. Inaczej na Ice Shot."
+       "do": "Użyj orba na skillu Snipe, jeśli nie ma jeszcze 4. gniazda. Jeśli ma: użyj go na Ice Shot.",
+       "raw": "Na Snipe, jeśli nie ma jeszcze 4. gniazda. Inaczej na Ice Shot."
       }
      ]
     },
@@ -635,7 +655,8 @@
       {
        "src": "Uncut Spirit Gem · Ignagduk (razem z +30 Spirit)",
        "kind": "spirit",
-       "do": "Wytnij Herald of Ice i odłóż (zamiana na 31 lvl), jeśli nie zrobiłaś tego w The Lost City."
+       "do": "Wybierz z listy: Herald of Ice, ale jeszcze go nie włączaj (zmiana na 31 lvl). Pomiń, jeśli wzięłaś go już w The Lost City.",
+       "raw": "Wytnij Herald of Ice i odłóż (zamiana na 31 lvl), jeśli nie zrobiłaś tego w The Lost City."
       }
      ]
     },
@@ -723,7 +744,8 @@
       {
        "src": "Uncut Skill Gem lvl 10 · quest Treasures of Utzaal",
        "kind": "skill",
-       "do": "Podnieś Ice Shot albo Snipe do lvl 10."
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Ice Shot albo Snipe do poziomu 10.",
+       "raw": "Podnieś Ice Shot albo Snipe do lvl 10."
       }
      ]
     },
@@ -760,7 +782,8 @@
       {
        "src": "Lesser Jeweller's Orb · interakcja przy zewnętrznym murze",
        "kind": "jew",
-       "do": "Na Ice Shot albo Freezing Mark."
+       "do": "Użyj orba na skillu Ice Shot albo Freezing Mark (dostaje 4. gniazdo na support).",
+       "raw": "Na Ice Shot albo Freezing Mark."
       }
      ]
     },
@@ -2461,5 +2484,6 @@
   ],
   "alt": "Bez zmian: na pathofexile.com → konto → Item Filter Ladder → Path of Exile 2 → NeverSink (Semi-Strict) → Follow. Aktualizuje się sam, ale nie da się go dopasować do buildu.",
   "note": "Maxroll blokuje mi odczyt poradnika, więc nie wiem, czy ma filtr pod ten build. Polecam standard: filtr NeverSinka, który Maxroll też promuje."
- }
+ },
+ "gemMain": "do 31 lvl Lightning Arrow, potem Ice Shot"
 }

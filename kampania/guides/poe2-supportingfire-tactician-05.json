@@ -81,7 +81,8 @@
       {
        "src": "Uncut Skill Gem lvl 1 · Mysterious Campsite (skrzynia w obozowisku)",
        "kind": "skill",
-       "do": "Wytnij Fragmentation Rounds (pakiety)."
+       "do": "Wybierz z listy skill: Fragmentation Rounds. (pakiety)",
+       "raw": "Wytnij Fragmentation Rounds (pakiety)."
       }
      ]
     },
@@ -100,12 +101,14 @@
       {
        "src": "Uncut Skill Gem lvl 2 · The Devourer, nagroda po zgłoszeniu w obozie",
        "kind": "skill",
-       "do": "Wytnij Permafrost Bolts (bossy, mrożenie)."
+       "do": "Wybierz z listy skill: Permafrost Bolts. (bossy, mrożenie)",
+       "raw": "Wytnij Permafrost Bolts (bossy, mrożenie)."
       },
       {
        "src": "Uncut Support Gem lvl 1 · nagroda za The Devourer",
        "kind": "support",
-       "do": "Elemental Armament I → do Fragmentation Rounds."
+       "do": "Wybierz z listy support: Elemental Armament I i włóż go w wolne gniazdo pod skillem Fragmentation Rounds.",
+       "raw": "Elemental Armament I → do Fragmentation Rounds."
       }
      ]
     },
@@ -125,7 +128,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · Areagne's Hut (zabij rare przy chacie)",
        "kind": "support",
-       "do": "Concentrated Area → do Fragmentation Rounds."
+       "do": "Wybierz z listy support: Concentrated Area i włóż go w wolne gniazdo pod skillem Fragmentation Rounds.",
+       "raw": "Concentrated Area → do Fragmentation Rounds."
       }
      ]
     },
@@ -138,7 +142,8 @@
       {
        "src": "Uncut Skill Gem lvl 3 · The Rust King (boss)",
        "kind": "skill",
-       "do": "Wytnij Frost Bomb (Cold Exposure)."
+       "do": "Wybierz z listy skill: Frost Bomb. (Cold Exposure)",
+       "raw": "Wytnij Frost Bomb (Cold Exposure)."
       }
      ]
     },
@@ -156,7 +161,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · The Rotten Druid (opcjonalny boss)",
        "kind": "support",
-       "do": "Ice Bite I → do Permafrost Bolts."
+       "do": "Wybierz z listy support: Ice Bite I i włóż go w wolne gniazdo pod skillem Permafrost Bolts.",
+       "raw": "Ice Bite I → do Permafrost Bolts."
       }
      ]
     },
@@ -169,7 +175,8 @@
       {
        "src": "Uncut Skill Gem lvl 3 · Lachlann (boss)",
        "kind": "skill",
-       "do": "Podnieś Fragmentation Rounds do lvl 3."
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Fragmentation Rounds do poziomu 3.",
+       "raw": "Podnieś Fragmentation Rounds do lvl 3."
       }
      ]
     },
@@ -182,7 +189,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · Haunted Treasure (zabij rare)",
        "kind": "support",
-       "do": "Elemental Armament I (druga kopia) → do Permafrost Bolts."
+       "do": "Wybierz z listy support: Elemental Armament I (druga kopia) i włóż go w wolne gniazdo pod skillem Permafrost Bolts.",
+       "raw": "Elemental Armament I (druga kopia) → do Permafrost Bolts."
       }
      ]
     },
@@ -202,7 +210,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · Dryadic Ritual (zabij dryady)",
        "kind": "support",
-       "do": "Elemental Armament I (trzecia kopia) → do Herald of Ice."
+       "do": "Wybierz z listy support: Elemental Armament I (trzecia kopia) i włóż go w wolne gniazdo pod skillem Herald of Ice.",
+       "raw": "Elemental Armament I (trzecia kopia) → do Herald of Ice."
       }
      ]
     },
@@ -223,7 +232,8 @@
       {
        "src": "Uncut Spirit Gem · The King in the Mists (razem z +30 Spirit)",
        "kind": "spirit",
-       "do": "Wytnij Herald of Ice."
+       "do": "Wybierz z listy: Herald of Ice. To skill działający cały czas, zużywa Spirit.",
+       "raw": "Wytnij Herald of Ice."
       }
      ]
     },
@@ -237,7 +247,8 @@
       {
        "src": "Uncut Skill Gem lvl 4 · zasadzka przy Crop Circle",
        "kind": "skill",
-       "do": "Podnieś Fragmentation Rounds albo Permafrost Bolts do lvl 4."
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Fragmentation Rounds albo Permafrost Bolts do poziomu 4.",
+       "raw": "Podnieś Fragmentation Rounds albo Permafrost Bolts do lvl 4."
       }
      ]
     },
@@ -251,12 +262,14 @@
       {
        "src": "Uncut Support Gem lvl 1 · The Executioner (boss)",
        "kind": "support",
-       "do": "Magnified Area I → do Herald of Ice."
+       "do": "Wybierz z listy support: Magnified Area I i włóż go w wolne gniazdo pod skillem Herald of Ice.",
+       "raw": "Magnified Area I → do Herald of Ice."
       },
       {
        "src": "Uncut Skill Gem lvl 5 · uratowanie Leitis (quest)",
        "kind": "skill",
-       "do": "Podnieś Fragmentation Rounds albo Permafrost Bolts do lvl 5."
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Fragmentation Rounds albo Permafrost Bolts do poziomu 5.",
+       "raw": "Podnieś Fragmentation Rounds albo Permafrost Bolts do lvl 5."
       }
      ]
     },
@@ -269,7 +282,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · The Gallows (wisielec)",
        "kind": "support",
-       "do": "Deliberation → do Fragmentation Rounds."
+       "do": "Wybierz z listy support: Deliberation i włóż go w wolne gniazdo pod skillem Fragmentation Rounds.",
+       "raw": "Deliberation → do Fragmentation Rounds."
       }
      ]
     },
@@ -303,7 +317,8 @@
       {
        "src": "Uncut Support Gem lvl 2 · Devastated Camp (obóz)",
        "kind": "support",
-       "do": "Cold Attunement → do Permafrost Bolts."
+       "do": "Wybierz z listy support: Cold Attunement i włóż go w wolne gniazdo pod skillem Permafrost Bolts.",
+       "raw": "Cold Attunement → do Permafrost Bolts."
       }
      ]
     },
@@ -340,7 +355,8 @@
       {
        "src": "Uncut Skill Gem lvl 6 · Bellchest (skrzynia z dzwonem)",
        "kind": "skill",
-       "do": "Podnieś Frost Bomb albo zachowaj na później."
+       "do": "Użyj tego gemu, żeby podnieść Frost Bomb, albo odłóż go na później.",
+       "raw": "Podnieś Frost Bomb albo zachowaj na później."
       }
      ]
     },
@@ -378,7 +394,8 @@
       {
        "src": "Uncut Support Gem lvl 2 · quest A Theft of Ivory (nagroda w karawanie)",
        "kind": "support",
-       "do": "Potent Exposure → do Frost Bomb."
+       "do": "Wybierz z listy support: Potent Exposure i włóż go w wolne gniazdo pod skillem Frost Bomb.",
+       "raw": "Potent Exposure → do Frost Bomb."
       }
      ]
     },
@@ -404,7 +421,8 @@
       {
        "src": "Uncut Support Gem lvl 2 · quest The City of Seven Waters (nagroda w karawanie)",
        "kind": "support",
-       "do": "Bidding I → zachowaj do Supporting Fire (dostaniesz go pod koniec Aktu 2)."
+       "do": "Wybierz z listy support: Bidding I. Na razie go odłóż: włożysz go pod Supporting Fire (dostaniesz go pod koniec Aktu 2).",
+       "raw": "Bidding I → zachowaj do Supporting Fire (dostaniesz go pod koniec Aktu 2)."
       }
      ]
     },
@@ -476,12 +494,14 @@
       {
        "src": "Uncut Skill Gem lvl 9 · Rootridge (rare przy rytuale)",
        "kind": "skill",
-       "do": "Wytnij Skeletal Sniper (Akt 3, miniony)."
+       "do": "Wybierz z listy skill: Skeletal Sniper. (Akt 3, miniony)",
+       "raw": "Wytnij Skeletal Sniper (Akt 3, miniony)."
       },
       {
        "src": "Lesser Jeweller's Orb · Orok Campfire",
        "kind": "jew",
-       "do": "Czwarte gniazdo w Supporting Fire → Fire Attunement."
+       "do": "Użyj orba na skillu Supporting Fire (dostaje 4. gniazdo na support) i włóż tam Fire Attunement.",
+       "raw": "Czwarte gniazdo w Supporting Fire → Fire Attunement."
       }
      ]
     },
@@ -540,7 +560,8 @@
       {
        "src": "Uncut Spirit Gem · Ignagduk (razem z +30 Spirit)",
        "kind": "spirit",
-       "do": "Wytnij Purity of Fire (Akt 3, z sceptrem)."
+       "do": "Wybierz z listy: Purity of Fire. To skill działający cały czas, zużywa Spirit. (Akt 3, z sceptrem)",
+       "raw": "Wytnij Purity of Fire (Akt 3, z sceptrem)."
       }
      ]
     },
@@ -614,7 +635,8 @@
       {
        "src": "Uncut Skill Gem lvl 10 · quest Treasures of Utzaal",
        "kind": "skill",
-       "do": "Wytnij Wolf Pack."
+       "do": "Wybierz z listy skill: Wolf Pack.",
+       "raw": "Wytnij Wolf Pack."
       }
      ]
     },
@@ -665,7 +687,8 @@
       {
        "src": "Lesser Jeweller's Orb · interakcja przy zewnętrznym murze",
        "kind": "jew",
-       "do": "Czwarte gniazdo w Skeletal Sniper → Fire Attunement."
+       "do": "Użyj orba na skillu Skeletal Sniper (dostaje 4. gniazdo na support) i włóż tam Fire Attunement.",
+       "raw": "Czwarte gniazdo w Skeletal Sniper → Fire Attunement."
       }
      ]
     },
@@ -4567,5 +4590,6 @@
   ],
   "alt": "Bez zmian: na pathofexile.com → konto → Item Filter Ladder → Path of Exile 2 → NeverSink (Semi-Strict) → Follow. Aktualizuje się sam, ale nie da się go dopasować do buildu.",
   "note": "Po przejściu na miniony w Akcie 3 przestaw w FilterBlade kusze na „ukryj”, a sceptre i tarcze na „pokaż”. Maxroll blokuje mi odczyt poradnika, więc nie wiem, czy ma filtr pod ten build. Polecam standard: filtr NeverSinka, który Maxroll też promuje."
- }
+ },
+ "gemMain": "Akty 1-2: Fragmentation Rounds, od Aktu 3: Supporting Fire"
 }

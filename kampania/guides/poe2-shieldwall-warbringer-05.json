@@ -93,7 +93,8 @@
       {
        "src": "Uncut Skill Gem lvl 1 · Mysterious Campsite (skrzynia w obozowisku)",
        "kind": "skill",
-       "do": "Wytnij Rolling Slam (czyszczenie)."
+       "do": "Wybierz z listy skill: Rolling Slam. (czyszczenie)",
+       "raw": "Wytnij Rolling Slam (czyszczenie)."
       }
      ]
     },
@@ -105,12 +106,14 @@
       {
        "src": "Uncut Skill Gem lvl 2 · The Devourer, nagroda po zgłoszeniu w obozie",
        "kind": "skill",
-       "do": "Wytnij Boneshatter."
+       "do": "Wybierz z listy skill: Boneshatter.",
+       "raw": "Wytnij Boneshatter."
       },
       {
        "src": "Uncut Support Gem lvl 1 · nagroda za The Devourer",
        "kind": "support",
-       "do": "Rapid Attacks I → do Rolling Slam."
+       "do": "Wybierz z listy support: Rapid Attacks I i włóż go w wolne gniazdo pod skillem Rolling Slam.",
+       "raw": "Rapid Attacks I → do Rolling Slam."
       }
      ]
     },
@@ -123,7 +126,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · Areagne's Hut (zabij rare przy chacie)",
        "kind": "support",
-       "do": "Brutality I → do Rolling Slam (nigdy do Shield Wall)."
+       "do": "Wybierz z listy support: Brutality I i włóż go w wolne gniazdo pod skillem Rolling Slam (nigdy do Shield Wall).",
+       "raw": "Brutality I → do Rolling Slam (nigdy do Shield Wall)."
       }
      ]
     },
@@ -136,7 +140,8 @@
       {
        "src": "Uncut Skill Gem lvl 3 · The Rust King (boss)",
        "kind": "skill",
-       "do": "Podnieś Rolling Slam do lvl 3."
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Rolling Slam do poziomu 3.",
+       "raw": "Podnieś Rolling Slam do lvl 3."
       }
      ]
     },
@@ -154,7 +159,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · The Rotten Druid (opcjonalny boss)",
        "kind": "support",
-       "do": "Impact Shockwave → do Boneshatter."
+       "do": "Wybierz z listy support: Impact Shockwave i włóż go w wolne gniazdo pod skillem Boneshatter.",
+       "raw": "Impact Shockwave → do Boneshatter."
       }
      ]
     },
@@ -167,7 +173,8 @@
       {
        "src": "Uncut Skill Gem lvl 3 · Lachlann (boss)",
        "kind": "skill",
-       "do": "Podnieś Boneshatter do lvl 3."
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Boneshatter do poziomu 3.",
+       "raw": "Podnieś Boneshatter do lvl 3."
       }
      ]
     },
@@ -180,7 +187,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · Haunted Treasure (zabij rare)",
        "kind": "support",
-       "do": "Magnified Area I → do Boneshatter."
+       "do": "Wybierz z listy support: Magnified Area I i włóż go w wolne gniazdo pod skillem Boneshatter.",
+       "raw": "Magnified Area I → do Boneshatter."
       }
      ]
     },
@@ -200,7 +208,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · Dryadic Ritual (zabij dryady)",
        "kind": "support",
-       "do": "Rage I → do Mace Strike."
+       "do": "Wybierz z listy support: Rage I i włóż go w wolne gniazdo pod skillem Mace Strike.",
+       "raw": "Rage I → do Mace Strike."
       }
      ]
     },
@@ -221,7 +230,8 @@
       {
        "src": "Uncut Spirit Gem · The King in the Mists (razem z +30 Spirit)",
        "kind": "spirit",
-       "do": "Wytnij Herald of Ash."
+       "do": "Wybierz z listy: Herald of Ash. To skill działający cały czas, zużywa Spirit.",
+       "raw": "Wytnij Herald of Ash."
       }
      ]
     },
@@ -235,7 +245,8 @@
       {
        "src": "Uncut Skill Gem lvl 4 · zasadzka przy Crop Circle",
        "kind": "skill",
-       "do": "Podnieś Rolling Slam do lvl 4."
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Rolling Slam do poziomu 4.",
+       "raw": "Podnieś Rolling Slam do lvl 4."
       }
      ]
     },
@@ -256,12 +267,14 @@
       {
        "src": "Uncut Support Gem lvl 1 · The Executioner (boss)",
        "kind": "support",
-       "do": "Rapid Attacks I (druga kopia) → do Mace Strike albo Perfect Strike."
+       "do": "Wybierz z listy support: Rapid Attacks I (druga kopia) i włóż go w wolne gniazdo pod skillem Mace Strike albo Perfect Strike.",
+       "raw": "Rapid Attacks I (druga kopia) → do Mace Strike albo Perfect Strike."
       },
       {
        "src": "Uncut Skill Gem lvl 5 · uratowanie Leitis (quest)",
        "kind": "skill",
-       "do": "Wytnij Perfect Strike (bossy)."
+       "do": "Wybierz z listy skill: Perfect Strike. (bossy)",
+       "raw": "Wytnij Perfect Strike (bossy)."
       }
      ]
     },
@@ -274,7 +287,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · The Gallows (wisielec)",
        "kind": "support",
-       "do": "Prolonged Duration → do Herald of Ash."
+       "do": "Wybierz z listy support: Prolonged Duration i włóż go w wolne gniazdo pod skillem Herald of Ash.",
+       "raw": "Prolonged Duration → do Herald of Ash."
       }
      ]
     },
@@ -315,7 +329,8 @@
       {
        "src": "Uncut Support Gem lvl 2 · Devastated Camp (obóz)",
        "kind": "support",
-       "do": "Tireless → zachowaj do Infernal Cry (Akt 2)."
+       "do": "Wybierz z listy support: Tireless. Na razie go odłóż: włożysz go pod Infernal Cry (Akt 2).",
+       "raw": "Tireless → zachowaj do Infernal Cry (Akt 2)."
       }
      ]
     },
@@ -345,7 +360,8 @@
       {
        "src": "Uncut Skill Gem lvl 6 · Bellchest (skrzynia z dzwonem)",
        "kind": "skill",
-       "do": "Wytnij Shield Wall (przejście na tarczę w Akcie 2), jeśli jeszcze nie masz. Jeśli masz: Infernal Cry albo Fortifying Cry."
+       "do": "Wybierz z listy skill: Shield Wall (przejście na tarczę w Akcie 2). Jeśli już go masz: wybierz Infernal Cry albo Fortifying Cry.",
+       "raw": "Wytnij Shield Wall (przejście na tarczę w Akcie 2), jeśli jeszcze nie masz. Jeśli masz: Infernal Cry albo Fortifying Cry."
       }
      ]
     },
@@ -383,7 +399,8 @@
       {
        "src": "Uncut Support Gem lvl 2 · quest A Theft of Ivory (nagroda w karawanie)",
        "kind": "support",
-       "do": "Raging Cry → do Infernal Cry."
+       "do": "Wybierz z listy support: Raging Cry i włóż go w wolne gniazdo pod skillem Infernal Cry.",
+       "raw": "Raging Cry → do Infernal Cry."
       }
      ]
     },
@@ -409,7 +426,8 @@
       {
        "src": "Uncut Support Gem lvl 2 · quest The City of Seven Waters (nagroda w karawanie)",
        "kind": "support",
-       "do": "Magnified Area II → do Shield Wall (moja propozycja)."
+       "do": "Wybierz z listy support: Magnified Area II i włóż go w wolne gniazdo pod skillem Shield Wall (moja propozycja).",
+       "raw": "Magnified Area II → do Shield Wall (moja propozycja)."
       }
      ]
     },
@@ -481,12 +499,14 @@
       {
        "src": "Uncut Skill Gem lvl 9 · Rootridge (rare przy rytuale)",
        "kind": "skill",
-       "do": "Podnieś Shield Wall do lvl 9."
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Shield Wall do poziomu 9.",
+       "raw": "Podnieś Shield Wall do lvl 9."
       },
       {
        "src": "Lesser Jeweller's Orb · Orok Campfire",
        "kind": "jew",
-       "do": "Czwarte gniazdo w Shield Wall."
+       "do": "Użyj orba na skillu Shield Wall: dostaje 4. gniazdo na support.",
+       "raw": "Czwarte gniazdo w Shield Wall."
       }
      ]
     },
@@ -531,7 +551,8 @@
       {
        "src": "Uncut Spirit Gem · Ignagduk (razem z +30 Spirit)",
        "kind": "spirit",
-       "do": "Wytnij Berserk albo War Banner (War Banner, gdy masz więcej Spirit z gearu)."
+       "do": "Wybierz z listy: Berserk albo War Banner. To skill działający cały czas, zużywa Spirit. (War Banner, gdy masz więcej Spirit z gearu)",
+       "raw": "Wytnij Berserk albo War Banner (War Banner, gdy masz więcej Spirit z gearu)."
       }
      ]
     },
@@ -605,7 +626,8 @@
       {
        "src": "Uncut Skill Gem lvl 10 · quest Treasures of Utzaal",
        "kind": "skill",
-       "do": "Podnieś Shield Wall do lvl 10."
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Shield Wall do poziomu 10.",
+       "raw": "Podnieś Shield Wall do lvl 10."
       }
      ]
     },
@@ -649,7 +671,8 @@
       {
        "src": "Lesser Jeweller's Orb · interakcja przy zewnętrznym murze",
        "kind": "jew",
-       "do": "Czwarte gniazdo w Infernal Cry albo Fortifying Cry."
+       "do": "Użyj orba na skillu Infernal Cry albo Fortifying Cry: dostaje 4. gniazdo na support.",
+       "raw": "Czwarte gniazdo w Infernal Cry albo Fortifying Cry."
       }
      ]
     },
@@ -1169,5 +1192,6 @@
   ],
   "alt": "Bez zmian: na pathofexile.com → konto → Item Filter Ladder → Path of Exile 2 → NeverSink (Semi-Strict) → Follow. Aktualizuje się sam, ale nie da się go dopasować do buildu.",
   "note": "Maxroll blokuje mi odczyt poradnika, więc nie wiem, czy ma filtr pod ten build. Polecam standard: filtr NeverSinka, który Maxroll też promuje."
- }
+ },
+ "gemMain": "Akt 1: Rolling Slam, od Aktu 2: Shield Wall"
 }

@@ -100,7 +100,8 @@
       {
        "src": "Uncut Skill Gem lvl 1 · Mysterious Campsite (skrzynia w obozowisku)",
        "kind": "skill",
-       "do": "Wytnij Glacial Cascade (czyści Akt 1)."
+       "do": "Wybierz z listy skill: Glacial Cascade. (czyści Akt 1)",
+       "raw": "Wytnij Glacial Cascade (czyści Akt 1)."
       }
      ]
     },
@@ -119,12 +120,14 @@
       {
        "src": "Uncut Skill Gem lvl 2 · The Devourer, nagroda po zgłoszeniu w obozie",
        "kind": "skill",
-       "do": "Wytnij Frost Bomb (Cold Exposure na bossy)."
+       "do": "Wybierz z listy skill: Frost Bomb. (Cold Exposure na bossy)",
+       "raw": "Wytnij Frost Bomb (Cold Exposure na bossy)."
       },
       {
        "src": "Uncut Support Gem lvl 1 · nagroda za The Devourer",
        "kind": "support",
-       "do": "Cold Attunement → do Glacial Cascade."
+       "do": "Wybierz z listy support: Cold Attunement i włóż go w wolne gniazdo pod skillem Glacial Cascade.",
+       "raw": "Cold Attunement → do Glacial Cascade."
       }
      ]
     },
@@ -137,7 +140,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · Areagne's Hut (zabij rare przy chacie)",
        "kind": "support",
-       "do": "Elemental Armament I → do Glacial Cascade."
+       "do": "Wybierz z listy support: Elemental Armament I i włóż go w wolne gniazdo pod skillem Glacial Cascade.",
+       "raw": "Elemental Armament I → do Glacial Cascade."
       }
      ]
     },
@@ -157,7 +161,8 @@
       {
        "src": "Uncut Skill Gem lvl 3 · The Rust King (boss)",
        "kind": "skill",
-       "do": "Wytnij Frozen Locus."
+       "do": "Wybierz z listy skill: Frozen Locus.",
+       "raw": "Wytnij Frozen Locus."
       }
      ]
     },
@@ -175,7 +180,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · The Rotten Druid (opcjonalny boss)",
        "kind": "support",
-       "do": "Ice Bite I → do Frozen Locus."
+       "do": "Wybierz z listy support: Ice Bite I i włóż go w wolne gniazdo pod skillem Frozen Locus.",
+       "raw": "Ice Bite I → do Frozen Locus."
       }
      ]
     },
@@ -188,7 +194,8 @@
       {
        "src": "Uncut Skill Gem lvl 3 · Lachlann (boss)",
        "kind": "skill",
-       "do": "Podnieś Glacial Cascade do lvl 3."
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Glacial Cascade do poziomu 3.",
+       "raw": "Podnieś Glacial Cascade do lvl 3."
       }
      ]
     },
@@ -201,7 +208,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · Haunted Treasure (zabij rare)",
        "kind": "support",
-       "do": "Magnified Area I → do Frozen Locus."
+       "do": "Wybierz z listy support: Magnified Area I i włóż go w wolne gniazdo pod skillem Frozen Locus.",
+       "raw": "Magnified Area I → do Frozen Locus."
       }
      ]
     },
@@ -221,7 +229,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · Dryadic Ritual (zabij dryady)",
        "kind": "support",
-       "do": "Rapid Attacks I → do Ice Strike."
+       "do": "Wybierz z listy support: Rapid Attacks I i włóż go w wolne gniazdo pod skillem Ice Strike.",
+       "raw": "Rapid Attacks I → do Ice Strike."
       }
      ]
     },
@@ -242,7 +251,8 @@
       {
        "src": "Uncut Spirit Gem · The King in the Mists (razem z +30 Spirit)",
        "kind": "spirit",
-       "do": "Wytnij Herald of Ice."
+       "do": "Wybierz z listy: Herald of Ice. To skill działający cały czas, zużywa Spirit.",
+       "raw": "Wytnij Herald of Ice."
       }
      ]
     },
@@ -256,7 +266,8 @@
       {
        "src": "Uncut Skill Gem lvl 4 · zasadzka przy Crop Circle",
        "kind": "skill",
-       "do": "Podnieś Glacial Cascade albo Frozen Locus do lvl 4."
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Glacial Cascade albo Frozen Locus do poziomu 4.",
+       "raw": "Podnieś Glacial Cascade albo Frozen Locus do lvl 4."
       }
      ]
     },
@@ -277,12 +288,14 @@
       {
        "src": "Uncut Support Gem lvl 1 · The Executioner (boss)",
        "kind": "support",
-       "do": "Rage I → do Ice Strike."
+       "do": "Wybierz z listy support: Rage I i włóż go w wolne gniazdo pod skillem Ice Strike.",
+       "raw": "Rage I → do Ice Strike."
       },
       {
        "src": "Uncut Skill Gem lvl 5 · uratowanie Leitis (quest)",
        "kind": "skill",
-       "do": "Wytnij Ice Strike."
+       "do": "Wybierz z listy skill: Ice Strike.",
+       "raw": "Wytnij Ice Strike."
       }
      ]
     },
@@ -295,7 +308,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · The Gallows (wisielec)",
        "kind": "support",
-       "do": "Close Combat → zachowaj do Tempest Bell."
+       "do": "Wybierz z listy support: Close Combat. Na razie go odłóż: włożysz go pod Tempest Bell.",
+       "raw": "Close Combat → zachowaj do Tempest Bell."
       }
      ]
     },
@@ -336,7 +350,8 @@
       {
        "src": "Uncut Support Gem lvl 2 · Devastated Camp (obóz)",
        "kind": "support",
-       "do": "Ancestral Call → zachowaj do Tempest Bell."
+       "do": "Wybierz z listy support: Ancestral Call. Na razie go odłóż: włożysz go pod Tempest Bell.",
+       "raw": "Ancestral Call → zachowaj do Tempest Bell."
       }
      ]
     },
@@ -366,7 +381,8 @@
       {
        "src": "Uncut Skill Gem lvl 6 · Bellchest (skrzynia z dzwonem)",
        "kind": "skill",
-       "do": "Wytnij Tempest Bell (bossy). Jeśli już masz: podnieś Ice Strike."
+       "do": "Wybierz z listy skill: Tempest Bell. (bossy) Jeśli już go masz: użyj gemu, żeby podnieść Ice Strike.",
+       "raw": "Wytnij Tempest Bell (bossy). Jeśli już masz: podnieś Ice Strike."
       }
      ]
     },
@@ -404,7 +420,8 @@
       {
        "src": "Uncut Support Gem lvl 2 · quest A Theft of Ivory (nagroda w karawanie)",
        "kind": "support",
-       "do": "Elemental Armament (kolejna kopia) → zachowaj do Storm Wave."
+       "do": "Wybierz z listy support: Elemental Armament (kolejna kopia). Na razie go odłóż: włożysz go pod Storm Wave.",
+       "raw": "Elemental Armament (kolejna kopia) → zachowaj do Storm Wave."
       }
      ]
     },
@@ -430,7 +447,8 @@
       {
        "src": "Uncut Support Gem lvl 2 · quest The City of Seven Waters (nagroda w karawanie)",
        "kind": "support",
-       "do": "Rage → zachowaj do Storm Wave (z Magnified Area)."
+       "do": "Wybierz z listy support: Rage. Na razie go odłóż: włożysz go pod Storm Wave (z Magnified Area).",
+       "raw": "Rage → zachowaj do Storm Wave (z Magnified Area)."
       }
      ]
     },
@@ -495,12 +513,14 @@
       {
        "src": "Uncut Skill Gem lvl 9 · Rootridge (rare przy rytuale)",
        "kind": "skill",
-       "do": "Wytnij Storm Wave, jeśli jeszcze nie wypadł z losowego gemu. Jeśli masz: podnieś Storm Wave."
+       "do": "Wybierz z listy skill: Storm Wave. Jeśli już go masz: użyj gemu, żeby podnieść Storm Wave.",
+       "raw": "Wytnij Storm Wave, jeśli jeszcze nie wypadł z losowego gemu. Jeśli masz: podnieś Storm Wave."
       },
       {
        "src": "Lesser Jeweller's Orb · Orok Campfire",
        "kind": "jew",
-       "do": "Czwarte gniazdo w Storm Wave → Freeze."
+       "do": "Użyj orba na skillu Storm Wave (dostaje 4. gniazdo na support) i włóż tam Freeze.",
+       "raw": "Czwarte gniazdo w Storm Wave → Freeze."
       }
      ]
     },
@@ -552,7 +572,8 @@
       {
        "src": "Uncut Spirit Gem · Ignagduk (razem z +30 Spirit)",
        "kind": "spirit",
-       "do": "Wytnij Wind Dancer."
+       "do": "Wybierz z listy: Wind Dancer. To skill działający cały czas, zużywa Spirit.",
+       "raw": "Wytnij Wind Dancer."
       }
      ]
     },
@@ -626,7 +647,8 @@
       {
        "src": "Uncut Skill Gem lvl 10 · quest Treasures of Utzaal",
        "kind": "skill",
-       "do": "Podnieś Storm Wave do lvl 10."
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Storm Wave do poziomu 10.",
+       "raw": "Podnieś Storm Wave do lvl 10."
       }
      ]
     },
@@ -670,7 +692,8 @@
       {
        "src": "Lesser Jeweller's Orb · interakcja przy zewnętrznym murze",
        "kind": "jew",
-       "do": "Czwarte gniazdo w Tempest Bell."
+       "do": "Użyj orba na skillu Tempest Bell: dostaje 4. gniazdo na support.",
+       "raw": "Czwarte gniazdo w Tempest Bell."
       }
      ]
     },
@@ -2151,5 +2174,6 @@
   ],
   "alt": "Bez zmian: na pathofexile.com → konto → Item Filter Ladder → Path of Exile 2 → NeverSink (Semi-Strict) → Follow. Aktualizuje się sam, ale nie da się go dopasować do buildu.",
   "note": "Maxroll blokuje mi odczyt poradnika, więc nie wiem, czy ma filtr pod ten build. Polecam standard: filtr NeverSinka, który Maxroll też promuje."
- }
+ },
+ "gemMain": "Akt 1: Glacial Cascade, od Aktu 2: Storm Wave"
 }

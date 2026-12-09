@@ -74,6 +74,11 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-of
 .alt{text-align:right;font-size:14px}
 .alt button{background:none;border:0;color:var(--mute);font:inherit;text-decoration:underline;cursor:pointer;padding:0}
 .alt button:hover{color:var(--ink)}
+.hbtns{display:flex;gap:10px;flex-wrap:wrap}
+#ghBtn.on::before{content:"● ";color:#6fbf73}
+.steps{margin:0;padding-left:20px;color:var(--mute);font-size:15px}.steps li{margin:3px 0}.steps b{color:var(--ink)}
+.ok{color:#6fbf73}.err{color:var(--red)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 16px;z-index:9;box-shadow:0 6px 24px rgba(0,0,0,.4)}
 </style>
 </head>
 <body>
@@ -81,7 +86,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-of
 <header class="head">
   <div><h1>Prowadniki kampanii</h1>
   <p>Trasa lokacja po lokacji z checkpointami buildu, gemami i regexem do vendorów. Postęp zapisuje się w tej przeglądarce.</p></div>
-  <button class="btn" id="addBtn">+ Dodaj build</button>
+  <div class="hbtns"><button class="btn ghost" id="ghBtn" title="Połączenie z GitHubem">GitHub</button><button class="btn" id="addBtn">+ Dodaj build</button></div>
 </header>
 <div class="seg" id="seg" role="group" aria-label="Gra"></div>
 <div class="seg pseg" id="pseg" role="group" aria-label="Patch"></div>
@@ -102,13 +107,14 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const CHAT='https://claude.ai/code/session_01SvBDpg1JFCYf5ufmkXVJ4A';
 const REPO='Repo: parari8q/poe-crafting, folder kampania/ (strona https://parari8q.github.io/poe-crafting/kampania/). Użyj skilla poe-campaign-guide.';
-const HK='poeguide:hidden';
+const HK='poeguide:hidden',TK='poeguide:ghtoken',GK='poeguide:gone',GH='https://api.github.com/repos/parari8q/poe-crafting/contents/kampania/guides/';
+let token='',gone=[];try{token=localStorage.getItem(TK)||'';gone=JSON.parse(localStorage.getItem(GK)||'[]')}catch(e){}
 let list=[],filter='all',pfilter='all',hidden=[];
 try{filter=localStorage.getItem('poeguide:filter')||'all';pfilter=localStorage.getItem('poeguide:pfilter')||'all';hidden=JSON.parse(localStorage.getItem(HK)||'[]')}catch(e){}
 const isP2=g=>/2/.test(g.game);
 const pv=g=>((g.patch||'').match(/\d+\.\d+/)||['inny'])[0];
 const pcmp=(a,b)=>{const x=a.split('.').map(Number),y=b.split('.').map(Number);return (y[0]-x[0])||(y[1]-x[1])};
-const save=()=>{try{localStorage.setItem('poeguide:filter',filter);localStorage.setItem('poeguide:pfilter',pfilter);localStorage.setItem(HK,JSON.stringify(hidden))}catch(e){}};
+const save=()=>{try{localStorage.setItem('poeguide:filter',filter);localStorage.setItem('poeguide:pfilter',pfilter);localStorage.setItem(HK,JSON.stringify(hidden));localStorage.setItem(GK,JSON.stringify(gone));token?localStorage.setItem(TK,token):localStorage.removeItem(TK)}catch(e){}};
 
 function progress(g){let d=0;try{d=Object.keys(JSON.parse(localStorage.getItem('poeguide:'+g.id)||'{}').done||{}).length}catch(e){}return Math.min(100,Math.round(d/(g.counted||g.steps)*100))}
 function card(g){
@@ -121,7 +127,8 @@ function card(g){
     <div class="acts"><button class="mini" data-act="edit" data-id="${esc(g.id)}">Zmień</button><button class="mini del" data-act="del" data-id="${esc(g.id)}">Usuń</button></div></article>`;
 }
 function render(){
-  const vis=list.filter(g=>!hidden.includes(g.id));
+  const vis=list.filter(g=>!hidden.includes(g.id)&&!gone.includes(g.id));
+  $('ghBtn').classList.toggle('on',!!token);
   const byGame=vis.filter(g=>filter==='all'||(filter==='p2')===isP2(g));
   const patches=[...new Set(byGame.map(pv))].sort(pcmp);
   if(pfilter!=='all'&&!patches.includes(pfilter))pfilter='all';
@@ -143,6 +150,20 @@ function openClaude(text,where){
   const q=encodeURIComponent(text);window.open(where==='new'?(q.length>6000?'https://claude.ai/new':'https://claude.ai/new?q='+q):CHAT,'_blank','noopener');
   return cp.then(()=>true,()=>false);
 }
+// ---- GitHub API (usuwanie bez czatu) ----
+const b64e=str=>{const u=new TextEncoder().encode(str);let b='';for(let i=0;i<u.length;i+=8192)b+=String.fromCharCode.apply(null,u.subarray(i,i+8192));return btoa(b)};
+const b64d=b=>new TextDecoder().decode(Uint8Array.from(atob(b.replace(/\s/g,'')),c=>c.charCodeAt(0)));
+async function gh(path,opt={}){const r=await fetch(GH+path,{...opt,headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(opt.body?{'Content-Type':'application/json'}:{})}});
+  if(!r.ok){const e=new Error(r.status===401?'Token nie działa albo wygasł (połącz GitHub jeszcze raz).':r.status===403||r.status===404?'Token nie ma prawa zapisu do repo poe-crafting.':'GitHub odpowiedział błędem '+r.status+'.');e.status=r.status;throw e}return r.status===204?null:r.json()}
+async function ghDelete(g){
+  for(let t=0;t<2;t++){try{
+    const f=await gh('index.json?ref=main');const idx=JSON.parse(b64d(f.content)).filter(x=>x.id!==g.id);
+    await gh('index.json',{method:'PUT',body:JSON.stringify({message:'Kampania: usunięty prowadnik '+g.build+' (ze strony)',content:b64e(JSON.stringify(idx,null,1)+'\n'),sha:f.sha,branch:'main'})});break;
+  }catch(e){if(e.status!==409||t)throw e}}
+  try{const d=await gh(encodeURIComponent(g.id)+'.json?ref=main');await gh(encodeURIComponent(g.id)+'.json',{method:'DELETE',body:JSON.stringify({message:'Kampania: usunięty plik prowadnika '+g.id+' (ze strony)',sha:d.sha,branch:'main'})})}
+  catch(e){if(e.status!==404)throw e}
+}
+function toast(t){const el=document.createElement('div');el.className='toast';el.textContent=t;document.body.appendChild(el);setTimeout(()=>el.remove(),3500)}
 let current=null;
 function dialog(kind,g){
   current={kind,g};
@@ -162,10 +183,22 @@ function dialog(kind,g){
     F.innerHTML=`<label>Co zmienić?<textarea id="fNote" rows="4" placeholder="np. zaktualizuj pod nowy patch, dodaj więcej wskazówek w Akcie 3, zmień regex"></textarea></label>
       <label>Nowy kod Path of Building (opcjonalnie)<textarea id="fTree" rows="3" placeholder="Wklej kod PoB, żeby dodać albo podmienić drzewko, gemy i przedmioty."></textarea></label>
       <p class="hint" id="fTreeHint" hidden>To wygląda na link. Linków do pobb.in i Maxrolla Claude nie otworzy, wklej sam kod (długi ciąg znaków).</p>`;
+  }else if(kind==='gh'){
+    $('dlgTitle').textContent='Połącz z GitHubem';$('dlgAlt').hidden=true;$('dlgOk').textContent='Zapisz';
+    $('dlgIntro').textContent='Raz wklejasz token, a potem „Usuń” kasuje prowadnik ze strony od razu, bez czatu. Token zostaje tylko w tej przeglądarce.';
+    F.innerHTML=`<ol class="steps"><li>Otwórz <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener" style="color:var(--gold)">nowy token na GitHubie</a> (Fine-grained).</li>
+      <li>Nazwa: np. <b>poe-kampania</b>, Expiration: np. <b>1 rok</b>.</li><li>Repository access: <b>Only select repositories</b> → <b>parari8q/poe-crafting</b>.</li>
+      <li>Permissions → Repository permissions → <b>Contents: Read and write</b>. Nic więcej.</li><li>Generate token, skopiuj i wklej niżej.</li></ol>
+      <label>Token<input id="fTok" type="password" autocomplete="off" placeholder="github_pat_…" value="${esc(token)}"></label>
+      ${token?'<p class="alt" style="text-align:left"><button type="button" id="ghOff">Odłącz GitHub (usuń token z tej przeglądarki)</button></p>':''}`;
+  }else if(token){
+    $('dlgTitle').textContent='Usuń: '+g.build;$('dlgAlt').hidden=true;
+    $('dlgIntro').textContent='Usunę prowadnik ze strony od razu: plik z danymi i wpis na liście. Na innych urządzeniach zniknie po ok. minucie. Postęp w tej przeglądarce też się skasuje.';
+    F.innerHTML='';$('dlgOk').className='btn danger';$('dlgOk').textContent='Usuń';
   }else{
     $('dlgTitle').textContent='Usuń: '+g.build;
     $('dlgIntro').textContent='Prowadnik zniknie z tej listy od razu u Ciebie, a Claude usunie go ze strony na stałe (plik z danymi i wpis na liście).';
-    F.innerHTML='';$('dlgOk').className='btn danger';$('dlgOk').textContent='Usuń i otwórz nasz czat';
+    F.innerHTML='<p class="alt" style="text-align:left">Chcesz usuwać jednym kliknięciem? <button type="button" id="goGh">Połącz GitHub (raz)</button></p>';$('dlgOk').className='btn danger';$('dlgOk').textContent='Usuń i otwórz nasz czat';
   }
   $('dlg').showModal();
   const first=F.querySelector('input,textarea');if(first)first.focus();
@@ -193,10 +226,24 @@ async function send(where){
   if(!copied&&where!=='new'){$('dlgMsg').insertAdjacentHTML('beforeend','<textarea rows="4" readonly style="margin-top:8px">'+esc(text)+'</textarea>')}
   $('dlgOk').hidden=true;$('dlgAlt').hidden=true;$('dlgCancel').textContent='Zamknij';
 }
-$('dlgForm').addEventListener('submit',e=>{e.preventDefault();send('chat')});
+$('dlgForm').addEventListener('submit',async e=>{e.preventDefault();const {kind,g}=current;
+  if(kind==='gh'){const v=$('fTok').value.trim();if(!v){$('fTok').focus();return}
+    const old=token;token=v;$('dlgOk').disabled=true;$('dlgMsg').hidden=false;$('dlgMsg').className='msg';$('dlgMsg').textContent='Sprawdzam token…';
+    try{await gh('index.json?ref=main');save();render();$('dlgMsg').className='msg ok';$('dlgMsg').textContent='Połączone. „Usuń” działa teraz od razu.';setTimeout(()=>$('dlg').close(),1200)}
+    catch(err){token=old;$('dlgMsg').className='msg err';$('dlgMsg').textContent=err.message}
+    $('dlgOk').disabled=false;return}
+  if(kind==='del'&&token){$('dlgOk').disabled=true;$('dlgMsg').hidden=false;$('dlgMsg').className='msg';$('dlgMsg').textContent='Usuwam…';
+    try{await ghDelete(g);if(!gone.includes(g.id))gone.push(g.id);hidden=hidden.filter(x=>x!==g.id);try{localStorage.removeItem('poeguide:'+g.id)}catch(_){}
+      save();render();$('dlg').close();toast('Usunięto: '+g.build)}
+    catch(err){$('dlgMsg').className='msg err';$('dlgMsg').innerHTML=esc(err.message)+' <button type="button" class="linkb" id="viaChat" style="background:none;border:0;color:var(--gold);text-decoration:underline;cursor:pointer;font:inherit">Usuń przez czat</button>'}
+    $('dlgOk').disabled=false;return}
+  send('chat')});
+$('dlgFields').addEventListener('click',e=>{if(e.target.id==='ghOff'){token='';save();render();$('dlg').close();toast('GitHub odłączony')}if(e.target.id==='goGh'){dialog('gh')}});
+$('dlgMsg').addEventListener('click',e=>{if(e.target.id==='viaChat'){const t=token;token='';send('chat');token=t}});
+$('ghBtn').addEventListener('click',()=>dialog('gh'));
 $('dlgNew').addEventListener('click',()=>send('new'));
 $('dlgCancel').addEventListener('click',()=>{$('dlg').close();$('dlgOk').hidden=false;$('dlgCancel').textContent='Anuluj'});
-$('dlg').addEventListener('close',()=>{$('dlgOk').hidden=false;$('dlgCancel').textContent='Anuluj'});
+$('dlg').addEventListener('close',()=>{$('dlgOk').hidden=false;$('dlgOk').disabled=false;$('dlgMsg').className='msg';$('dlgCancel').textContent='Anuluj'});
 $('addBtn').addEventListener('click',()=>dialog('add'));
 $('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;pfilter='all';save();render()});
 $('pseg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pfilter=b.dataset.p;save();render()});
@@ -206,7 +253,7 @@ $('list').addEventListener('click',e=>{
   const g=list.find(x=>x.id===b.dataset.id);if(g)dialog(b.dataset.act,g);
 });
 fetch('guides/index.json',{cache:'no-cache'}).then(r=>r.json()).then(l=>{
-  list=l;hidden=hidden.filter(id=>list.some(g=>g.id===id));save();render();
+  list=l;hidden=hidden.filter(id=>list.some(g=>g.id===id));gone=gone.filter(id=>list.some(g=>g.id===id));save();render();
   const q=new URLSearchParams(location.search);
   const ed=q.get('edit'),dl=q.get('del');
   const g=list.find(x=>x.id===(ed||dl));if(g)dialog(ed?'edit':'del',g);

@@ -57,7 +57,8 @@ h1{font-size:clamp(26px,4.4vw,40px);line-height:1.05;letter-spacing:-.01em;margi
 .tabs{display:flex;gap:6px;overflow-x:auto;padding:8px max(4vw,16px);max-width:1240px;margin:0 auto;scrollbar-width:thin}
 .views{display:flex;gap:0;max-width:1240px;margin:0 auto;padding:10px max(4vw,16px) 0}
 .vw{flex:1 1 0;max-width:180px;border:1px solid var(--gold);background:none;color:var(--gold);padding:8px 14px;font:700 16px Cinzel,Georgia,serif;cursor:pointer;min-height:42px}
-.vw:first-child{border-radius:10px 0 0 10px}.vw+.vw{border-left:0}.vw.last{border-radius:0 10px 10px 0}
+.vw:first-child{border-radius:10px 0 0 10px}.vw+.vw{border-left:0}
+@media (max-width:520px){.vw{padding:8px 4px;font-size:13px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}.vw.last{border-radius:0 10px 10px 0}
 .vw[aria-selected=true]{background:var(--gold);color:var(--bg)}
 .vw:focus-visible{outline:3px solid var(--ice);outline-offset:2px}
 .tab{flex:none;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:8px 14px;font:500 15px "Alegreya Sans",sans-serif;cursor:pointer;min-height:40px;white-space:nowrap}

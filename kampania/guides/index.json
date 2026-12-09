@@ -22,17 +22,6 @@
   "counted": 91
  },
  {
-  "id": "poe2-entangle-oracle-05",
-  "game": "Path of Exile 2",
-  "build": "Entangle Oracle (Druid)",
-  "patch": "0.5.x (Akty 1-4 + Interludia)",
-  "updated": "2026-12-06",
-  "acts": 7,
-  "steps": 95,
-  "counted": 92,
-  "note": "Druid Oracle na roślinach: Entangle + Thunderstorm + Thrashing Vines. Trasa 0.5, gemy i drzewko z kodu PoB (etapy przypięte do aktów)."
- },
- {
   "id": "poe2-stormwave-martialartist-05",
   "game": "Path of Exile 2",
   "build": "Hollow Focus Storm Wave (Martial Artist)",

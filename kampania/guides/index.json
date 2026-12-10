@@ -64,5 +64,16 @@
   "steps": 95,
   "counted": 92,
   "note": "Druid Oracle: Bone Cage i Entangle w Aktach 1-3, w Akcie 4 respec na totemy z Grim Pillars. Drzewko, gemy i gear z kodu PoB, etapy od autora."
+ },
+ {
+  "id": "poe2-infernallegion-chayula-05",
+  "game": "Path of Exile 2",
+  "build": "Infernal Legion Acolyte of Chayula (Monk)",
+  "patch": "0.5.x (Akty 1-4 + Interludia)",
+  "updated": "2026-12-10",
+  "acts": 7,
+  "steps": 95,
+  "counted": 92,
+  "note": "Monk Acolyte of Chayula: bez broni na chłodzie w Aktach 1-4, od Interludiów towarzysze z Infernal Legion. Drzewko (12 etapów), gemy i gear z kodu PoB."
  }
 ]

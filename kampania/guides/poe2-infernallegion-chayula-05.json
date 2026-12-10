@@ -1,0 +1,6670 @@
+{
+ "id": "poe2-infernallegion-chayula-05",
+ "game": "Path of Exile 2",
+ "patch": "0.5.x (Akty 1-4 + Interludia)",
+ "build": "Infernal Legion Acolyte of Chayula (Monk)",
+ "updated": "2026-12-10",
+ "note": "Monk → Acolyte of Chayula: Akty 1-4 bez broni (Hollow Palm Technique) na chłodzie: Ice Strike, Herald of Ice, Tempest Bell. Na początku Interludiów respec na towarzyszy (Companion) z Infernal Legion. 12 etapów drzewka, gemy i gear z kodu PoB do poradnika Maxroll. 11.12.2026 wchodzi PoE 2 1.0, wtedy do aktualizacji.",
+ "buildGlobal": [
+  {
+   "t": "Plan",
+   "d": "Akty 1-4: walczysz gołymi rękami dzięki Hollow Palm Technique (bez broni i tarczy). Ice Strike, Frozen Locus i Glacial Cascade czyszczą, Herald of Ice wysadza zamrożone potwory, Tempest Bell i Frost Bomb na bossy. Od Interludiów: towarzysze (Companion: Plague Harvester z Infernal Legion i Diretusk Boar), Shrine Sceptre z Purity of Fire i tarcza."
+  },
+  {
+   "t": "Ascendancy (z PoB)",
+   "d": "Acolyte of Chayula: 1. Waking Dream (Akt 2), 2. Lucid Dreaming (Akt 3), 3. Chayula's Gift (koniec kampanii). Do tego Into the Breach z gemów (Remnants Chayuli)."
+  },
+  {
+   "t": "Respec na Infernal Legion",
+   "d": "Na początku Interludiów zdejmujesz notable pod walkę wręcz (Hollow Palm Technique, Tenfold Attacks, Thin Ice, Heavy Frost, Flow State i inne) i bierzesz towarzyszy: Living Death, Bond of the Ape, Unspoken Bond, Trusted Kinship, Long Distance Relationship. Odłóż złoto."
+  },
+  {
+   "t": "Gear w Aktach 1-4",
+   "d": "Bez broni. Rękawice i amulet z +Level of all Melee Skills, pierścień z Adds Cold Damage to Attacks, Leech of Physical Attack Damage as Mana, Evasion/Energy Shield, buty 25% Movement Speed, Life + resy."
+  },
+  {
+   "t": "Gear od Interludiów",
+   "d": "Shrine Sceptre (Purity of Fire) z Allies in your Presence deal increased Damage i +Minion Skills, Array Buckler, hełm i amulet z +Minion Skills. Potem Trenchtimbre i Saitha's Spear (Spearfield) w drugim zestawie broni."
+  },
+  {
+   "t": "Endgame",
+   "d": "Dwie wersje: z osami (Gargantuan Wasp) albo z żółwiem (Elephant Tortoise). Blasphemy z Elemental Weakness, Convalescence, Sniper's Mark, Spearfield ze Saitha's Spear."
+  }
+ ],
+ "sources": [
+  [
+   "Build: kod PoB do Infernal Legion Acolyte of Chayula (Maxroll, strona niedostępna dla Claude)",
+   "https://maxroll.gg/poe2/build-guides/infernal-legion-acolyte-of-chayula"
+  ],
+  [
+   "Drzewko: dane PathOfBuilding-PoE2 (TreeData 0_5)",
+   "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+  ],
+  [
+   "Trasa: GuyThatDies Akt 1 (Mobalytics)",
+   "https://mobalytics.gg/poe-2/guides/act-1-guide-guythatdies"
+  ],
+  [
+   "Trasa: GuyThatDies Akt 2 (Mobalytics)",
+   "https://mobalytics.gg/poe-2/guides/guythatdies-how-to-complete-act-2"
+  ],
+  [
+   "Akt 3 i 4 (poe2db)",
+   "https://poe2db.tw/us/Act_3"
+  ]
+ ],
+ "acts": [
+  {
+   "name": "Akt 1",
+   "lvl": "1-15",
+   "steps": [
+    {
+     "loc": "The Riverbank",
+     "type": "F",
+     "do": "Biegnij prosto do The Bloated Miller, resztę omijaj.",
+     "build": [
+      {
+       "lvl": "1",
+       "t": "Start",
+       "d": "Monk. Pierwsze gemy według ramek 💎 niżej na trasie. Szukaj w drzewku Hollow Palm Technique: od tej chwili walczysz bez broni."
+      }
+     ]
+    },
+    {
+     "loc": "Clearfell Encampment",
+     "type": "M",
+     "do": "Gem od Renly."
+    },
+    {
+     "loc": "Clearfell",
+     "type": "F",
+     "do": "Gem z ogniska. Zabij Beirę (Frostblood Ritual).",
+     "reward": "+10% Cold Res",
+     "hint": "Boss jest na północ od startu. Mud Burrow i obóz z gemem są po lewej i prawej od startu (strony się zamieniają).",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 1 · Mysterious Campsite (skrzynia w obozowisku)",
+       "kind": "skill",
+       "do": "Wybierz z listy skill: Glacial Cascade. (czyści Akt 1)",
+       "raw": "Wytnij Glacial Cascade (czyści Akt 1)."
+      }
+     ]
+    },
+    {
+     "loc": "The Mud Burrow",
+     "type": "F",
+     "do": "W tym buildzie zrób: zabij The Devourer i zgłoś się w obozie po nagrodę (skill gem i support gem).",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 2 · The Devourer, nagroda po zgłoszeniu w obozie",
+       "kind": "skill",
+       "do": "Wybierz z listy skill: Frost Bomb. (na bossy)",
+       "raw": "Wytnij Frost Bomb (na bossy)."
+      },
+      {
+       "src": "Uncut Support Gem lvl 1 · nagroda za The Devourer",
+       "kind": "support",
+       "do": "Wybierz z listy support: Rage I i włóż go w wolne gniazdo pod skillem Glacial Cascade.",
+       "raw": "Rage I → do Glacial Cascade."
+      }
+     ]
+    },
+    {
+     "loc": "The Grelwood",
+     "type": "F",
+     "do": "Chata Areagne: kocioł, flaski, zabij Areagne. Brambleghasta pomiń.",
+     "hint": "4 miejsca w układzie rombu. Rzeka prowadzi do Red Vale, świecące korzenie do Tree of Souls, pomarańczowe grzyby do Grim Tangle. Wejście do Red Vale zwykle w tej samej ćwiartce co arena Brambleghasta.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · Areagne's Hut (zabij rare przy chacie)",
+       "kind": "support",
+       "do": "Wybierz z listy support: Concentrated Area i włóż go w wolne gniazdo pod skillem Glacial Cascade.",
+       "raw": "Concentrated Area → do Glacial Cascade."
+      }
+     ]
+    },
+    {
+     "loc": "The Red Vale",
+     "type": "F",
+     "do": "3 obeliski, trzeci przyzywa Rust Kinga. Portal, Runed Spikes od Renly.",
+     "hint": "Mapa mniej więcej okrągła, obeliski rozrzucone, idź pętlą. Jeden bywa w środku przy krwawej rzece.",
+     "build": [
+      {
+       "lvl": "~8",
+       "t": "Frozen Locus",
+       "d": "Frozen Locus + Ice Bite I + Elemental Armament I: kryształ w paczce, rozbijasz go Glacial Cascade."
+      }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 3 · The Rust King (boss)",
+       "kind": "skill",
+       "do": "Wybierz z listy skill: Frozen Locus.",
+       "raw": "Wytnij Frozen Locus."
+      }
+     ]
+    },
+    {
+     "loc": "The Grelwood (Tree of Souls)",
+     "type": "F",
+     "do": "Wbij Runed Spikes, uwolnij Hooded One. W mieście pogadaj z Uną."
+    },
+    {
+     "loc": "The Grim Tangle",
+     "type": "F",
+     "do": "Idź z Uną przez korzenie. Druida pomiń.",
+     "hint": "Start na jednym końcu, wyjście na drugim. Idź w stronę, w którą mapa się otwiera, albo przeciwnie do wejścia.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · The Rotten Druid (opcjonalny boss)",
+       "kind": "support",
+       "do": "Wybierz z listy support: Ice Bite I i włóż go w wolne gniazdo pod skillem Frozen Locus.",
+       "raw": "Ice Bite I → do Frozen Locus."
+      }
+     ]
+    },
+    {
+     "loc": "Cemetery of the Eternals",
+     "type": "F",
+     "do": "Zbierz 2 klucze z grobowców, zabij Lachlanna. Pierścień zostaw na ziemi (bez cutscenki).",
+     "hint": "Grobowce są przy bocznych ścianach. Często jeden jest przy tej samej ścianie co arena Lachlanna, więc zacznij od niej.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 3 · Lachlann (boss)",
+       "kind": "skill",
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Glacial Cascade do poziomu 3.",
+       "raw": "Podnieś Glacial Cascade do lvl 3."
+      }
+     ]
+    },
+    {
+     "loc": "Tomb of the Consort",
+     "type": "F",
+     "do": "Zabij Asinię, klucz 1.",
+     "hint": "Asinia zwykle przy górnej krawędzi, czasem w środku. Idź korytarzami do środka, potem w górę.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · Haunted Treasure (zabij rare)",
+       "kind": "support",
+       "do": "Wybierz z listy support: Elemental Armament I i włóż go w wolne gniazdo pod skillem Frozen Locus.",
+       "raw": "Elemental Armament I → do Frozen Locus."
+      }
+     ]
+    },
+    {
+     "loc": "Mausoleum of the Praetor",
+     "type": "F",
+     "do": "Zabij Dravena, klucz 2.",
+     "hint": "Wchodzisz przy rogu. Poprowadź linię od wejścia przez środkowy kafel z kołem do drugiego końca: tam zwykle jest Draven. Arena ma charakterystyczną żebrowaną krawędź."
+    },
+    {
+     "loc": "The Hunting Grounds",
+     "type": "F",
+     "do": "Zabij The Crowbell.",
+     "reward": "+2 skill pointy",
+     "hint": "Ważne miejsca są przy rogach, trzymaj się krawędzi. Do Crowbella prowadzą krwawe ślady i wąski przesmyk. Drogowskaz wskazuje Ogham Farmlands.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · Dryadic Ritual (zabij dryady)",
+       "kind": "support",
+       "do": "Wybierz z listy support: Magnified Area I. Na razie go odłóż: włożysz go pod Herald of Ice (Freythorn).",
+       "raw": "Magnified Area I → zachowaj do Herald of Ice (Freythorn)."
+      }
+     ]
+    },
+    {
+     "loc": "Freythorn",
+     "type": "B",
+     "do": "3 rytuały, ostatni przyzywa King in the Mists. W mieście Sapphire Charm od Finna.",
+     "reward": "+30 Spirit",
+     "hint": "Po rytuale szarańcza leci do najbliższego następnego. Arena bossa często naprzeciw wejścia.",
+     "build": [
+      {
+       "lvl": "~11",
+       "t": "Spirit → Herald of Ice",
+       "d": "Herald of Ice + Magnified Area I + Elemental Armament I: zamrożone potwory wybuchają."
+      }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Spirit Gem · The King in the Mists (razem z +30 Spirit)",
+       "kind": "spirit",
+       "do": "Wybierz z listy: Herald of Ice. To skill działający cały czas, zużywa Spirit.",
+       "raw": "Wytnij Herald of Ice."
+      }
+     ]
+    },
+    {
+     "loc": "Ogham Farmlands",
+     "type": "F",
+     "do": "Una's Lute z domu Uny, oddaj jej w mieście.",
+     "reward": "+2 skill pointy",
+     "hint": "Wyjście zawsze na ścianie naprzeciw wejścia. Dom Uny jest za długą chatą i wozem blokującym drogę.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 4 · zasadzka przy Crop Circle",
+       "kind": "skill",
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Glacial Cascade albo Frozen Locus do poziomu 4.",
+       "raw": "Podnieś Glacial Cascade albo Frozen Locus do lvl 4."
+      }
+     ]
+    },
+    {
+     "loc": "Ogham Village",
+     "type": "F",
+     "do": "Renly's Tools. Przed Executionerem portal: runa, broń, socket. Uwolnij Leitis.",
+     "reward": "Salvage Bench",
+     "hint": "Arena Executionera zawsze na północy: trzymaj się prawej ściany od wejścia. Renly's Tools w pokoju przy checkpoincie, zwykle przy północnej ścianie.",
+     "build": [
+      {
+       "lvl": "~13",
+       "t": "Ice Strike",
+       "d": "Ice Strike + Rage I + Elemental Armament I jako główny atak. Na bossy Frost Bomb."
+      }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · The Executioner (boss)",
+       "kind": "support",
+       "do": "Wybierz z listy support: Elemental Armament I (druga kopia) i włóż go w wolne gniazdo pod skillem Herald of Ice.",
+       "raw": "Elemental Armament I (druga kopia) → do Herald of Ice."
+      },
+      {
+       "src": "Uncut Skill Gem lvl 5 · uratowanie Leitis (quest)",
+       "kind": "skill",
+       "do": "Wybierz z listy skill: Ice Strike. (główny atak, bez broni dzięki Hollow Palm)",
+       "raw": "Wytnij Ice Strike (główny atak, bez broni dzięki Hollow Palm)."
+      }
+     ]
+    },
+    {
+     "loc": "The Manor Ramparts",
+     "type": "F",
+     "do": "Support gem z szubienicy.",
+     "hint": "Ścieżka w kształcie U. Gdy mapa otwiera się na południowy zachód, wejście do Manor jest na północy lub północnym wschodzie.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · The Gallows (wisielec)",
+       "kind": "support",
+       "do": "Wybierz z listy support: Rage I (druga kopia) i włóż go w wolne gniazdo pod skillem Ice Strike.",
+       "raw": "Rage I (druga kopia) → do Ice Strike."
+      }
+     ]
+    },
+    {
+     "loc": "Ogham Manor",
+     "type": "F",
+     "do": "Zabij Candlemassa, potem Geonora (Sapphire Charm na zimne promienie). Hooded One, Akt 2.",
+     "reward": "+20 Life",
+     "hint": "Piętro 1: na północny wschód, przez most, Candlemass przy NE lub NW ścianie, schody na SE od niego. Piętra 2-3: idź przeciwnie do wejścia przez most. Count krzyczy, zjedź windą.",
+     "build": [
+      {
+       "lvl": "~15",
+       "t": "Drzewko po Akcie 1",
+       "d": "Hollow Palm Technique, Flow State, Flow Like Water, Concussive Attack, Jewel Socket. Zdejmij broń."
+      }
+     ]
+    }
+   ],
+   "hintNote": "Patch 0.5 przerobił część lokacji Aktu 1, wskazówki mogą się trochę różnić."
+  },
+  {
+   "name": "Akt 2",
+   "lvl": "16-29",
+   "steps": [
+    {
+     "loc": "Vastiri Outskirts",
+     "type": "F",
+     "do": "Gem z Raided Camp, idź za włóczniami do Rathbreakera. Zarka: gem lvl 5.",
+     "hint": "Sprawdź, w którą stronę przechyla się obóz, i trzymaj się tej ściany aż do wąskiego kanionu z areną.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 2 · Devastated Camp (obóz)",
+       "kind": "support",
+       "do": "Wybierz z listy support: Elemental Armament I (trzecia kopia) i włóż go w wolne gniazdo pod skillem Ice Strike.",
+       "raw": "Elemental Armament I (trzecia kopia) → do Ice Strike."
+      }
+     ]
+    },
+    {
+     "loc": "The Ardura Caravan",
+     "type": "M",
+     "do": "Sprzedaj, mapa pustyni, jedź do Mawdun Quarry.",
+     "build": [
+      {
+       "lvl": "~16",
+       "t": "Into the Breach",
+       "d": "Into the Breach (Remnant Potency I, Harmonic Remnants I): zbierasz Remnants Chayuli."
+      }
+     ]
+    },
+    {
+     "loc": "Mawdun Quarry",
+     "type": "F",
+     "do": "Tylko przejście.",
+     "hint": "Kształt S lub Z z góry na dół. Idź przeciwnie do wejścia i za mostami. Ostatni most z checkpointem prowadzi do kopalni."
+    },
+    {
+     "loc": "Mawdun Mine",
+     "type": "F",
+     "do": "Zabij Rudję, uwolnij Risu.",
+     "hint": "Układ rombu: startujesz na dole, boss na górze. Cały czas na północ."
+    },
+    {
+     "loc": "Traitor's Passage",
+     "type": "F",
+     "do": "Za papierami do Balbali, weź Balbala's Barya.",
+     "hint": "Idź za żółtymi papierowymi pieczęciami na ścianach. W połowie skrzyżowanie z filarem: jedna droga do Balbali, druga do Halani Gates.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 6 · Bellchest (skrzynia z dzwonem)",
+       "kind": "skill",
+       "do": "Wybierz z listy skill: Tempest Bell. (bossy) Jeśli już go masz: użyj gemu, żeby podnieść Ice Strike.",
+       "raw": "Wytnij Tempest Bell (bossy). Jeśli już masz: podnieś Ice Strike."
+      }
+     ]
+    },
+    {
+     "loc": "Trial of the Sekhemas",
+     "type": "B",
+     "do": "Przejdź trial z Balbala's Barya.",
+     "reward": "Ascendancy 1",
+     "build": [
+      {
+       "lvl": "~22",
+       "t": "Ascendancy 1",
+       "d": "Acolyte of Chayula: Waking Dream."
+      }
+     ]
+    },
+    {
+     "loc": "The Halani Gates",
+     "type": "F",
+     "do": "Asala przy bramie, walka z Jamanrą, portal przy burzy.",
+     "hint": "Stały, wąski układ. Przeciwnie do wejścia, za mostami. Jamanra bije prądem: miej ponad 50% Lightning Res."
+    },
+    {
+     "loc": "Mastodon Badlands",
+     "type": "F",
+     "do": "Wzdłuż ściany do The Bone Pits.",
+     "hint": "Brak wzoru, trzymaj się ściany. Ściana naprzeciw waypointa częściej szybciej prowadzi do Bone Pits."
+    },
+    {
+     "loc": "The Bone Pits",
+     "type": "F",
+     "do": "Hieny do Sun Clan Relic, Iktab przed Ekbabem, Mastodon Tusks.",
+     "hint": "Boss mniej więcej w linii z wejściem: za łukiem z kości idź do przeciwległej ściany i szukaj przejścia.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 2 · quest A Theft of Ivory (nagroda w karawanie)",
+       "kind": "support",
+       "do": "Wybierz z listy support: Mark of Siphoning. Na razie go odłóż: włożysz go pod Freezing Mark (Akt 2).",
+       "raw": "Mark of Siphoning → zachowaj do Freezing Mark (Akt 2)."
+      }
+     ]
+    },
+    {
+     "loc": "Keth",
+     "type": "F",
+     "do": "Węże do Kabala Clan Relic, zabij Kabalę.",
+     "reward": "+2 skill pointy",
+     "hint": "Kabala w Venom Pit, punkty pojawiania się na rogach kwadratu w środku mapy. Wyjście zwykle w przeciwnym rogu. Biegnij jedną krawędzią, potem drugą."
+    },
+    {
+     "loc": "The Lost City",
+     "type": "F",
+     "do": "Przejście. Spirit Gem z rare sarkofagu, jeśli widzisz.",
+     "hint": "Dwa prostokąty połączone mostem w kształcie V. Za mostem szukaj wyjścia przy dalekiej ścianie drugiego prostokąta, często w rogu (kafel w kształcie skrzydła)."
+    },
+    {
+     "loc": "Buried Shrines",
+     "type": "F",
+     "do": "Zabij Azariana, Essence of Water dla Zarki.",
+     "hint": "Dwa prostokąty i para mostów. Kafel bossa wygląda jak korona, zwykle skierowany na północny wschód.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 2 · quest The City of Seven Waters (nagroda w karawanie)",
+       "kind": "support",
+       "do": "Wybierz z listy support: Potent Exposure i włóż go w wolne gniazdo pod skillem Frost Bomb.",
+       "raw": "Potent Exposure → do Frost Bomb."
+      }
+     ]
+    },
+    {
+     "loc": "Valley of the Titans",
+     "type": "B",
+     "do": "3 pieczęcie, oba relikty na Relic Altar.",
+     "reward": "+1 Charm slot",
+     "hint": "Pieczęcie przy zewnętrznych krawędziach obok checkpointów. Wejście do Grotto zwykle w linii prostej od wejścia (kamera lekko się oddala)."
+    },
+    {
+     "loc": "The Titan Grotto",
+     "type": "F",
+     "do": "Zabij Zalmaratha, Flame Ruby dla Zarki, róg, Deshar.",
+     "hint": "Startujesz na jednym końcu, Zalmarath na drugim. Długie schody na moście do niego są przy dalekiej ścianie."
+    },
+    {
+     "loc": "Deshar",
+     "type": "F",
+     "do": "Final Letter z ciała, oddaj Shambrinowi.",
+     "reward": "+2 skill pointy",
+     "hint": "Dwie części: pusta i z dużymi budynkami. Ciało przy podstawie jednego z budynków. Wyjście na dalekim końcu części z budynkami.",
+     "build": [
+      {
+       "lvl": "~25",
+       "t": "Bossy",
+       "d": "Gemy lvl 8: Freezing Mark (Mark of Siphoning) i Tempest Bell (Magnified Area I, Overabundance I, Execute I). Herald of Ice dostaje Elemental Armament II."
+      }
+     ]
+    },
+    {
+     "loc": "Path of Mourning",
+     "type": "F",
+     "do": "Tylko przejście.",
+     "hint": "Okrągłe budynki i wąskie mosty. Wyjście zwykle po przeciwnej stronie."
+    },
+    {
+     "loc": "Spires of Deshar",
+     "type": "F",
+     "do": "NAJPIERW Sisters of Garukhan, potem Torgul.",
+     "reward": "+10% Lightning Res",
+     "hint": "Torgul w linii prostej naprzeciw wejścia. Kafel Sisters of Garukhan ma kształt litery G."
+    },
+    {
+     "loc": "The Dreadnought",
+     "type": "F",
+     "do": "Wejdź z ok. 28-29 lvl. Zabij Jamanrę.",
+     "hint": "Liniowa karawana. Cały czas przeciwnie do wejścia.",
+     "build": [
+      {
+       "lvl": "~29",
+       "t": "Drzewko po Akcie 2",
+       "d": "Tenfold Attacks, Dizzying Sweep, Thin Ice, Heavy Frost, Killer Instinct."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akt 3",
+   "lvl": "30-45",
+   "steps": [
+    {
+     "loc": "Sandswept Marsh",
+     "type": "F",
+     "do": "Przez bagno do miasta. Rootdredge opcjonalnie (gem lvl 9).",
+     "hint": "Liniowa. Miasto po przeciwnej stronie od wejścia: idź do dalekiej ściany i wzdłuż niej. Rootdredge zwykle w pierwszej 1/3.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 9 · Rootridge (rare przy rytuale)",
+       "kind": "skill",
+       "do": "Wybierz z listy skill: Hand of Chayula. (włożysz do niego Elemental Weakness i Freezing Mark)",
+       "raw": "Wytnij Hand of Chayula (włożysz do niego Elemental Weakness i Freezing Mark)."
+      },
+      {
+       "src": "Lesser Jeweller's Orb · Orok Campfire",
+       "kind": "jew",
+       "do": "Użyj orba na skillu Ice Strike (dostaje 4. gniazdo na support) i włóż tam Embitter.",
+       "raw": "Czwarte gniazdo w Ice Strike → Embitter."
+      }
+     ]
+    },
+    {
+     "loc": "Ziggurat Encampment",
+     "type": "M",
+     "do": "Alva, Oswald, Hooded One."
+    },
+    {
+     "loc": "Jungle Ruins",
+     "type": "F",
+     "do": "Zabij Mighty Silverfista.",
+     "reward": "+2 skill pointy",
+     "hint": "Wejście do Infested Barrens na ścianie naprzeciw. Silverfist zwykle w górnej 1/3. Jad do Venom Crypts nie ma wzoru.",
+     "build": [
+      {
+       "lvl": "~31",
+       "t": "Hand of Chayula",
+       "d": "Hand of Chayula z Elemental Weakness i Freezing Mark (Mark of Siphoning). Shattering Palm (Magnified Area II, Embitter). Embitter też do Ice Strike i Herald of Ice."
+      }
+     ]
+    },
+    {
+     "loc": "The Venom Crypts",
+     "type": "B",
+     "do": "Corpse-snake Venom dla Servi. Wybór na stałe.",
+     "reward": "Stały wybór"
+    },
+    {
+     "loc": "Infested Barrens",
+     "type": "F",
+     "do": "Waypoint, przywołaj Alvę. Hub dla kolejnych lokacji.",
+     "hint": "Wszystkie ważne checkpointy na zewnętrznej krawędzi, biegaj bocznymi ścianami. Azak Bog na końcu długiego mostu, Matlan Waterways obok waypointa."
+    },
+    {
+     "loc": "The Azak Bog",
+     "type": "B",
+     "do": "Zabij Ignagduk, Gembloom Skull.",
+     "reward": "+30 Spirit",
+     "hint": "Podziel mapę na 4 części: Ignagduk zwykle w prawej górnej.",
+     "build": [
+      {
+       "lvl": "~36",
+       "t": "Spirit → Ghost Dance",
+       "d": "Ghost Dance + Cooldown Recovery I + Cannibalism I + Clarity I."
+      }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Spirit Gem · Ignagduk (razem z +30 Spirit)",
+       "kind": "spirit",
+       "do": "Wybierz z listy: Ghost Dance. To skill działający cały czas, zużywa Spirit.",
+       "raw": "Wytnij Ghost Dance."
+      }
+     ]
+    },
+    {
+     "loc": "Chimeral Wetlands",
+     "type": "F",
+     "do": "Zabij Xycluciana, weź Ultimatum.",
+     "hint": "Arena Xycluciana i wejście do Machinarium są zawsze skierowane na zachód (w lewo). Temple of Chaos zawsze na górze mapy."
+    },
+    {
+     "loc": "Temple of Chaos",
+     "type": "B",
+     "do": "Trial z Inscribed Ultimatum.",
+     "reward": "Ascendancy 2",
+     "hint": "Zawsze na górze Chimeral Wetlands, skierowany na północ.",
+     "build": [
+      {
+       "lvl": "~38",
+       "t": "Ascendancy 2",
+       "d": "Acolyte of Chayula: Lucid Dreaming."
+      }
+     ]
+    },
+    {
+     "loc": "Jiquani's Machinarium",
+     "type": "F",
+     "do": "Small Soul Cores. Zabij Blackjawa.",
+     "reward": "+10% Fire Res",
+     "hint": "Pierwszy Small Soul Core w lewym lub prawym pokoju bocznym. Do Sanctum: linia prosta od początku drugiej części. Blackjaw daleko po lewej lub prawej."
+    },
+    {
+     "loc": "Jiquani's Sanctum",
+     "type": "F",
+     "do": "2 Medium Soul Cores, zabij Zicoatla. Large Soul Core na ołtarz w Barrens.",
+     "hint": "Dwie lustrzane połowy, każda z generatorem z tyłu. Nie respawnuj się z Soul Core w ekwipunku, bo go stracisz."
+    },
+    {
+     "loc": "The Matlan Waterways",
+     "type": "F",
+     "do": "Przełączniki kanałów i duża dźwignia. Wróć do Alvy."
+    },
+    {
+     "loc": "The Drowned City",
+     "type": "F",
+     "do": "Unikaj kul, idź do Apex of Filth.",
+     "hint": "Dwa duże bloki połączone małą zasadzką. Za zasadzką wejście do Apex po lewej lub prawej. Molten Vault w dalekim dolnym rogu pierwszego bloku albo z prawej w drugim."
+    },
+    {
+     "loc": "The Molten Vault",
+     "type": "O",
+     "do": "Mektul w 4 minuty, Reforging Bench. Można pominąć."
+    },
+    {
+     "loc": "Apex of Filth",
+     "type": "F",
+     "do": "Zabij Queen of Filth, Temple Door Idol.",
+     "hint": "Od wejścia do środkowej platformy z Lore Book, dalej w jego kierunku pod łukiem do checkpointu. Boss przy górnej ścianie, daleko z lewej lub prawej."
+    },
+    {
+     "loc": "Temple of Kopec",
+     "type": "F",
+     "do": "Na szczyt, zabij Ketzuli.",
+     "hint": "Trójkąt, wejście na wyższe piętro w jednym z rogów. Na 2. piętrze: gdy przejdziesz przez szczelinę, boss jest w tamtą stronę."
+    },
+    {
+     "loc": "Utzaal",
+     "type": "F",
+     "do": "Zabij Napuatzi. Sacrificial Heart z Vaal Goliatha.",
+     "hint": "To samo miejsce co Drowned City, w przeszłości. Do Napuatzi prowadzą płaskie kamienne bloki. Wejście do Aggorat zaraz za checkpointem.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 10 · quest Treasures of Utzaal",
+       "kind": "skill",
+       "do": "Wybierz z listy skill: Shattering Palm.",
+       "raw": "Wytnij Shattering Palm."
+      }
+     ]
+    },
+    {
+     "loc": "Aggorat",
+     "type": "F",
+     "do": "Serce na ołtarz, sztylet.",
+     "reward": "+2 skill pointy",
+     "hint": "Idź w górę na platformę kultu (słychać śpiewy), wzdłuż niej do łuku z checkpointem. Jedna strona to ślepy zaułek.",
+     "build": [
+      {
+       "lvl": "~44",
+       "t": "Drzewko po Akcie 3",
+       "d": "Step Like Mist, Mindful Awareness, Remnant Attraction, Jewel Socket."
+      }
+     ]
+    },
+    {
+     "loc": "The Black Chambers",
+     "type": "F",
+     "do": "Zabij Doryaniego. Akt 4.",
+     "hint": "Trzy części oddzielone mostami. Doryani naprzeciw wejścia, trzymaj się środka."
+    }
+   ]
+  },
+  {
+   "name": "Akt 4",
+   "lvl": "45-53",
+   "steps": [
+    {
+     "loc": "Kingsmarch",
+     "type": "M",
+     "do": "Boat Charter od Roga. Wyspy w dowolnej kolejności."
+    },
+    {
+     "loc": "Isle of Kin",
+     "type": "F",
+     "do": "Przejście. Blind Beast pomiń.",
+     "hint": "Zejdź z doku i idź w przeciwną stronę. Wejście do Volcanic Warrens na ścianie najdalszej od startu.",
+     "gems": [
+      {
+       "src": "Lesser Jeweller's Orb · interakcja przy zewnętrznym murze",
+       "kind": "jew",
+       "do": "Użyj orba na skillu Shattering Palm (dostaje 4. gniazdo na support) i włóż tam Ancestral Call I.",
+       "raw": "Czwarte gniazdo w Shattering Palm → Ancestral Call I."
+      }
+     ]
+    },
+    {
+     "loc": "Volcanic Warrens",
+     "type": "F",
+     "do": "Zabij Krutoga, odblokuj Eye of Hinekora.",
+     "hint": "Boss po przeciwnej stronie od wejścia. Łatwo się zgubić."
+    },
+    {
+     "loc": "Eye of Hinekora",
+     "type": "B",
+     "do": "Silent Hall.",
+     "reward": "+5% Mana",
+     "hint": "Wąski korytarz, trudno się zgubić. Za 3 pokojami rozgałęzienie: Silent Hall albo Halls of the Dead."
+    },
+    {
+     "loc": "Halls of the Dead",
+     "type": "F",
+     "do": "3 testy po tatuaże, zabij Yamę.",
+     "reward": "+2 skill pointy",
+     "hint": "Pionowy prostokąt, 3 totemy w rogach. Wejdź przy lewej ścianie i idź nią dookoła, Yama dalej na obwodzie.",
+     "build": [
+      {
+       "lvl": "~48",
+       "t": "Supporty Aktu 4",
+       "d": "Ice Strike: Rage II. Tempest Bell: Overabundance II + Mana Leech. Shattering Palm + Ancestral Call I. Frost Bomb + Long Fuse I. Mark of Siphoning II, Cooldown Recovery II, Clarity II."
+      }
+     ]
+    },
+    {
+     "loc": "Trial of the Ancestors",
+     "type": "O",
+     "do": "Opcjonalny trial."
+    },
+    {
+     "loc": "Kedge Bay",
+     "type": "F",
+     "do": "Przejście do Journey's End.",
+     "hint": "Idź ścieżką na drugą stronę, boki opcjonalne."
+    },
+    {
+     "loc": "Journey's End",
+     "type": "F",
+     "do": "Zabij Hartlina i Omniphobię.",
+     "reward": "+2 skill pointy",
+     "hint": "Cel po stronie najdalszej od wejścia. Długo, ale mapa sama prowadzi."
+    },
+    {
+     "loc": "Whakapanu Island",
+     "type": "B",
+     "do": "Zabij rekina, Shark Fin dla Kaimany w Ngakanu.",
+     "reward": "Stały wybór",
+     "hint": "Skomplikowane wyjście, zależy od kilku wskazówek w layoucie. Traktuj jako miejsce do nadrobienia expa."
+    },
+    {
+     "loc": "Singing Caverns",
+     "type": "F",
+     "do": "Zabij Diamorę.",
+     "hint": "Kształt rombu, boss po przeciwnej stronie. Małż zwykle naprzeciw Egg Cave."
+    },
+    {
+     "loc": "Abandoned Prison",
+     "type": "B",
+     "do": "Goddess of Justice: bonus do flasek.",
+     "reward": "Flaski"
+    },
+    {
+     "loc": "Solitary Confinement",
+     "type": "F",
+     "do": "Prisoner: balista na regenerację.",
+     "hint": "Trzymaj się ściany, w którą biją fale."
+    },
+    {
+     "loc": "Shrike Island",
+     "type": "F",
+     "do": "Zabij Scourge of the Skies.",
+     "hint": "Bardzo liniowa, boss na końcu długiej drogi."
+    },
+    {
+     "loc": "Arastas",
+     "type": "F",
+     "do": "Zabij Torviana.",
+     "hint": "Od miasta grzbietem wybrzeża do Downtown. Torvian w dół główną ścieżką. Dzwony: jeden przy górnej ścianie za miastem, drugi naprzeciw przez grzbiet."
+    },
+    {
+     "loc": "The Excavation",
+     "type": "F",
+     "do": "Zabij Benedictusa.",
+     "hint": "Dwa bloki połączone małym placem z checkpointem. Przejdź pierwszy blok i plac, potem sprawdź dalekie krawędzie drugiego."
+    },
+    {
+     "loc": "Ngakanu",
+     "type": "F",
+     "do": "Shark Fin dla Kaimany.",
+     "hint": "Po łodzi przez duży budynek i drzwi w płocie. Trzymaj się zewnętrznej krawędzi na północ do Heart of the Tribe."
+    },
+    {
+     "loc": "Heart of the Tribe",
+     "type": "F",
+     "do": "Zabij Tavakaia. Koniec aktu.",
+     "hint": "Ogólnie na północ. Gdy widzisz checkpoint, idź w przeciwną stronę.",
+     "build": [
+      {
+       "lvl": "~53",
+       "t": "Przed respecem",
+       "d": "Zbierz złoto i oswojone bestie: zaraz zmieniasz build na towarzyszy."
+      }
+     ]
+    },
+    {
+     "loc": "Plunder's Point",
+     "type": "P",
+     "do": "Expedition za mapy, pomiń."
+    }
+   ]
+  },
+  {
+   "name": "Curse of Holten",
+   "lvl": "54-65",
+   "steps": [
+    {
+     "loc": "The Refuge",
+     "type": "M",
+     "do": "Interludia w dowolnej kolejności.",
+     "build": [
+      {
+       "lvl": "~54",
+       "t": "Respec na Infernal Legion",
+       "d": "Zakładka Drzewko → etap Infernal Legion. Companion: Plague Harvester (Infernal Legion II, Feeding Frenzy II, Hulking Minions), Companion: Diretusk Boar (Loyalty, Stormfire, Overcharge). Shrine Sceptre z Purity of Fire, tarcza z Parry. Frost Bomb: Overabundance II, Spell Echo, Long Fuse II."
+      }
+     ]
+    },
+    {
+     "loc": "Scorched Farmlands",
+     "type": "F",
+     "do": "Zabij Isolde i Heldrę."
+    },
+    {
+     "loc": "Stones of Serle",
+     "type": "F",
+     "do": "6 megalithów, Siora. W ciemności biegnij do świecącego kamienia.",
+     "hint": "6 megalithów na krawędzi mapy, Siora w kamiennym kręgu w środku."
+    },
+    {
+     "loc": "The Blackwood",
+     "type": "F",
+     "do": "Znajdź wejście do Holten."
+    },
+    {
+     "loc": "Holten",
+     "type": "F",
+     "do": "Wejścia do Wolvenhold i Estate. Sigberta i Godwina pomiń."
+    },
+    {
+     "loc": "Wolvenhold",
+     "type": "B",
+     "do": "Zabij Oswina, Warden's Ledger.",
+     "reward": "+2 skill pointy"
+    },
+    {
+     "loc": "Holten Estate",
+     "type": "F",
+     "do": "Zabij Wulfrica i Elswyth."
+    }
+   ]
+  },
+  {
+   "name": "Stolen Barya",
+   "lvl": "54-65",
+   "steps": [
+    {
+     "loc": "The Khari Bazaar",
+     "type": "M",
+     "do": "Hooded One i Asala."
+    },
+    {
+     "loc": "The Khari Crossing",
+     "type": "F",
+     "do": "Zabij Akthi i Anundra, zgłoś się do Risu. Zbierz waypointy.",
+     "reward": "+2 skill pointy",
+     "hint": "Arena bossów jest otwarta, z checkpointem obok. Wejścia z bazaru są ze wszystkich 4 stron."
+    },
+    {
+     "loc": "Skullmaw Stairway",
+     "type": "B",
+     "do": "Przy Molten Shrine. Molten One's Gift.",
+     "reward": "+5% Life",
+     "hint": "Wejście w zewnętrznej ścianie Khari Crossing, na północ od bazaru."
+    },
+    {
+     "loc": "Pools of Khatal",
+     "type": "F",
+     "do": "Tylko przejście."
+    },
+    {
+     "loc": "Sel Khari Sanctuary",
+     "type": "F",
+     "do": "Zabij Elzarah."
+    },
+    {
+     "loc": "The Galai Gates",
+     "type": "F",
+     "do": "Zabij Vornasa."
+    },
+    {
+     "loc": "Qimah",
+     "type": "B",
+     "do": "Orbala's Pillar: wybierz boon. Jado.",
+     "reward": "Boon",
+     "hint": "Jeden z filarów jest schowany w niszy przy krawędzi mapy."
+    },
+    {
+     "loc": "Qimah Reservoir",
+     "type": "F",
+     "do": "Zabij Azmadiego, Grand Barya."
+    }
+   ]
+  },
+  {
+   "name": "Doryani's Contingency",
+   "lvl": "54-65",
+   "steps": [
+    {
+     "loc": "The Glade",
+     "type": "M",
+     "do": "Pogadaj z NPC."
+    },
+    {
+     "loc": "Ashen Forest",
+     "type": "F",
+     "do": "Wejście do Kriar Village."
+    },
+    {
+     "loc": "Kriar Village",
+     "type": "F",
+     "do": "Zabij Lytharę szybko, Gemcrust Skull.",
+     "reward": "+40 Spirit"
+    },
+    {
+     "loc": "Glacial Tarn",
+     "type": "F",
+     "do": "Zabij Rakkara."
+    },
+    {
+     "loc": "Howling Caves",
+     "type": "B",
+     "do": "Zabij Yeti, Icy Tusks dla Hildy.",
+     "reward": "+2 skill pointy"
+    },
+    {
+     "loc": "Kriar Peaks",
+     "type": "F",
+     "do": "Darmowy unique od Madoxa.",
+     "hint": "Wejdź na szczyt, platforma w dół prowadzi do Etched Ravine."
+    },
+    {
+     "loc": "Etched Ravine",
+     "type": "F",
+     "do": "Zabij Stormgore."
+    },
+    {
+     "loc": "The Cuachic Vault",
+     "type": "F",
+     "do": "Zabij Zelinę i Zolina."
+    },
+    {
+     "loc": "Kingsmarch",
+     "type": "F",
+     "do": "Po 3 interludiach: Hooded One, Oriath, endgame.",
+     "reward": "+2 skill pointy",
+     "build": [
+      {
+       "lvl": "~65",
+       "t": "Koniec kampanii",
+       "d": "Ascendancy 3: Chayula's Gift. Plague Harvester dostaje Searing Flame II. Dalej Early Mapping: Blasphemy z Elemental Weakness, Withering Presence, Spearfield na Saitha's Spear."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "gemRules": [
+  {
+   "t": "Uncut Skill Gem",
+   "d": "Gem lvl X: albo wycinasz nowy skill (tier do X), albo podnosisz istniejący skill do lvl X. Tiery skilli: 1, 3, 5, 7, 9, 11, 13."
+  },
+  {
+   "t": "Kiedy podnosić",
+   "d": "Najpierw główny skill do czyszczenia, potem skill na bossa, potem herald. Nie podnoś skilla, który i tak wymienisz."
+  },
+  {
+   "t": "Odkładaj wysokie gemy",
+   "d": "Gem wyższego poziomu nie musi iść od razu. Zostaw go na skill, który dopiero dojdzie (tu: lvl 7 na Freezing Mark, lvl 9 na Ice Shot)."
+  },
+  {
+   "t": "Support gemy",
+   "d": "Nie mają leveli. Wyższy tier to osobny, mocniejszy gem (np. Elemental Armament I i II). Uncut Support tier N daje dostęp do supportów do N."
+  },
+  {
+   "t": "Kiedy dodawać supporty",
+   "d": "Od razu, gdy masz uncut. Pusty slot to stracone obrażenia. Kolejność: główny skill, skill na bossa, herald."
+  },
+  {
+   "t": "Sloty",
+   "d": "Każdy skill ma 2 sloty. Lesser / Greater / Perfect Jeweller's Orb ustawia 3 / 4 / 5. Dawaj na główne skille."
+  },
+  {
+   "t": "Atrybuty",
+   "d": "Każdy support dodaje +5 do wymagań atrybutu skilla w swoim kolorze. Brakuje Dex/Int? Weź atrybuty w drzewku albo support innego koloru."
+  },
+  {
+   "t": "Duplikaty",
+   "d": "Ten sam support możesz dać na kilka skilli naraz."
+  },
+  {
+   "t": "Spirit gemy",
+   "d": "Też się levelują (Uncut Spirit Gem). Supporty na nich mogą zwiększać rezerwację Spirit."
+  },
+  {
+   "t": "Kalguuran skille",
+   "d": "Grim Pillars i inne Kalguuran skille nie są z uncut gemów: craftujesz je z Remnants po queście Farrowa w Akcie 4, z trzech run."
+  }
+ ],
+ "gems": [
+  {
+   "name": "Akt 1",
+   "groups": [
+    {
+     "t": "Setup z PoB (poziom gemu, supporty)",
+     "items": [
+      {
+       "lvl": "5",
+       "t": "Frozen Locus",
+       "d": "Ice Bite I, Elemental Armament I"
+      },
+      {
+       "lvl": "5",
+       "t": "Glacial Cascade",
+       "d": "Rage I, Concentrated Area"
+      },
+      {
+       "lvl": "5",
+       "t": "Ice Strike",
+       "d": "Rage I, Elemental Armament I"
+      },
+      {
+       "lvl": "5",
+       "t": "Herald of Ice",
+       "d": "Magnified Area I, Elemental Armament I"
+      }
+     ]
+    },
+    {
+     "t": "Bez supportów",
+     "items": [
+      {
+       "lvl": "",
+       "t": "Frost Bomb",
+       "d": "sam gem"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akt 2",
+   "groups": [
+    {
+     "t": "Setup z PoB (poziom gemu, supporty)",
+     "items": [
+      {
+       "lvl": "9",
+       "t": "Into the Breach",
+       "d": "Remnant Potency I, Harmonic Remnants I"
+      },
+      {
+       "lvl": "8",
+       "t": "Ice Strike",
+       "d": "Rage I, Elemental Armament I"
+      },
+      {
+       "lvl": "8",
+       "t": "Herald of Ice",
+       "d": "Magnified Area I, Elemental Armament II"
+      },
+      {
+       "lvl": "8",
+       "t": "Freezing Mark",
+       "d": "Mark of Siphoning"
+      },
+      {
+       "lvl": "8",
+       "t": "Frozen Locus",
+       "d": "Ice Bite I"
+      },
+      {
+       "lvl": "8",
+       "t": "Frost Bomb",
+       "d": "Potent Exposure"
+      },
+      {
+       "lvl": "8",
+       "t": "Tempest Bell",
+       "d": "Magnified Area I, Overabundance I, Execute I"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akt 3",
+   "groups": [
+    {
+     "t": "Setup z PoB (poziom gemu, supporty)",
+     "items": [
+      {
+       "lvl": "11",
+       "t": "Into the Breach",
+       "d": "Remnant Potency II, Harmonic Remnants II"
+      },
+      {
+       "lvl": "11",
+       "t": "Ice Strike",
+       "d": "Rage I, Elemental Armament II, Embitter"
+      },
+      {
+       "lvl": "11",
+       "t": "Herald of Ice",
+       "d": "Magnified Area II, Elemental Armament II, Embitter"
+      },
+      {
+       "lvl": "11",
+       "t": "Tempest Bell",
+       "d": "Magnified Area II, Overabundance I, Execute I"
+      },
+      {
+       "lvl": "11",
+       "t": "Hand of Chayula",
+       "d": "w nim: Elemental Weakness, Freezing Mark, Mark of Siphoning"
+      },
+      {
+       "lvl": "11",
+       "t": "Shattering Palm",
+       "d": "Magnified Area II, Embitter"
+      },
+      {
+       "lvl": "11",
+       "t": "Ghost Dance",
+       "d": "Cooldown Recovery I, Cannibalism I, Clarity I"
+      },
+      {
+       "lvl": "11",
+       "t": "Frost Bomb",
+       "d": "Potent Exposure"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akt 4",
+   "groups": [
+    {
+     "t": "Setup z PoB (poziom gemu, supporty)",
+     "items": [
+      {
+       "lvl": "13",
+       "t": "Into the Breach",
+       "d": "Remnant Potency III, Harmonic Remnants II"
+      },
+      {
+       "lvl": "14",
+       "t": "Ice Strike",
+       "d": "Rage II, Elemental Armament II, Embitter"
+      },
+      {
+       "lvl": "14",
+       "t": "Herald of Ice",
+       "d": "Magnified Area II, Elemental Armament II, Embitter"
+      },
+      {
+       "lvl": "14",
+       "t": "Tempest Bell",
+       "d": "Magnified Area II, Overabundance II, Mana Leech"
+      },
+      {
+       "lvl": "14",
+       "t": "Hand of Chayula",
+       "d": "w nim: Elemental Weakness, Freezing Mark, Mark of Siphoning II"
+      },
+      {
+       "lvl": "14",
+       "t": "Shattering Palm",
+       "d": "Magnified Area II, Embitter, Ancestral Call I"
+      },
+      {
+       "lvl": "14",
+       "t": "Ghost Dance",
+       "d": "Cooldown Recovery II, Cannibalism I, Clarity II"
+      },
+      {
+       "lvl": "14",
+       "t": "Frost Bomb",
+       "d": "Potent Exposure, Long Fuse I"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Infernal Legion",
+   "groups": [
+    {
+     "t": "Setup z PoB (poziom gemu, supporty)",
+     "items": [
+      {
+       "lvl": "13",
+       "t": "Companion: Plague Harvester",
+       "d": "Infernal Legion II, Feeding Frenzy II, Hulking Minions"
+      },
+      {
+       "lvl": "13",
+       "t": "Companion: Diretusk Boar",
+       "d": "Loyalty, Stormfire, Overcharge"
+      },
+      {
+       "lvl": "14",
+       "t": "Into the Breach",
+       "d": "Remnant Potency III, Selfless Remnants, Harmonic Remnants II"
+      },
+      {
+       "lvl": "13",
+       "t": "Ghost Dance",
+       "d": "Cooldown Recovery II"
+      },
+      {
+       "lvl": "13",
+       "t": "Elemental Weakness",
+       "d": "Heightened Curse, Prolonged Duration II, Spell Cascade"
+      },
+      {
+       "lvl": "13",
+       "t": "Frost Bomb",
+       "d": "Overabundance II, Spell Echo, Long Fuse II"
+      },
+      {
+       "lvl": "14",
+       "t": "Purity of Fire",
+       "d": "Upwelling II, Vitality II, Clarity II (z broni)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Koniec kampanii",
+   "groups": [
+    {
+     "t": "Setup z PoB (poziom gemu, supporty)",
+     "items": [
+      {
+       "lvl": "16",
+       "t": "Companion: Plague Harvester",
+       "d": "Infernal Legion II, Feeding Frenzy II, Searing Flame II"
+      },
+      {
+       "lvl": "16",
+       "t": "Companion: Diretusk Boar",
+       "d": "Loyalty, Stormfire, Overcharge"
+      },
+      {
+       "lvl": "16",
+       "t": "Into the Breach",
+       "d": "Remnant Potency III, Harmonic Remnants II, Selfless Remnants"
+      },
+      {
+       "lvl": "16",
+       "t": "Ghost Dance",
+       "d": "Cooldown Recovery II"
+      },
+      {
+       "lvl": "16",
+       "t": "Elemental Weakness",
+       "d": "Heightened Curse, Prolonged Duration II, Spell Cascade"
+      },
+      {
+       "lvl": "16",
+       "t": "Frost Bomb",
+       "d": "Overabundance II, Spell Echo, Long Fuse II"
+      },
+      {
+       "lvl": "16",
+       "t": "Purity of Fire",
+       "d": "Upwelling II, Vitality II, Clarity II (z broni)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Early Mapping",
+   "groups": [
+    {
+     "t": "Setup z PoB (poziom gemu, supporty)",
+     "items": [
+      {
+       "lvl": "18",
+       "t": "Companion: Plague Harvester",
+       "d": "Infernal Legion II, Feeding Frenzy II, Searing Flame II, Magnified Area II"
+      },
+      {
+       "lvl": "18",
+       "t": "Companion: Diretusk Boar",
+       "d": "Loyalty, Stormfire, Overcharge, Blind II"
+      },
+      {
+       "lvl": "19",
+       "t": "Into the Breach",
+       "d": "Remnant Potency III, Harmonic Remnants II, Selfless Remnants"
+      },
+      {
+       "lvl": "18",
+       "t": "Ghost Dance",
+       "d": "Cooldown Recovery II"
+      },
+      {
+       "lvl": "18",
+       "t": "Blasphemy",
+       "d": "Elemental Weakness, Ritualistic Curse, Magnified Area II"
+      },
+      {
+       "lvl": "18",
+       "t": "Frost Bomb",
+       "d": "Overabundance II, Spell Echo, Long Fuse II"
+      },
+      {
+       "lvl": "18",
+       "t": "Withering Presence",
+       "d": "Prolonged Duration II"
+      },
+      {
+       "lvl": "18",
+       "t": "Spearfield",
+       "d": "Bleed III, Rearm II, Magnified Area II"
+      },
+      {
+       "lvl": "19",
+       "t": "Purity of Fire",
+       "d": "Upwelling II, Vitality II, Clarity II (z broni)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Red Maps",
+   "groups": [
+    {
+     "t": "Setup z PoB (poziom gemu, supporty)",
+     "items": [
+      {
+       "lvl": "19",
+       "t": "Companion: Plague Harvester",
+       "d": "Infernal Legion II, Feeding Frenzy II, Scouring Flame, Magnified Area II, Hulking Minions"
+      },
+      {
+       "lvl": "19",
+       "t": "Companion: Diretusk Boar",
+       "d": "Loyalty, Stormfire, Overcharge, Blind II, Meat Shield II"
+      },
+      {
+       "lvl": "20",
+       "t": "Into the Breach",
+       "d": "Remnant Potency III, Harmonic Remnants II, Selfless Remnants"
+      },
+      {
+       "lvl": "19",
+       "t": "Ghost Dance",
+       "d": "Cooldown Recovery II"
+      },
+      {
+       "lvl": "18",
+       "t": "Blasphemy",
+       "d": "Elemental Weakness, Ritualistic Curse, Magnified Area II, Fire Mastery"
+      },
+      {
+       "lvl": "18",
+       "t": "Frost Bomb",
+       "d": "Overabundance II, Spell Echo, Potent Exposure, Long Fuse II"
+      },
+      {
+       "lvl": "18",
+       "t": "Convalescence",
+       "d": "Cooldown Recovery II, Second Wind III, Prolonged Duration II"
+      },
+      {
+       "lvl": "18",
+       "t": "Spearfield",
+       "d": "Bleed III, Rearm II, Magnified Area II, Rapid Attacks III"
+      },
+      {
+       "lvl": "16",
+       "t": "Purity of Fire",
+       "d": "Upwelling II, Vitality II, Clarity II, Cannibalism II (z broni)"
+      }
+     ]
+    },
+    {
+     "t": "Bez supportów",
+     "items": [
+      {
+       "lvl": "",
+       "t": "Tame Beast",
+       "d": "sam gem"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Endgame: osy",
+   "groups": [
+    {
+     "t": "Setup z PoB (poziom gemu, supporty)",
+     "items": [
+      {
+       "lvl": "20",
+       "t": "Companion: Plague Harvester",
+       "d": "Catha's Brilliance, Feeding Frenzy II, Vorana's Siege, Scouring Flame, Minion Mastery"
+      },
+      {
+       "lvl": "20",
+       "t": "Companion: Gargantuan Wasp",
+       "d": "Infernal Legion II, Feeding Frenzy II, Magnified Area II, Scouring Flame, Xoph's Pyre"
+      },
+      {
+       "lvl": "19",
+       "t": "Skeletal Cleric",
+       "d": "Brutus' Brain, Rapid Casting II, Minion Mastery, Magnified Area II"
+      },
+      {
+       "lvl": "20",
+       "t": "Into the Breach",
+       "d": "Remnant Potency III, Harmonic Remnants II, Selfless Remnants, Khatal's Rejuvenation"
+      },
+      {
+       "lvl": "20",
+       "t": "Ghost Dance",
+       "d": "Cooldown Recovery II"
+      },
+      {
+       "lvl": "19",
+       "t": "Blasphemy",
+       "d": "Elemental Weakness, Ritualistic Curse, Magnified Area II, Fire Mastery, Hex Bloom"
+      },
+      {
+       "lvl": "19",
+       "t": "Convalescence",
+       "d": "Cooldown Recovery II, Second Wind III, Prolonged Duration II, Rapid Casting II"
+      },
+      {
+       "lvl": "20",
+       "t": "Sniper's Mark",
+       "d": "Charged Mark, Stormfire, Overcharge, Prolonged Duration II, Magnified Area II"
+      },
+      {
+       "lvl": "19",
+       "t": "Frost Bomb",
+       "d": "Overabundance II, Spell Echo, Potent Exposure, Long Fuse II, Prolonged Duration II"
+      },
+      {
+       "lvl": "20",
+       "t": "Spearfield",
+       "d": "Bleed III, Rearm II, Inexorable Critical II, Pinpoint Critical, Rapid Attacks III"
+      },
+      {
+       "lvl": "19",
+       "t": "Purity of Fire",
+       "d": "Upwelling II, Cool Headed, Strong Hearted, Warm Blooded, Fire Mastery (z broni)"
+      }
+     ]
+    },
+    {
+     "t": "Bez supportów",
+     "items": [
+      {
+       "lvl": "",
+       "t": "Tame Beast",
+       "d": "sam gem"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Endgame: żółw",
+   "groups": [
+    {
+     "t": "Setup z PoB (poziom gemu, supporty)",
+     "items": [
+      {
+       "lvl": "20",
+       "t": "Companion: Elephant Tortoise",
+       "d": "Catha's Brilliance, Feeding Frenzy II, Vorana's Siege, Scouring Flame, Xoph's Pyre"
+      },
+      {
+       "lvl": "20",
+       "t": "Companion: Diretusk Boar",
+       "d": "Romira's Requital, Stormfire, Overcharge, Meat Shield II, Elemental Army"
+      },
+      {
+       "lvl": "20",
+       "t": "Into the Breach",
+       "d": "Remnant Potency III, Harmonic Remnants II, Selfless Remnants, Khatal's Rejuvenation"
+      },
+      {
+       "lvl": "20",
+       "t": "Ghost Dance",
+       "d": "Cooldown Recovery II"
+      },
+      {
+       "lvl": "19",
+       "t": "Blasphemy",
+       "d": "Elemental Weakness, Ritualistic Curse, Magnified Area II, Fire Mastery, Hex Bloom"
+      },
+      {
+       "lvl": "18",
+       "t": "Frost Bomb",
+       "d": "Overabundance II, Spell Echo, Potent Exposure, Long Fuse II, Prolonged Duration II"
+      },
+      {
+       "lvl": "18",
+       "t": "Convalescence",
+       "d": "Cooldown Recovery II, Second Wind III, Prolonged Duration II, Rapid Casting II"
+      },
+      {
+       "lvl": "19",
+       "t": "Spearfield",
+       "d": "Bleed III, Rearm II, Magnified Area II, Rapid Attacks III, Prolonged Duration II"
+      },
+      {
+       "lvl": "16",
+       "t": "Purity of Fire",
+       "d": "Upwelling II, Cool Headed, Strong Hearted, Warm Blooded, Fire Mastery (z broni)"
+      }
+     ]
+    },
+    {
+     "t": "Bez supportów",
+     "items": [
+      {
+       "lvl": "",
+       "t": "Tame Beast",
+       "d": "sam gem"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Aspiracyjny: osy",
+   "groups": [
+    {
+     "t": "Setup z PoB (poziom gemu, supporty)",
+     "items": [
+      {
+       "lvl": "20",
+       "t": "Companion: Plague Harvester",
+       "d": "Catha's Brilliance, Feeding Frenzy II, Vorana's Siege, Scouring Flame, Minion Mastery"
+      },
+      {
+       "lvl": "20",
+       "t": "Companion: Gargantuan Wasp",
+       "d": "Infernal Legion II, Feeding Frenzy II, Magnified Area II, Scouring Flame, Xoph's Pyre"
+      },
+      {
+       "lvl": "19",
+       "t": "Skeletal Cleric",
+       "d": "Brutus' Brain, Rapid Casting II, Minion Mastery, Magnified Area II"
+      },
+      {
+       "lvl": "20",
+       "t": "Into the Breach",
+       "d": "Remnant Potency III, Harmonic Remnants II, Selfless Remnants, Khatal's Rejuvenation"
+      },
+      {
+       "lvl": "20",
+       "t": "Ghost Dance",
+       "d": "Cooldown Recovery II, Uhtred's Omen"
+      },
+      {
+       "lvl": "19",
+       "t": "Blasphemy",
+       "d": "Elemental Weakness, Ritualistic Curse, Magnified Area II, Dialla's Desire, Hex Bloom"
+      },
+      {
+       "lvl": "20",
+       "t": "Sniper's Mark",
+       "d": "Charged Mark, Stormfire, Overcharge, Prolonged Duration II, Magnified Area II"
+      },
+      {
+       "lvl": "19",
+       "t": "Frost Bomb",
+       "d": "Overabundance II, Spell Echo, Prolonged Duration II, Potent Exposure, Long Fuse II"
+      },
+      {
+       "lvl": "20",
+       "t": "Spearfield",
+       "d": "Bleed III, Rearm II, Inexorable Critical II, Pinpoint Critical, Rapid Attacks III"
+      },
+      {
+       "lvl": "18",
+       "t": "Purity of Fire",
+       "d": "Her Declaration, Seraph's Heart, Upwelling II, Strong Hearted, Cool Headed (z broni)"
+      }
+     ]
+    },
+    {
+     "t": "Bez supportów",
+     "items": [
+      {
+       "lvl": "",
+       "t": "Tame Beast",
+       "d": "sam gem"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Aspiracyjny: żółw",
+   "groups": [
+    {
+     "t": "Setup z PoB (poziom gemu, supporty)",
+     "items": [
+      {
+       "lvl": "20",
+       "t": "Companion: Elephant Tortoise",
+       "d": "Catha's Brilliance, Feeding Frenzy II, Vorana's Siege, Scouring Flame"
+      },
+      {
+       "lvl": "20",
+       "t": "Companion: Diretusk Boar",
+       "d": "Romira's Requital, Stormfire, Overcharge, Meat Shield II, Elemental Army"
+      },
+      {
+       "lvl": "20",
+       "t": "Into the Breach",
+       "d": "Remnant Potency III, Harmonic Remnants II, Selfless Remnants, Khatal's Rejuvenation"
+      },
+      {
+       "lvl": "20",
+       "t": "Ghost Dance",
+       "d": "Cooldown Recovery II, Uhtred's Omen"
+      },
+      {
+       "lvl": "19",
+       "t": "Blasphemy",
+       "d": "Elemental Weakness, Ritualistic Curse, Magnified Area II, Dialla's Desire, Hex Bloom"
+      },
+      {
+       "lvl": "19",
+       "t": "Frost Bomb",
+       "d": "Overabundance II, Spell Echo, Prolonged Duration II, Potent Exposure, Long Fuse II"
+      },
+      {
+       "lvl": "20",
+       "t": "Spearfield",
+       "d": "Bleed III, Magnified Area II, Rearm II, Rapid Attacks III, Prolonged Duration II"
+      },
+      {
+       "lvl": "18",
+       "t": "Purity of Fire",
+       "d": "Her Declaration, Seraph's Heart, Upwelling II, Strong Hearted, Cool Headed (z broni)"
+      }
+     ]
+    },
+    {
+     "t": "Bez supportów",
+     "items": [
+      {
+       "lvl": "",
+       "t": "Tame Beast",
+       "d": "sam gem"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "regex": {
+  "r": "\\d+% i.+mov|(lee|ion) skills$|ds.*att|alli|spiri",
+  "parts": [
+   [
+    "\\d+% i.+mov",
+    "Movement Speed (buty)"
+   ],
+   [
+    "(lee|ion) skills$",
+    "+# to Level of all Melee Skills (Akty 1-4) / Minion Skills (od Interludiów)"
+   ],
+   [
+    "ds.*att",
+    "Adds # to # Damage to Attacks (pierścienie, rękawice)"
+   ],
+   [
+    "alli",
+    "Allies in your Presence deal increased Damage (sceptre)"
+   ],
+   [
+    "spiri",
+    "Spirit, też każdy sceptre"
+   ]
+  ],
+  "note": "Ułożony pod oba etapy buildu naraz (48 znaków), przetestowany na przykładowych itemach. Nie łapie Spell, Projectile ani samego Life/resów."
+ },
+ "tree": {
+  "file": "poe2-0_5",
+  "class": "Monk",
+  "asc": "Acolyte of Chayula",
+  "stages": [
+   {
+    "t": "Akt 1",
+    "acts": [
+     0
+    ],
+    "nodes": [
+     74,
+     7576,
+     10364,
+     11604,
+     14725,
+     17088,
+     24958,
+     27910,
+     32545,
+     33866,
+     34233,
+     36931,
+     38676,
+     41877,
+     42857,
+     44683,
+     49220,
+     53938,
+     56045,
+     61196,
+     61834,
+     64601
+    ],
+    "attr": {
+     "41877": "S",
+     "56045": "S",
+     "61196": "S",
+     "24958": "D",
+     "11604": "I",
+     "17088": "I"
+    },
+    "url": "https://www.pathofexile.com/passive-skill-tree/AAAABgoDFB2YKHwtVDmFQsBhfm0GfyGESoW5kEOXFKOVp2nARNKy2u3vDPGK_FkAAA=="
+   },
+   {
+    "t": "Akt 2",
+    "acts": [
+     1
+    ],
+    "nodes": [
+     74,
+     1347,
+     1420,
+     4959,
+     7054,
+     7576,
+     10364,
+     11604,
+     14446,
+     14725,
+     17088,
+     19722,
+     21142,
+     22713,
+     24958,
+     25971,
+     27910,
+     31765,
+     32545,
+     33866,
+     34233,
+     36931,
+     37691,
+     38676,
+     41877,
+     42750,
+     42857,
+     44683,
+     47976,
+     49220,
+     50098,
+     50635,
+     51741,
+     53938,
+     55829,
+     56045,
+     56453,
+     57821,
+     59538,
+     61196,
+     61834,
+     64601
+    ],
+    "attr": {
+     "41877": "S",
+     "56045": "S",
+     "61196": "S",
+     "14446": "D",
+     "24958": "D",
+     "57821": "D",
+     "11604": "I",
+     "17088": "I",
+     "31765": "I",
+     "47976": "I",
+     "51741": "I",
+     "59538": "I"
+    },
+    "url": "https://www.pathofexile.com/passive-skill-tree/AAAABgoDKAVDBYwTXxuOHZgofC1UOG45hULATQpSlli5YX5lc20GfBV_IYRKhbmQQ5M7lxSjlab-p2m7aMBEw7LFy8od0rLaFdrt3IXh3eiS7wzxivxZAAA="
+   },
+   {
+    "t": "Akt 3",
+    "acts": [
+     2
+    ],
+    "nodes": [
+     74,
+     664,
+     722,
+     1347,
+     1420,
+     1506,
+     4059,
+     4959,
+     7054,
+     7576,
+     10364,
+     10382,
+     11604,
+     11771,
+     14446,
+     14725,
+     15975,
+     17088,
+     18744,
+     19722,
+     21142,
+     21336,
+     21984,
+     22713,
+     24958,
+     25971,
+     27910,
+     31765,
+     32545,
+     33866,
+     34233,
+     36931,
+     37691,
+     38676,
+     41877,
+     42750,
+     42857,
+     44683,
+     47976,
+     48198,
+     49220,
+     50098,
+     50635,
+     51741,
+     52395,
+     53938,
+     55829,
+     56045,
+     56453,
+     57821,
+     59538,
+     60324,
+     61196,
+     61403,
+     61834,
+     62984,
+     64601
+    ],
+    "attr": {
+     "41877": "S",
+     "56045": "S",
+     "61196": "S",
+     "10382": "D",
+     "24958": "D",
+     "57821": "D",
+     "722": "I",
+     "4059": "I",
+     "11604": "I",
+     "14446": "I",
+     "17088": "I",
+     "31765": "I",
+     "47976": "I",
+     "51741": "I",
+     "59538": "I",
+     "61403": "I"
+    },
+    "url": "https://www.pathofexile.com/passive-skill-tree/AAAABgoDNwKYAtIFQwWMBeIP2xNfG44dmCh8KI4tVC37OG45hT5nQsBJOE0KUpZTWFXgWLlhfmVzbQZ8FX8hhEqFuZBDkzuXFKOVpv6nabtovEbARMOyxcvKHcyr0rLaFdrt3IXh3eiS66TvDO_b8Yr2CPxZAAA="
+   },
+   {
+    "t": "Akt 4",
+    "acts": [
+     3
+    ],
+    "nodes": [
+     74,
+     664,
+     722,
+     1347,
+     1420,
+     1506,
+     2582,
+     4059,
+     4959,
+     7054,
+     10382,
+     11604,
+     11771,
+     14267,
+     14446,
+     14725,
+     15775,
+     15975,
+     16150,
+     17088,
+     17366,
+     18744,
+     18970,
+     19722,
+     21142,
+     21336,
+     21984,
+     22713,
+     24958,
+     25971,
+     27705,
+     27910,
+     28044,
+     28835,
+     29361,
+     30808,
+     31765,
+     32545,
+     32763,
+     34015,
+     34233,
+     34702,
+     36931,
+     37691,
+     38676,
+     39495,
+     39986,
+     41877,
+     42750,
+     44683,
+     46386,
+     47976,
+     48116,
+     48198,
+     48773,
+     49220,
+     50098,
+     50635,
+     51741,
+     52395,
+     52980,
+     53938,
+     54984,
+     55829,
+     56045,
+     56453,
+     56847,
+     57821,
+     57933,
+     59538,
+     60324,
+     61196,
+     61403,
+     61834,
+     62984,
+     64601
+    ],
+    "attr": {
+     "41877": "S",
+     "56045": "S",
+     "61196": "S",
+     "2582": "D",
+     "10382": "D",
+     "24958": "D",
+     "27705": "D",
+     "34015": "D",
+     "48116": "D",
+     "48773": "D",
+     "54984": "D",
+     "57821": "D",
+     "722": "I",
+     "4059": "I",
+     "11604": "I",
+     "14267": "I",
+     "14446": "I",
+     "15775": "I",
+     "17088": "I",
+     "30808": "I",
+     "31765": "I",
+     "47976": "I",
+     "51741": "I",
+     "59538": "I",
+     "61403": "I"
+    },
+    "url": "https://www.pathofexile.com/passive-skill-tree/AAAABgoDSgKYAtIFQwWMBeIKFg_bE18bjiiOLVQt-ze7OG45hT2fPmc_FkLAQ9ZJOEoaTQpSllNYVeBYuWF-ZXNsOW0GbYxwo3KxeFh8FX8hf_uE34W5h46QQ5M7lxSaR5wyo5Wm_rUyu2i79LxGvoXARMOyxcvKHcyrzvTSstbI2hXa7dyF3g_h3eJN6JLrpO8M79vxivYI_FkAAA=="
+   },
+   {
+    "t": "Infernal Legion",
+    "acts": [
+     4
+    ],
+    "nodes": [
+     74,
+     664,
+     712,
+     722,
+     1347,
+     1506,
+     2582,
+     3251,
+     4059,
+     4271,
+     5314,
+     10131,
+     10382,
+     11604,
+     11771,
+     12893,
+     13909,
+     14267,
+     14446,
+     15775,
+     15885,
+     16568,
+     17088,
+     17366,
+     18744,
+     18970,
+     21984,
+     24287,
+     24647,
+     24786,
+     27048,
+     27705,
+     29009,
+     29361,
+     30634,
+     30808,
+     31037,
+     31765,
+     31826,
+     32763,
+     33225,
+     33585,
+     34015,
+     34702,
+     34866,
+     36507,
+     39495,
+     39986,
+     40985,
+     41861,
+     44683,
+     46386,
+     46554,
+     46819,
+     47375,
+     47976,
+     48116,
+     48198,
+     48611,
+     48773,
+     49512,
+     50098,
+     51741,
+     52395,
+     52980,
+     54632,
+     54984,
+     55664,
+     56045,
+     56956,
+     57821,
+     57933,
+     59362,
+     59538,
+     60324,
+     61403,
+     61419,
+     61834,
+     62677,
+     62887,
+     63064,
+     63246,
+     63618,
+     65167,
+     65437
+    ],
+    "attr": {
+     "3251": "S",
+     "10131": "S",
+     "24647": "S",
+     "46819": "S",
+     "56045": "S",
+     "2582": "D",
+     "5314": "D",
+     "10382": "D",
+     "15885": "D",
+     "24287": "D",
+     "27705": "D",
+     "29009": "D",
+     "34015": "D",
+     "46554": "D",
+     "48116": "D",
+     "48773": "D",
+     "54984": "D",
+     "57821": "D",
+     "59362": "D",
+     "62677": "D",
+     "722": "I",
+     "4059": "I",
+     "11604": "I",
+     "14267": "I",
+     "14446": "I",
+     "15775": "I",
+     "17088": "I",
+     "24786": "I",
+     "30808": "I",
+     "31765": "I",
+     "47976": "I",
+     "49512": "I",
+     "51741": "I",
+     "59538": "I",
+     "61403": "I"
+    },
+    "url": "https://www.pathofexile.com/passive-skill-tree/AAAABgoDUwKYAsgC0gVDBeIKFgyzD9sQrxTCJ5Moji1ULfsyXTZVN7s4bj2fPg1AuELAQ9ZJOEoaVeBe32BHYNJpqGw5cVFysXeqeFh5PXwVfFJ_-4HJgzGE34eOiDKOm5pHnDKgGaOFtTK12rbjuQ-7aLv0vEa9476FwWjDssodzKvO9NVo1sjZcNrt3nzh3eJN5-Lokuuk79vv6_GK9NX1p_ZY9w74gv6P_50AAA=="
+   },
+   {
+    "t": "Koniec kampanii",
+    "acts": [
+     5,
+     6
+    ],
+    "nodes": [
+     74,
+     229,
+     664,
+     712,
+     722,
+     1347,
+     1448,
+     1506,
+     2582,
+     3251,
+     4059,
+     4271,
+     5314,
+     6530,
+     10131,
+     10315,
+     10382,
+     11604,
+     11679,
+     11771,
+     11825,
+     12893,
+     13537,
+     13909,
+     14267,
+     14446,
+     15775,
+     15885,
+     16568,
+     17088,
+     17366,
+     17792,
+     18744,
+     18970,
+     19006,
+     21984,
+     24287,
+     24475,
+     24647,
+     24786,
+     27048,
+     27705,
+     29009,
+     29361,
+     30634,
+     30808,
+     31037,
+     31129,
+     31765,
+     31826,
+     32763,
+     33225,
+     33585,
+     34015,
+     34702,
+     34866,
+     36507,
+     39461,
+     39495,
+     39986,
+     40985,
+     41861,
+     42226,
+     44299,
+     44683,
+     45885,
+     46365,
+     46386,
+     46554,
+     46819,
+     47375,
+     47443,
+     47976,
+     48116,
+     48198,
+     48611,
+     48734,
+     48773,
+     49455,
+     49512,
+     50098,
+     51741,
+     52395,
+     52980,
+     54453,
+     54521,
+     54632,
+     54984,
+     55664,
+     56045,
+     56956,
+     57821,
+     57933,
+     59362,
+     59538,
+     59759,
+     60324,
+     60735,
+     61042,
+     61403,
+     61419,
+     61834,
+     62677,
+     62679,
+     62887,
+     63064,
+     63246,
+     63618,
+     65167,
+     65437
+    ],
+    "attr": {
+     "3251": "S",
+     "10131": "S",
+     "24647": "S",
+     "46819": "S",
+     "56045": "S",
+     "61042": "S",
+     "2582": "D",
+     "4059": "D",
+     "5314": "D",
+     "10382": "D",
+     "11679": "D",
+     "15885": "D",
+     "24287": "D",
+     "27705": "D",
+     "29009": "D",
+     "34015": "D",
+     "45885": "D",
+     "46554": "D",
+     "48116": "D",
+     "48773": "D",
+     "54521": "D",
+     "54984": "D",
+     "57821": "D",
+     "59362": "D",
+     "62677": "D",
+     "722": "I",
+     "11604": "I",
+     "11825": "I",
+     "14267": "I",
+     "14446": "I",
+     "15775": "I",
+     "17088": "I",
+     "24786": "I",
+     "30808": "I",
+     "31765": "I",
+     "47976": "I",
+     "49512": "I",
+     "51741": "I",
+     "59538": "I",
+     "61403": "I"
+    },
+    "url": "https://www.pathofexile.com/passive-skill-tree/AAAABgoDbADlApgCyALSBUMFqAXiChYMsw_bEK8UwhmCJ5MoSyiOLVQtny37LjEyXTThNlU3uzhuPZ8-DUC4QsBD1kWASThKGko-VeBe31-bYEdg0mmobDlxUXKxd6p4WHk9eZl8FXxSf_uByYMxhN-HjogyjpuaJZpHnDKgGaOFpPKtC7M9tR21MrXatuO5D7lTu2i79LxGveO-Xr6FwS_BaMOyyh3Mq8701LXU-dVo1sjZcNrt3nzh3eJN5-Lokulv66TtP-5y79vv6_GK9NX01_Wn9lj3DviC_o__nQAA"
+   },
+   {
+    "t": "Early Mapping",
+    "acts": [],
+    "nodes": [
+     74,
+     229,
+     664,
+     712,
+     722,
+     1347,
+     1448,
+     1506,
+     2582,
+     3251,
+     4059,
+     4271,
+     5314,
+     5936,
+     6530,
+     7960,
+     8616,
+     8957,
+     8983,
+     10131,
+     10315,
+     10382,
+     11604,
+     11679,
+     11771,
+     11825,
+     12893,
+     13537,
+     13909,
+     14267,
+     14446,
+     15775,
+     15885,
+     15975,
+     16568,
+     17088,
+     17366,
+     18744,
+     18970,
+     19006,
+     21984,
+     22439,
+     24287,
+     24475,
+     24647,
+     24786,
+     25101,
+     26034,
+     27048,
+     27705,
+     29009,
+     29361,
+     30634,
+     30808,
+     31037,
+     31129,
+     31238,
+     31765,
+     31826,
+     32763,
+     33225,
+     33240,
+     33585,
+     33612,
+     34015,
+     34324,
+     34702,
+     34866,
+     36507,
+     37593,
+     37594,
+     39461,
+     39495,
+     40200,
+     40783,
+     40985,
+     41861,
+     42339,
+     42805,
+     44299,
+     44683,
+     45343,
+     45885,
+     45918,
+     46124,
+     46365,
+     46554,
+     46819,
+     47168,
+     47375,
+     47443,
+     47976,
+     48116,
+     48198,
+     48552,
+     48611,
+     48773,
+     49455,
+     49512,
+     50098,
+     50104,
+     50483,
+     51741,
+     52199,
+     52395,
+     52980,
+     53941,
+     54453,
+     54521,
+     54632,
+     54984,
+     55664,
+     56045,
+     56838,
+     56956,
+     57021,
+     57710,
+     57821,
+     59362,
+     59538,
+     59759,
+     60324,
+     60735,
+     60974,
+     61042,
+     61403,
+     61419,
+     61834,
+     61842,
+     62677,
+     62679,
+     62841,
+     62887,
+     62984,
+     63009,
+     63064,
+     63246,
+     63618,
+     63739,
+     65167,
+     65437
+    ],
+    "attr": {
+     "8616": "S",
+     "40783": "S",
+     "46819": "S",
+     "57710": "S",
+     "2582": "D",
+     "3251": "D",
+     "4059": "D",
+     "5314": "D",
+     "10382": "D",
+     "11679": "D",
+     "15885": "D",
+     "24287": "D",
+     "27705": "D",
+     "29009": "D",
+     "31238": "D",
+     "34015": "D",
+     "45885": "D",
+     "46554": "D",
+     "47168": "D",
+     "48116": "D",
+     "48552": "D",
+     "48773": "D",
+     "50104": "D",
+     "54521": "D",
+     "54984": "D",
+     "57821": "D",
+     "59362": "D",
+     "62677": "D",
+     "722": "I",
+     "10131": "I",
+     "11604": "I",
+     "11825": "I",
+     "14267": "I",
+     "14446": "I",
+     "15775": "I",
+     "17088": "I",
+     "24647": "I",
+     "24786": "I",
+     "30808": "I",
+     "31765": "I",
+     "47976": "I",
+     "49512": "I",
+     "51741": "I",
+     "56045": "I",
+     "59538": "I",
+     "61042": "I",
+     "61403": "I"
+    },
+    "url": "https://www.pathofexile.com/passive-skill-tree/AAAABgoDiwDlApgCyALSBUMFqAXiChYMsw_bEK8UwhcwGYIfGCGoIv0jFyeTKEsoji1ULZ8t-y4xMl004TZVN7s4bj2fPg0-Z0C4QsBD1kk4ShpKPlXgV6de31-bYEdg0mINZbJpqGw5cVFysXeqeFh5PXmZegZ8FXxSf_uByYHYgzGDTITfhhSHjogyjpuS2ZLamiWaR50In0-gGaOFpWOnNa0LsR-zPbNetCy1HbXatuO4QLkPuVO7aLv0vEa9qL3jvoXBL8Fow7LDuMUzyh3L58yrzvTStdS11PnVaNbI2XDa7d4G3nzeveFu4d3n4uiS6W_rpO0_7i7ucu_b7-vxivGS9NX01_V59af2CPYh9lj3DviC-Pv-j_-dAAA="
+   },
+   {
+    "t": "Red Maps",
+    "acts": [],
+    "nodes": [
+     74,
+     664,
+     712,
+     722,
+     1347,
+     1448,
+     1506,
+     2582,
+     3251,
+     4059,
+     4271,
+     5314,
+     5936,
+     6530,
+     7424,
+     7960,
+     8616,
+     8957,
+     8983,
+     10131,
+     10315,
+     10382,
+     11604,
+     11679,
+     11771,
+     11825,
+     12893,
+     13537,
+     13909,
+     14267,
+     14446,
+     15343,
+     15775,
+     15885,
+     15975,
+     16568,
+     17088,
+     17366,
+     18314,
+     18744,
+     18970,
+     21984,
+     22439,
+     24269,
+     24287,
+     24475,
+     24647,
+     24786,
+     25101,
+     26034,
+     26556,
+     27048,
+     27491,
+     27705,
+     29009,
+     29361,
+     30523,
+     30634,
+     30808,
+     31037,
+     31129,
+     31238,
+     31765,
+     31826,
+     32763,
+     33225,
+     33240,
+     33585,
+     33612,
+     34015,
+     34324,
+     34702,
+     34866,
+     36507,
+     36994,
+     37593,
+     37594,
+     39495,
+     40200,
+     40783,
+     40985,
+     41861,
+     42078,
+     42339,
+     42805,
+     44299,
+     44683,
+     45343,
+     45885,
+     45918,
+     46124,
+     46554,
+     46819,
+     47168,
+     47375,
+     47443,
+     47976,
+     48116,
+     48198,
+     48552,
+     48611,
+     48773,
+     49356,
+     49455,
+     49512,
+     50098,
+     50104,
+     50483,
+     50720,
+     51741,
+     52199,
+     52395,
+     52980,
+     53941,
+     54521,
+     54632,
+     54984,
+     55664,
+     56045,
+     56838,
+     56956,
+     57021,
+     57710,
+     57821,
+     58593,
+     59362,
+     59538,
+     59657,
+     59759,
+     60239,
+     60324,
+     60735,
+     60974,
+     61403,
+     61419,
+     61834,
+     61842,
+     62677,
+     62679,
+     62841,
+     62887,
+     62984,
+     63009,
+     63064,
+     63246,
+     63618,
+     63739,
+     65167,
+     65437
+    ],
+    "attr": {
+     "4059": "S",
+     "8616": "S",
+     "10382": "S",
+     "40783": "S",
+     "46819": "S",
+     "49512": "S",
+     "57710": "S",
+     "2582": "D",
+     "3251": "D",
+     "5314": "D",
+     "11679": "D",
+     "15885": "D",
+     "24287": "D",
+     "27705": "D",
+     "29009": "D",
+     "31238": "D",
+     "34015": "D",
+     "45885": "D",
+     "46554": "D",
+     "47168": "D",
+     "48116": "D",
+     "48552": "D",
+     "48773": "D",
+     "50104": "D",
+     "54521": "D",
+     "54984": "D",
+     "57821": "D",
+     "59362": "D",
+     "62677": "D",
+     "722": "I",
+     "10131": "I",
+     "11604": "I",
+     "11825": "I",
+     "14267": "I",
+     "14446": "I",
+     "15775": "I",
+     "17088": "I",
+     "24647": "I",
+     "24786": "I",
+     "30808": "I",
+     "31765": "I",
+     "47976": "I",
+     "51741": "I",
+     "56045": "I",
+     "59538": "I",
+     "61403": "I"
+    },
+    "url": "https://www.pathofexile.com/passive-skill-tree/AAAABgoDkwKYAsgC0gVDBagF4goWDLMP2xCvFMIXMBmCHQAfGCGoIv0jFyeTKEsoji1ULZ8t-y4xMl004TZVN7s4bjvvPZ8-DT5nQLhCwEPWR4pJOEoaVeBXp17NXt9fm2BHYNJiDWWyZ7xpqGtjbDlxUXKxdzt3qnhYeT15mXoGfBV8Un_7gcmB2IMxg0yE34YUh46IMo6bkIKS2ZLamkedCJ9PoBmjhaRepWOnNa0LsR-zPbNetCy12rbjuEC5D7lTu2i79LxGvai9476FwMzBL8Fow7LDuMUzxiDKHcvnzKvO9NK11PnVaNbI2XDa7d4G3nzeveFu4d3k4efi6JLpCelv60_rpO0_7i7v2-_r8YrxkvTV9Nf1efWn9gj2IfZY9w74gvj7_o__nQAA"
+   },
+   {
+    "t": "Endgame: osy",
+    "acts": [],
+    "nodes": [
+     74,
+     517,
+     664,
+     712,
+     722,
+     1347,
+     1448,
+     1506,
+     2254,
+     2582,
+     3251,
+     3443,
+     4059,
+     5314,
+     5936,
+     6530,
+     6950,
+     7960,
+     8616,
+     8957,
+     8983,
+     9642,
+     10131,
+     10315,
+     10320,
+     10382,
+     11604,
+     11771,
+     11825,
+     12893,
+     13537,
+     13909,
+     14267,
+     14446,
+     14548,
+     14666,
+     15343,
+     15358,
+     15775,
+     15885,
+     15975,
+     16568,
+     17088,
+     17366,
+     18314,
+     18744,
+     18970,
+     21984,
+     22439,
+     24035,
+     24269,
+     24287,
+     24475,
+     24647,
+     24786,
+     25101,
+     26034,
+     26556,
+     27048,
+     27705,
+     29009,
+     29361,
+     30634,
+     30808,
+     31037,
+     31129,
+     31765,
+     31826,
+     32763,
+     33240,
+     33585,
+     33612,
+     33922,
+     34015,
+     34324,
+     34702,
+     34866,
+     36507,
+     37593,
+     37594,
+     39037,
+     39495,
+     40200,
+     40783,
+     40985,
+     41861,
+     42078,
+     42339,
+     42805,
+     44299,
+     44498,
+     44669,
+     44683,
+     45343,
+     45885,
+     46554,
+     46819,
+     47168,
+     47375,
+     47443,
+     47976,
+     48116,
+     48198,
+     48773,
+     49356,
+     49455,
+     49512,
+     49804,
+     50098,
+     50104,
+     50483,
+     51741,
+     52199,
+     52395,
+     52980,
+     53941,
+     54521,
+     54632,
+     54984,
+     55180,
+     55664,
+     56045,
+     56349,
+     56838,
+     56956,
+     57021,
+     57710,
+     57821,
+     58593,
+     59362,
+     59538,
+     59541,
+     59657,
+     59759,
+     60239,
+     60324,
+     60735,
+     60974,
+     61403,
+     61419,
+     61834,
+     61842,
+     62677,
+     62679,
+     62841,
+     62984,
+     63009,
+     63064,
+     63246,
+     63618,
+     65167,
+     65437
+    ],
+    "attr": {
+     "4059": "S",
+     "10382": "S",
+     "11825": "S",
+     "14267": "S",
+     "15885": "S",
+     "2582": "D",
+     "3251": "D",
+     "5314": "D",
+     "8616": "D",
+     "24287": "D",
+     "27705": "D",
+     "29009": "D",
+     "34015": "D",
+     "39037": "D",
+     "40783": "D",
+     "45885": "D",
+     "46554": "D",
+     "46819": "D",
+     "47168": "D",
+     "48116": "D",
+     "48773": "D",
+     "49512": "D",
+     "50104": "D",
+     "54521": "D",
+     "54984": "D",
+     "57710": "D",
+     "57821": "D",
+     "59362": "D",
+     "62677": "D",
+     "722": "I",
+     "10131": "I",
+     "11604": "I",
+     "14446": "I",
+     "15775": "I",
+     "17088": "I",
+     "24647": "I",
+     "24786": "I",
+     "30808": "I",
+     "31765": "I",
+     "47976": "I",
+     "51741": "I",
+     "56045": "I",
+     "59538": "I",
+     "61403": "I"
+    },
+    "url": "https://www.pathofexile.com/passive-skill-tree/AAAABgoDlgIFApgCyALSBUMFqAXiCM4KFgyzDXMP2xTCFzAZghsmHxghqCL9IxclqieTKEsoUCiOLVQt-y4xMl004TZVN7s4bjjUOUo77zv-PZ8-DT5nQLhCwEPWR4pJOEoaVeBXp13jXs1e31-bYEdg0mINZbJnvGmobDlxUXKxd6p4WHk9eZl8FXxSf_uB2IMxg0yEgoTfhhSHjogyjpuS2ZLamH2aR50In0-gGaOFpF6lY6c1rQut0q59sR-zPbXatuO4QLkPuVO7aLv0vEa-hcDMwS_BaMKMw7LDuMUzyh3L58yrzvTStdT51WjWyNeM2XDa7dwd3gbefN694W7h3eTh5-LokuiV6Qnpb-tP66TtP-4u79vv6_GK8ZL01fTX9Xn2CPYh9lj3DviC_o__nQAA"
+   },
+   {
+    "t": "Endgame: żółw",
+    "acts": [],
+    "nodes": [
+     74,
+     517,
+     664,
+     712,
+     722,
+     1347,
+     1448,
+     1506,
+     2254,
+     2582,
+     3251,
+     3443,
+     4059,
+     5314,
+     5936,
+     6530,
+     6950,
+     7960,
+     8616,
+     8957,
+     8983,
+     9642,
+     10131,
+     10315,
+     10320,
+     10382,
+     11604,
+     11771,
+     11825,
+     12893,
+     13537,
+     13909,
+     14267,
+     14446,
+     14548,
+     14666,
+     15343,
+     15358,
+     15775,
+     15885,
+     15975,
+     16568,
+     17088,
+     17366,
+     18314,
+     18744,
+     18970,
+     21984,
+     22439,
+     24035,
+     24269,
+     24287,
+     24475,
+     24647,
+     24786,
+     25101,
+     26034,
+     26556,
+     27048,
+     27705,
+     29009,
+     29361,
+     30634,
+     30808,
+     31037,
+     31129,
+     31765,
+     31826,
+     32763,
+     33240,
+     33585,
+     33612,
+     33922,
+     34015,
+     34324,
+     34702,
+     34866,
+     36507,
+     37593,
+     37594,
+     39037,
+     39495,
+     40200,
+     40783,
+     40985,
+     41861,
+     42078,
+     42339,
+     42805,
+     44299,
+     44498,
+     44669,
+     44683,
+     45343,
+     45885,
+     46554,
+     46819,
+     47168,
+     47375,
+     47443,
+     47976,
+     48116,
+     48198,
+     48773,
+     49356,
+     49455,
+     49512,
+     49804,
+     50098,
+     50104,
+     50483,
+     51741,
+     52199,
+     52395,
+     52980,
+     53941,
+     54521,
+     54632,
+     54984,
+     55180,
+     55664,
+     56045,
+     56349,
+     56838,
+     56956,
+     57021,
+     57710,
+     57821,
+     58593,
+     59362,
+     59538,
+     59541,
+     59657,
+     59759,
+     60239,
+     60324,
+     60735,
+     60974,
+     61403,
+     61419,
+     61834,
+     61842,
+     62677,
+     62679,
+     62841,
+     62984,
+     63009,
+     63064,
+     63246,
+     63618,
+     65167,
+     65437
+    ],
+    "attr": {
+     "4059": "S",
+     "10382": "S",
+     "15885": "S",
+     "2582": "D",
+     "3251": "D",
+     "5314": "D",
+     "8616": "D",
+     "24287": "D",
+     "27705": "D",
+     "29009": "D",
+     "34015": "D",
+     "39037": "D",
+     "40783": "D",
+     "45885": "D",
+     "46554": "D",
+     "46819": "D",
+     "47168": "D",
+     "48116": "D",
+     "48773": "D",
+     "49512": "D",
+     "50104": "D",
+     "54521": "D",
+     "54984": "D",
+     "57710": "D",
+     "57821": "D",
+     "59362": "D",
+     "62677": "D",
+     "722": "I",
+     "10131": "I",
+     "11604": "I",
+     "11825": "I",
+     "14267": "I",
+     "14446": "I",
+     "15775": "I",
+     "17088": "I",
+     "24647": "I",
+     "24786": "I",
+     "30808": "I",
+     "31765": "I",
+     "47976": "I",
+     "51741": "I",
+     "56045": "I",
+     "59538": "I",
+     "61403": "I"
+    },
+    "url": "https://www.pathofexile.com/passive-skill-tree/AAAABgoDlgIFApgCyALSBUMFqAXiCM4KFgyzDXMP2xTCFzAZghsmHxghqCL9IxclqieTKEsoUCiOLVQt-y4xMl004TZVN7s4bjjUOUo77zv-PZ8-DT5nQLhCwEPWR4pJOEoaVeBXp13jXs1e31-bYEdg0mINZbJnvGmobDlxUXKxd6p4WHk9eZl8FXxSf_uB2IMxg0yEgoTfhhSHjogyjpuS2ZLamH2aR50In0-gGaOFpF6lY6c1rQut0q59sR-zPbXatuO4QLkPuVO7aLv0vEa-hcDMwS_BaMKMw7LDuMUzyh3L58yrzvTStdT51WjWyNeM2XDa7dwd3gbefN694W7h3eTh5-LokuiV6Qnpb-tP66TtP-4u79vv6_GK8ZL01fTX9Xn2CPYh9lj3DviC_o__nQAA"
+   },
+   {
+    "t": "Aspiracyjny: osy",
+    "acts": [],
+    "nodes": [
+     74,
+     517,
+     664,
+     712,
+     722,
+     1347,
+     1448,
+     1506,
+     2254,
+     2582,
+     3251,
+     3443,
+     4059,
+     5314,
+     5936,
+     6530,
+     6950,
+     7960,
+     8616,
+     8957,
+     8983,
+     9642,
+     10131,
+     10315,
+     10320,
+     10382,
+     11604,
+     11771,
+     11825,
+     12893,
+     13537,
+     13909,
+     14267,
+     14446,
+     14548,
+     14666,
+     15343,
+     15358,
+     15775,
+     15885,
+     15975,
+     16568,
+     17088,
+     17366,
+     18314,
+     18744,
+     18970,
+     21984,
+     22439,
+     24035,
+     24269,
+     24287,
+     24475,
+     24647,
+     24786,
+     25101,
+     26034,
+     26556,
+     27048,
+     27705,
+     29009,
+     29361,
+     30634,
+     30657,
+     30808,
+     31037,
+     31129,
+     31765,
+     31826,
+     32763,
+     33240,
+     33585,
+     33612,
+     33922,
+     34015,
+     34324,
+     34702,
+     34866,
+     36507,
+     37593,
+     37594,
+     38463,
+     39037,
+     39495,
+     40200,
+     40783,
+     40985,
+     41861,
+     42078,
+     42339,
+     42805,
+     44299,
+     44498,
+     44669,
+     44683,
+     45343,
+     45885,
+     46554,
+     46819,
+     46882,
+     47168,
+     47375,
+     47443,
+     47976,
+     48116,
+     48198,
+     48773,
+     49356,
+     49455,
+     49512,
+     49804,
+     50098,
+     50104,
+     50483,
+     51741,
+     52199,
+     52395,
+     52980,
+     54521,
+     54632,
+     54984,
+     55180,
+     55664,
+     56045,
+     56349,
+     56838,
+     56956,
+     57021,
+     57710,
+     57821,
+     58593,
+     59362,
+     59538,
+     59541,
+     59657,
+     59759,
+     60239,
+     60324,
+     60735,
+     60974,
+     61403,
+     61419,
+     61834,
+     61842,
+     62677,
+     62679,
+     62984,
+     63009,
+     63064,
+     63246,
+     63618,
+     65167,
+     65437
+    ],
+    "attr": {
+     "4059": "S",
+     "10382": "S",
+     "11825": "S",
+     "14267": "S",
+     "15885": "S",
+     "24786": "S",
+     "30657": "S",
+     "30808": "S",
+     "38463": "S",
+     "54984": "S",
+     "2582": "D",
+     "3251": "D",
+     "5314": "D",
+     "8616": "D",
+     "24287": "D",
+     "27705": "D",
+     "29009": "D",
+     "34015": "D",
+     "39037": "D",
+     "40783": "D",
+     "45885": "D",
+     "46554": "D",
+     "46819": "D",
+     "47168": "D",
+     "48116": "D",
+     "48773": "D",
+     "49512": "D",
+     "50104": "D",
+     "54521": "D",
+     "57710": "D",
+     "57821": "D",
+     "59362": "D",
+     "62677": "D",
+     "722": "I",
+     "10131": "I",
+     "11604": "I",
+     "14446": "I",
+     "15775": "I",
+     "17088": "I",
+     "24647": "I",
+     "31765": "I",
+     "47976": "I",
+     "51741": "I",
+     "56045": "I",
+     "59538": "I",
+     "61403": "I"
+    },
+    "url": "https://www.pathofexile.com/passive-skill-tree/AAAABgoDlwIFApgCyALSBUMFqAXiCM4KFgyzDXMP2xTCFzAZghsmHxghqCL9IxclqieTKEsoUCiOLVQt-y4xMl004TZVN7s4bjjUOUo77zv-PZ8-DT5nQLhCwEPWR4pJOEoaVeBXp13jXs1e31-bYEdg0mINZbJnvGmobDlxUXKxd6p3wXhYeT15mXwVfFJ_-4HYgzGDTISChN-GFIeOiDKOm5LZktqWP5h9mkedCJ9PoBmjhaRepWOnNa0LrdKufbEfsz212rbjtyK4QLkPuVO7aLv0vEa-hcDMwS_BaMKMw7LDuMUzyh3L58yrzvTU-dVo1sjXjNlw2u3cHd4G3nzeveFu4d3k4efi6JLolekJ6W_rT-uk7T_uLu_b7-vxivGS9NX01_YI9iH2WPcO-IL-j_-dAAA="
+   },
+   {
+    "t": "Aspiracyjny: żółw",
+    "acts": [],
+    "nodes": [
+     74,
+     517,
+     664,
+     712,
+     722,
+     1347,
+     1448,
+     1506,
+     2254,
+     2582,
+     3251,
+     3443,
+     4059,
+     5314,
+     5936,
+     6530,
+     6950,
+     7960,
+     8616,
+     8957,
+     8983,
+     9642,
+     10131,
+     10315,
+     10320,
+     10382,
+     11604,
+     11771,
+     11825,
+     12893,
+     13537,
+     13909,
+     14267,
+     14446,
+     14548,
+     14666,
+     15343,
+     15358,
+     15775,
+     15885,
+     15975,
+     16568,
+     17088,
+     17366,
+     18314,
+     18744,
+     18970,
+     21984,
+     22439,
+     24035,
+     24269,
+     24287,
+     24475,
+     24647,
+     24786,
+     25101,
+     26034,
+     26556,
+     27048,
+     27705,
+     29009,
+     29361,
+     30634,
+     30657,
+     30808,
+     31037,
+     31129,
+     31765,
+     31826,
+     32763,
+     33240,
+     33585,
+     33612,
+     33922,
+     34015,
+     34324,
+     34702,
+     34866,
+     36507,
+     37593,
+     37594,
+     38463,
+     39037,
+     39495,
+     40200,
+     40783,
+     40985,
+     41861,
+     42078,
+     42339,
+     42805,
+     44299,
+     44498,
+     44669,
+     44683,
+     45343,
+     45885,
+     46554,
+     46819,
+     46882,
+     47168,
+     47375,
+     47443,
+     47976,
+     48116,
+     48198,
+     48773,
+     49356,
+     49455,
+     49512,
+     49804,
+     50098,
+     50104,
+     50483,
+     51741,
+     52199,
+     52395,
+     52980,
+     54521,
+     54632,
+     54984,
+     55180,
+     55664,
+     56045,
+     56349,
+     56838,
+     56956,
+     57021,
+     57710,
+     57821,
+     58593,
+     59362,
+     59538,
+     59541,
+     59657,
+     59759,
+     60239,
+     60324,
+     60735,
+     60974,
+     61403,
+     61419,
+     61834,
+     61842,
+     62677,
+     62679,
+     62984,
+     63009,
+     63064,
+     63246,
+     63618,
+     65167,
+     65437
+    ],
+    "attr": {
+     "4059": "S",
+     "10382": "S",
+     "11825": "S",
+     "14267": "S",
+     "15885": "S",
+     "24786": "S",
+     "30657": "S",
+     "30808": "S",
+     "38463": "S",
+     "54984": "S",
+     "2582": "D",
+     "3251": "D",
+     "5314": "D",
+     "8616": "D",
+     "24287": "D",
+     "27705": "D",
+     "29009": "D",
+     "34015": "D",
+     "39037": "D",
+     "40783": "D",
+     "45885": "D",
+     "46554": "D",
+     "46819": "D",
+     "47168": "D",
+     "48116": "D",
+     "48773": "D",
+     "49512": "D",
+     "50104": "D",
+     "54521": "D",
+     "57710": "D",
+     "57821": "D",
+     "59362": "D",
+     "62677": "D",
+     "722": "I",
+     "10131": "I",
+     "11604": "I",
+     "14446": "I",
+     "15775": "I",
+     "17088": "I",
+     "24647": "I",
+     "31765": "I",
+     "47976": "I",
+     "51741": "I",
+     "56045": "I",
+     "59538": "I",
+     "61403": "I"
+    },
+    "url": "https://www.pathofexile.com/passive-skill-tree/AAAABgoDlwIFApgCyALSBUMFqAXiCM4KFgyzDXMP2xTCFzAZghsmHxghqCL9IxclqieTKEsoUCiOLVQt-y4xMl004TZVN7s4bjjUOUo77zv-PZ8-DT5nQLhCwEPWR4pJOEoaVeBXp13jXs1e31-bYEdg0mINZbJnvGmobDlxUXKxd6p3wXhYeT15mXwVfFJ_-4HYgzGDTISChN-GFIeOiDKOm5LZktqWP5h9mkedCJ9PoBmjhaRepWOnNa0LrdKufbEfsz212rbjtyK4QLkPuVO7aLv0vEa-hcDMwS_BaMKMw7LDuMUzyh3L58yrzvTU-dVo1sjXjNlw2u3cHd4G3nzeveFu4d3k4efi6JLolekJ6W_rT-uk7T_uLu_b7-vxivGS9NX01_YI9iH2WPcO-IL-j_-dAAA="
+   }
+  ]
+ },
+ "gear": [
+  {
+   "t": "Kampania: Hollow Palm (Akty 1-4)",
+   "acts": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "note": "Bez broni. +Melee Skills na rękawicach i amulecie, Adds Cold Damage to Attacks na pierścieniu, Evasion/Energy Shield, buty z Movement Speed, Life + resy.",
+   "slots": [
+    {
+     "slot": "Helmet",
+     "rarity": "Rare",
+     "name": "HollowPalmCampaign",
+     "base": "Avian Mask",
+     "req": 59,
+     "runes": [
+      "Storm Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "+14% to Lightning Resistance",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+47 to maximum Life",
+      "+13% to Cold Resistance",
+      "+24% to Lightning Resistance"
+     ]
+    },
+    {
+     "slot": "Body Armour",
+     "rarity": "Rare",
+     "name": "Campaign",
+     "base": "Clandestine Jacket",
+     "req": 52,
+     "runes": [
+      "Glacial Rune",
+      "Storm Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +40 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +40 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "+14% to Cold Resistance",
+       "enchant/rune"
+      ],
+      [
+       "+14% to Lightning Resistance",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+56 to Evasion Rating",
+      "+19 to maximum Energy Shield",
+      "52% increased Evasion and Energy Shield",
+      "+40 to Spirit",
+      "+23% to Lightning Resistance"
+     ]
+    },
+    {
+     "slot": "Gloves",
+     "rarity": "Rare",
+     "name": "HollowPalmCampaign",
+     "base": "Furtive Wraps",
+     "req": 52,
+     "runes": [
+      "Desert Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "+14% to Fire Resistance",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+58 to maximum Life",
+      "+1 to Level of all Melee Skills",
+      "+24% to Fire Resistance"
+     ]
+    },
+    {
+     "slot": "Boots",
+     "rarity": "Rare",
+     "name": "Campaign",
+     "base": "Velour Shoes",
+     "req": 52,
+     "runes": [
+      "Glacial Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "+14% to Cold Resistance",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "25% increased Movement Speed",
+      "+26% to Cold Resistance"
+     ]
+    },
+    {
+     "slot": "Amulet",
+     "rarity": "Rare",
+     "name": "HollowPalmCampaign",
+     "base": "Lapis Amulet",
+     "req": 28,
+     "runes": [],
+     "implicits": [
+      "+15 to Intelligence"
+     ],
+     "mods": [
+      "+56 to maximum Life",
+      "+1 to Level of all Melee Skills",
+      "+22% to Fire Resistance"
+     ]
+    },
+    {
+     "slot": "Ring 1",
+     "rarity": "Rare",
+     "name": "HollowPalmCampaign",
+     "base": "Amethyst Ring",
+     "req": 36,
+     "runes": [],
+     "implicits": [
+      "+13% to Chaos Resistance"
+     ],
+     "mods": [
+      "Adds 9 to 16 Cold damage to Attacks",
+      "+24% to Fire Resistance",
+      "+18% to Cold Resistance"
+     ]
+    },
+    {
+     "slot": "Ring 2",
+     "rarity": "Rare",
+     "name": "HollowPalmCampaign",
+     "base": "Topaz Ring",
+     "req": 28,
+     "runes": [],
+     "implicits": [
+      "+30% to Lightning Resistance"
+     ],
+     "mods": [
+      "+42 to maximum Life",
+      "+22% to Fire Resistance",
+      "Leech 5.49% of Physical Attack Damage as Mana"
+     ]
+    },
+    {
+     "slot": "Belt",
+     "rarity": "Rare",
+     "name": "Campaign",
+     "base": "Plate Belt",
+     "req": 35,
+     "runes": [],
+     "implicits": [
+      "+180 to Armour",
+      "Has 3 Charm Slot"
+     ],
+     "mods": [
+      "+66 to maximum Life",
+      "+22% to Cold Resistance",
+      "+14% to Chaos Resistance"
+     ]
+    },
+    {
+     "slot": "Charm 1",
+     "rarity": "Magic",
+     "name": "Thawing Charm",
+     "base": "Thawing Charm",
+     "req": 12,
+     "runes": [],
+     "implicits": [
+      "Used when you become Frozen"
+     ],
+     "mods": []
+    },
+    {
+     "slot": "Flask 1",
+     "rarity": "Magic",
+     "name": "Bubbling Gargantuan Life Flask of the Distiller",
+     "base": "Bubbling Gargantuan Life Flask of the Distiller",
+     "req": 40,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "30% of Recovery applied Instantly",
+      "25% reduced Charges per use"
+     ]
+    },
+    {
+     "slot": "Flask 2",
+     "rarity": "Magic",
+     "name": "Substantial Gargantuan Mana Flask of the Mixologist",
+     "base": "Substantial Gargantuan Mana Flask of the Mixologist",
+     "req": 40,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "63% increased Amount Recovered",
+      "22% reduced Charges per use"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Kampania: Infernal Legion (od Interludiów)",
+   "acts": [
+    4,
+    5,
+    6
+   ],
+   "note": "Shrine Sceptre z Purity of Fire (Allies deal increased Damage, +2 Minion Skills), Array Buckler, +Minion Skills na hełmie i amulecie.",
+   "slots": [
+    {
+     "slot": "Weapon 1",
+     "rarity": "Rare",
+     "name": "InfernalLegionCampaign",
+     "base": "Shrine Sceptre (Purity of Fire)",
+     "req": 26,
+     "runes": [
+      "Robust Rune"
+     ],
+     "implicits": [
+      [
+       "+9 to Strength",
+       "enchant/rune"
+      ],
+      "Grants Skill: Level 20 Purity of Fire"
+     ],
+     "mods": [
+      "Allies in your Presence deal 40% increased Damage",
+      "+2 to Level of all Minion Skills",
+      "+11 to Intelligence"
+     ]
+    },
+    {
+     "slot": "Weapon 2",
+     "rarity": "Rare",
+     "name": "InfernalLegionCampaign",
+     "base": "Array Buckler",
+     "req": 55,
+     "runes": [
+      "Desert Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "+14% to Fire Resistance",
+       "enchant/rune"
+      ],
+      "Grants Skill: Parry"
+     ],
+     "mods": [
+      "+52 to maximum Life",
+      "+22% to Fire Resistance",
+      "+20% to Cold Resistance"
+     ]
+    },
+    {
+     "slot": "Helmet",
+     "rarity": "Rare",
+     "name": "InfernalLegionCampaign",
+     "base": "Shaded Mask",
+     "req": 52,
+     "runes": [
+      "Desert Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "+14% to Fire Resistance",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+41 to maximum Life",
+      "+1 to Level of all Minion Skills",
+      "+13% to Cold Resistance"
+     ]
+    },
+    {
+     "slot": "Body Armour",
+     "rarity": "Rare",
+     "name": "Campaign",
+     "base": "Clandestine Jacket",
+     "req": 52,
+     "runes": [
+      "Glacial Rune",
+      "Storm Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +40 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +40 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "+14% to Cold Resistance",
+       "enchant/rune"
+      ],
+      [
+       "+14% to Lightning Resistance",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+56 to Evasion Rating",
+      "+19 to maximum Energy Shield",
+      "52% increased Evasion and Energy Shield",
+      "+40 to Spirit",
+      "+23% to Lightning Resistance"
+     ]
+    },
+    {
+     "slot": "Gloves",
+     "rarity": "Rare",
+     "name": "InfernalLegionCampaign",
+     "base": "Furtive Wraps",
+     "req": 52,
+     "runes": [
+      "Storm Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "+14% to Lightning Resistance",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+59 to maximum Life",
+      "+19% to Cold Resistance",
+      "+23% to Lightning Resistance"
+     ]
+    },
+    {
+     "slot": "Boots",
+     "rarity": "Rare",
+     "name": "Campaign",
+     "base": "Velour Shoes",
+     "req": 52,
+     "runes": [
+      "Glacial Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "+14% to Cold Resistance",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "25% increased Movement Speed",
+      "+26% to Cold Resistance"
+     ]
+    },
+    {
+     "slot": "Amulet",
+     "rarity": "Rare",
+     "name": "InfernalLegionCampaign",
+     "base": "Lapis Amulet",
+     "req": 26,
+     "runes": [],
+     "implicits": [
+      "+15 to Intelligence"
+     ],
+     "mods": [
+      "+46 to maximum Life",
+      "+1 to Level of all Minion Skills",
+      "+20 to Dexterity"
+     ]
+    },
+    {
+     "slot": "Ring 1",
+     "rarity": "Rare",
+     "name": "InfernalLegionCampaign",
+     "base": "Amethyst Ring",
+     "req": 39,
+     "runes": [],
+     "implicits": [
+      "+13% to Chaos Resistance"
+     ],
+     "mods": [
+      "+53 to maximum Life",
+      "+21% to Fire Resistance",
+      "+27% to Lightning Resistance"
+     ]
+    },
+    {
+     "slot": "Ring 2",
+     "rarity": "Rare",
+     "name": "InfernalLegionCampaign",
+     "base": "Amethyst Ring",
+     "req": 39,
+     "runes": [],
+     "implicits": [
+      "+13% to Chaos Resistance"
+     ],
+     "mods": [
+      "+53 to maximum Life",
+      "+21% to Fire Resistance",
+      "+27% to Lightning Resistance"
+     ]
+    },
+    {
+     "slot": "Belt",
+     "rarity": "Rare",
+     "name": "Campaign",
+     "base": "Plate Belt",
+     "req": 35,
+     "runes": [],
+     "implicits": [
+      "+180 to Armour",
+      "Has 3 Charm Slot"
+     ],
+     "mods": [
+      "+66 to maximum Life",
+      "+22% to Cold Resistance",
+      "+14% to Chaos Resistance"
+     ]
+    },
+    {
+     "slot": "Charm 1",
+     "rarity": "Magic",
+     "name": "Thawing Charm",
+     "base": "Thawing Charm",
+     "req": 12,
+     "runes": [],
+     "implicits": [
+      "Used when you become Frozen"
+     ],
+     "mods": []
+    },
+    {
+     "slot": "Charm 2",
+     "rarity": "Magic",
+     "name": "Silver Charm",
+     "base": "Silver Charm",
+     "req": 10,
+     "runes": [],
+     "implicits": [
+      "Used when you are affected by a Slow"
+     ],
+     "mods": []
+    },
+    {
+     "slot": "Flask 1",
+     "rarity": "Magic",
+     "name": "Bubbling Ultimate Life Flask of the Distiller",
+     "base": "Bubbling Ultimate Life Flask of the Distiller",
+     "req": 60,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "30% of Recovery applied Instantly",
+      "26% reduced Charges per use"
+     ]
+    },
+    {
+     "slot": "Flask 2",
+     "rarity": "Magic",
+     "name": "Potent Ultimate Mana Flask of the Brewer",
+     "base": "Potent Ultimate Mana Flask of the Brewer",
+     "req": 60,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "74% increased Amount Recovered",
+      "28% reduced Charges per use"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Early Mapping",
+   "acts": [],
+   "note": "Trenchtimbre, Saitha's Spear w drugim zestawie, Blackflame.",
+   "slots": [
+    {
+     "slot": "Weapon 1",
+     "rarity": "Unique",
+     "name": "Trenchtimbre",
+     "base": "Spiked Club",
+     "req": 30,
+     "runes": [
+      "Greater Rebirth Rune"
+     ],
+     "implicits": [
+      [
+       "Gain 35 Life per enemy killed",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: Regenerate 0.4% of maximum Life per second",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "Adds 12 to 35 Physical Damage",
+      "Adds 15 to 25 Physical Damage",
+      "30% increased Attack Speed",
+      "+3 to Level of all Minion Skills",
+      "+2 to Level of all Minion Skills",
+      "Increases and Reductions to Minion Attack Speed also affect you"
+     ]
+    },
+    {
+     "slot": "Weapon 1 Swap",
+     "rarity": "Unique",
+     "name": "Saitha's Spear",
+     "base": "Barbed Spear",
+     "req": 33,
+     "runes": [
+      "Greater Robust Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: Adds 6 to 10 Physical Damage to Attacks",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: Adds 6 to 10 Fire damage to Attacks",
+       "enchant/rune"
+      ],
+      [
+       "+12 to Strength",
+       "enchant/rune"
+      ],
+      "Grants Skill: Spear Throw",
+      "Bleeding you inflict deals Damage 20% faster"
+     ],
+     "mods": [
+      "Adds 26 to 32 Physical Damage",
+      "Adds 41 to 53 Fire Damage",
+      "25% chance to cause Bleeding on Hit",
+      "Aggravating any Bleeding with this Weapon also Aggravates all Ignites on the target",
+      "40% chance to Aggravate Bleeding on Hit"
+     ]
+    },
+    {
+     "slot": "Weapon 2",
+     "rarity": "Rare",
+     "name": "Early",
+     "base": "Shrine Sceptre (Purity of Fire)",
+     "req": 26,
+     "runes": [
+      "Primate Idol"
+     ],
+     "implicits": [
+      [
+       "Allies in your Presence deal 40% increased Damage",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 40% increased Damage while Shapeshifted",
+       "enchant/rune"
+      ],
+      "Grants Skill: Level 20 Purity of Fire"
+     ],
+     "mods": [
+      "42% increased Spirit",
+      "Allies in your Presence deal 58% increased Damage",
+      "+2 to Level of all Minion Skills",
+      "Minions have 29% increased maximum Life"
+     ]
+    },
+    {
+     "slot": "Helmet",
+     "rarity": "Rare",
+     "name": "Early",
+     "base": "Death Mask",
+     "req": 65,
+     "runes": [
+      "Greater Storm Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "+18% to Lightning Resistance",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+68 to maximum Life",
+      "+2 to Level of all Minion Skills",
+      "+28% to Cold Resistance",
+      "Corrupted"
+     ]
+    },
+    {
+     "slot": "Body Armour",
+     "rarity": "Rare",
+     "name": "EarlyMapping",
+     "base": "Sleek Jacket",
+     "req": 65,
+     "runes": [
+      "Greater Iron Rune",
+      "Greater Iron Rune"
+     ],
+     "implicits": [
+      [
+       "36% increased Armour, Evasion and Energy Shield",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +40 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +40 to maximum Mana",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+107 to Evasion Rating",
+      "+33 to maximum Energy Shield",
+      "84% increased Evasion and Energy Shield",
+      "+50 to Spirit",
+      "+30% to Cold Resistance"
+     ]
+    },
+    {
+     "slot": "Gloves",
+     "rarity": "Rare",
+     "name": "Early",
+     "base": "Utility Wraps",
+     "req": 65,
+     "runes": [
+      "Greater Desert Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "+18% to Fire Resistance",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+115 to maximum Life",
+      "+33% to Lightning Resistance",
+      "+22% to Chaos Resistance"
+     ]
+    },
+    {
+     "slot": "Boots",
+     "rarity": "Rare",
+     "name": "Early",
+     "base": "Bladed Shoes",
+     "req": 65,
+     "runes": [
+      "Greater Desert Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "+18% to Fire Resistance",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "30% increased Movement Speed",
+      "+92 to maximum Life",
+      "+17 to Intelligence",
+      "+30% to Fire Resistance"
+     ]
+    },
+    {
+     "slot": "Amulet",
+     "rarity": "Rare",
+     "name": "Early",
+     "base": "Stellar Amulet",
+     "req": 36,
+     "runes": [],
+     "implicits": [
+      [
+       "Allocates Essence Infusion",
+       "enchant"
+      ],
+      "+7 to all Attributes"
+     ],
+     "mods": [
+      "+90 to maximum Life",
+      "+2 to Level of all Minion Skills",
+      "+12 to all Attributes"
+     ]
+    },
+    {
+     "slot": "Ring 1",
+     "rarity": "Unique",
+     "name": "Blackflame",
+     "base": "Amethyst Ring",
+     "req": 20,
+     "runes": [],
+     "implicits": [
+      "+13% to Chaos Resistance"
+     ],
+     "mods": [
+      "30% increased Mana Regeneration Rate",
+      "Ignite you inflict deals Chaos Damage instead of Fire Damage",
+      "50% increased Ignite Magnitude",
+      "100% increased Ignite Magnitude",
+      "50% increased Ignite Duration on Enemies",
+      "75% reduced Ignite Duration on Enemies",
+      "Withered you inflict also increases Fire Damage taken",
+      "Withered does not expire on Enemies Ignited by you"
+     ]
+    },
+    {
+     "slot": "Ring 2",
+     "rarity": "Rare",
+     "name": "Early",
+     "base": "Sapphire Ring",
+     "req": 56,
+     "runes": [],
+     "implicits": [
+      "+30% to Cold Resistance"
+     ],
+     "mods": [
+      "+192 to Evasion Rating",
+      "+94 to maximum Life",
+      "+38% to Cold Resistance",
+      "+38% to Lightning Resistance"
+     ]
+    },
+    {
+     "slot": "Belt",
+     "rarity": "Rare",
+     "name": "Early",
+     "base": "Heavy Belt",
+     "req": 56,
+     "runes": [],
+     "implicits": [
+      "30% increased Stun Threshold",
+      "Has 3 Charm Slot"
+     ],
+     "mods": [
+      "+136 to maximum Life",
+      "+25 to Strength",
+      "+22% to Fire Resistance",
+      "+37% to Lightning Resistance"
+     ]
+    },
+    {
+     "slot": "Charm 1",
+     "rarity": "Magic",
+     "name": "Examiner's Thawing Charm of the Distiller",
+     "base": "Examiner's Thawing Charm of the Distiller",
+     "req": 39,
+     "runes": [],
+     "implicits": [
+      "Used when you become Frozen"
+     ],
+     "mods": [
+      "29% increased Duration",
+      "26% reduced Charges per use"
+     ]
+    },
+    {
+     "slot": "Charm 2",
+     "rarity": "Magic",
+     "name": "Examiner's Silver Charm of the Distiller",
+     "base": "Examiner's Silver Charm of the Distiller",
+     "req": 39,
+     "runes": [],
+     "implicits": [
+      "Used when you are affected by a Slow"
+     ],
+     "mods": [
+      "29% increased Duration",
+      "26% reduced Charges per use"
+     ]
+    },
+    {
+     "slot": "Charm 3",
+     "rarity": "Magic",
+     "name": "Examiner's Dousing Charm of the Distiller",
+     "base": "Examiner's Dousing Charm of the Distiller",
+     "req": 39,
+     "runes": [],
+     "implicits": [
+      "Used when you become Ignited"
+     ],
+     "mods": [
+      "29% increased Duration",
+      "26% reduced Charges per use"
+     ]
+    },
+    {
+     "slot": "Flask 1",
+     "rarity": "Magic",
+     "name": "Bubbling Ultimate Life Flask of the Distiller",
+     "base": "Bubbling Ultimate Life Flask of the Distiller",
+     "req": 60,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "30% of Recovery applied Instantly",
+      "26% reduced Charges per use"
+     ]
+    },
+    {
+     "slot": "Flask 2",
+     "rarity": "Magic",
+     "name": "Potent Ultimate Mana Flask of the Brewer",
+     "base": "Potent Ultimate Mana Flask of the Brewer",
+     "req": 60,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "74% increased Amount Recovered",
+      "28% reduced Charges per use"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Red Maps",
+   "acts": [],
+   "note": "Minions have increased maximum Life na biżuterii.",
+   "slots": [
+    {
+     "slot": "Weapon 1",
+     "rarity": "Unique",
+     "name": "Trenchtimbre",
+     "base": "Spiked Club",
+     "req": 16,
+     "runes": [
+      "Soul Core of Azcapa"
+     ],
+     "implicits": [
+      [
+       "+15 to Spirit",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "Adds 12 to 35 Physical Damage",
+      "Adds 15 to 25 Physical Damage",
+      "30% increased Attack Speed",
+      "+3 to Level of all Minion Skills",
+      "+2 to Level of all Minion Skills",
+      "Increases and Reductions to Minion Attack Speed also affect you"
+     ]
+    },
+    {
+     "slot": "Weapon 1 Swap",
+     "rarity": "Unique",
+     "name": "Saitha's Spear",
+     "base": "Barbed Spear",
+     "req": 33,
+     "runes": [
+      "Greater Robust Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: Adds 6 to 10 Physical Damage to Attacks",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: Adds 6 to 10 Fire damage to Attacks",
+       "enchant/rune"
+      ],
+      [
+       "+12 to Strength",
+       "enchant/rune"
+      ],
+      "Grants Skill: Spear Throw",
+      "Bleeding you inflict deals Damage 20% faster"
+     ],
+     "mods": [
+      "Adds 26 to 32 Physical Damage",
+      "Adds 41 to 53 Fire Damage",
+      "25% chance to cause Bleeding on Hit",
+      "Aggravating any Bleeding with this Weapon also Aggravates all Ignites on the target",
+      "40% chance to Aggravate Bleeding on Hit"
+     ]
+    },
+    {
+     "slot": "Weapon 2",
+     "rarity": "Rare",
+     "name": "Red Maps",
+     "base": "Shrine Sceptre (Purity of Fire)",
+     "req": 44,
+     "runes": [
+      "Primate Idol"
+     ],
+     "implicits": [
+      [
+       "Allies in your Presence deal 40% increased Damage",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 40% increased Damage while Shapeshifted",
+       "enchant/rune"
+      ],
+      "Grants Skill: Level 20 Purity of Fire"
+     ],
+     "mods": [
+      "42% increased Spirit",
+      "Allies in your Presence deal 71% increased Damage",
+      "+3 to Level of all Minion Skills",
+      "Minions have 38% increased maximum Life"
+     ]
+    },
+    {
+     "slot": "Helmet",
+     "rarity": "Rare",
+     "name": "Red Maps",
+     "base": "Grinning Mask",
+     "req": 80,
+     "runes": [
+      "Greater Desert Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "+18% to Fire Resistance",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+70 to Evasion Rating",
+      "+23 to maximum Energy Shield",
+      "76% increased Evasion and Energy Shield",
+      "+168 to maximum Life",
+      "+2 to Level of all Minion Skills",
+      "+37% to Lightning Resistance",
+      "Corrupted"
+     ]
+    },
+    {
+     "slot": "Body Armour",
+     "rarity": "Rare",
+     "name": "Red Maps",
+     "base": "Falconer's Jacket",
+     "req": 75,
+     "runes": [
+      "Craiceann's Rune of Warding",
+      "Soul Core of Ticaba"
+     ],
+     "implicits": [
+      [
+       "Hits against you have 50% reduced Critical Damage Bonus",
+       "enchant/rune"
+      ],
+      [
+       "50% reduced effect of Curses on you",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 8% increased Curse Magnitudes",
+       "enchant/rune"
+      ],
+      "5% increased Movement Speed"
+     ],
+     "mods": [
+      "+133 to Evasion Rating",
+      "+40 to maximum Energy Shield",
+      "129% increased Evasion and Energy Shield",
+      "+30 to maximum Life",
+      "+33% to Cold Resistance",
+      "+23% to Chaos Resistance"
+     ]
+    },
+    {
+     "slot": "Gloves",
+     "rarity": "Rare",
+     "name": "Red Maps",
+     "base": "Vaal Wraps",
+     "req": 75,
+     "runes": [
+      "Soul Core of Tacati"
+     ],
+     "implicits": [
+      [
+       "+13% to Chaos Resistance",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "87% increased Evasion and Energy Shield",
+      "+149 to maximum Life",
+      "+20 to Intelligence",
+      "+34% to Cold Resistance",
+      "+39% to Lightning Resistance"
+     ]
+    },
+    {
+     "slot": "Boots",
+     "rarity": "Rare",
+     "name": "Red Maps",
+     "base": "Quickslip Shoes",
+     "req": 75,
+     "runes": [
+      "Farrul's Rune of the Chase"
+     ],
+     "implicits": [
+      [
+       "5% increased Movement Speed",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 10% increased Cooldown Recovery Rate",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "30% increased Movement Speed",
+      "65% increased Evasion and Energy Shield",
+      "+115 to maximum Life",
+      "+33% to Fire Resistance",
+      "+33% to Cold Resistance"
+     ]
+    },
+    {
+     "slot": "Amulet",
+     "rarity": "Rare",
+     "name": "Red Maps",
+     "base": "Gold Amulet",
+     "req": 60,
+     "runes": [],
+     "implicits": [
+      [
+       "Allocates Warlord Leader",
+       "enchant"
+      ],
+      "20% increased Rarity of Items found"
+     ],
+     "mods": [
+      "25% increased maximum Energy Shield",
+      "+111 to maximum Life",
+      "+3 to Level of all Minion Skills",
+      "+20 to all Attributes"
+     ]
+    },
+    {
+     "slot": "Ring 1",
+     "rarity": "Rare",
+     "name": "Red Maps",
+     "base": "Topaz Ring",
+     "req": 52,
+     "runes": [],
+     "implicits": [
+      "+30% to Lightning Resistance"
+     ],
+     "mods": [
+      "+77 to maximum Life",
+      "+22% to Fire Resistance",
+      "Minions have 21% increased maximum Life",
+      "Minions deal 23% increased Damage"
+     ]
+    },
+    {
+     "slot": "Ring 2",
+     "rarity": "Rare",
+     "name": "Red Maps",
+     "base": "Topaz Ring",
+     "req": 52,
+     "runes": [],
+     "implicits": [
+      "+30% to Lightning Resistance"
+     ],
+     "mods": [
+      "+77 to maximum Life",
+      "+22% to Fire Resistance",
+      "Minions have 21% increased maximum Life",
+      "Minions deal 23% increased Damage"
+     ]
+    },
+    {
+     "slot": "Belt",
+     "rarity": "Rare",
+     "name": "Red Maps",
+     "base": "Heavy Belt",
+     "req": 50,
+     "runes": [],
+     "implicits": [
+      "30% increased Stun Threshold",
+      "Has 3 Charm Slot"
+     ],
+     "mods": [
+      "+110 to maximum Life",
+      "+33% to Cold Resistance",
+      "Minions have 21% increased maximum Life",
+      "Minions have 18% increased Area of Effect"
+     ]
+    },
+    {
+     "slot": "Charm 1",
+     "rarity": "Magic",
+     "name": "Examiner's Thawing Charm of the Distiller",
+     "base": "Examiner's Thawing Charm of the Distiller",
+     "req": 39,
+     "runes": [],
+     "implicits": [
+      "Used when you become Frozen"
+     ],
+     "mods": [
+      "29% increased Duration",
+      "26% reduced Charges per use"
+     ]
+    },
+    {
+     "slot": "Charm 2",
+     "rarity": "Magic",
+     "name": "Examiner's Silver Charm of the Distiller",
+     "base": "Examiner's Silver Charm of the Distiller",
+     "req": 39,
+     "runes": [],
+     "implicits": [
+      "Used when you are affected by a Slow"
+     ],
+     "mods": [
+      "29% increased Duration",
+      "26% reduced Charges per use"
+     ]
+    },
+    {
+     "slot": "Charm 3",
+     "rarity": "Magic",
+     "name": "Examiner's Dousing Charm of the Distiller",
+     "base": "Examiner's Dousing Charm of the Distiller",
+     "req": 39,
+     "runes": [],
+     "implicits": [
+      "Used when you become Ignited"
+     ],
+     "mods": [
+      "29% increased Duration",
+      "26% reduced Charges per use"
+     ]
+    },
+    {
+     "slot": "Flask 1",
+     "rarity": "Magic",
+     "name": "Bubbling Ultimate Life Flask of the Distiller",
+     "base": "Bubbling Ultimate Life Flask of the Distiller",
+     "req": 60,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "30% of Recovery applied Instantly",
+      "26% reduced Charges per use"
+     ]
+    },
+    {
+     "slot": "Flask 2",
+     "rarity": "Magic",
+     "name": "Potent Ultimate Mana Flask of the Brewer",
+     "base": "Potent Ultimate Mana Flask of the Brewer",
+     "req": 60,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "74% increased Amount Recovered",
+      "28% reduced Charges per use"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Endgame: osy",
+   "acts": [],
+   "note": "Tasalian Focus, Kalandra's Touch, Energy Shield.",
+   "slots": [
+    {
+     "slot": "Weapon 1",
+     "rarity": "Rare",
+     "name": "Endgame",
+     "base": "Shrine Sceptre (Purity of Fire)",
+     "req": 62,
+     "runes": [
+      "Primate Idol"
+     ],
+     "implicits": [
+      [
+       "Allies in your Presence deal 40% increased Damage",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 40% increased Damage while Shapeshifted",
+       "enchant/rune"
+      ],
+      "Grants Skill: Level 20 Purity of Fire"
+     ],
+     "mods": [
+      "54% increased Spirit",
+      "Allies in your Presence deal 97% increased Damage",
+      "+4 to Level of all Minion Skills",
+      "Minions have 44% increased maximum Life",
+      "Minions have 49% Increased Magnitude of Damaging Ailments"
+     ]
+    },
+    {
+     "slot": "Weapon 1 Swap",
+     "rarity": "Unique",
+     "name": "Saitha's Spear",
+     "base": "Barbed Spear",
+     "req": 33,
+     "runes": [
+      "Soul Core of Quipolatl"
+     ],
+     "implicits": [
+      [
+       "5% increased Attack Speed",
+       "enchant/rune"
+      ],
+      "Grants Skill: Spear Throw",
+      "Bleeding you inflict deals Damage 20% faster"
+     ],
+     "mods": [
+      "Adds 26 to 32 Physical Damage",
+      "Adds 41 to 53 Fire Damage",
+      "25% chance to cause Bleeding on Hit",
+      "Aggravating any Bleeding with this Weapon also Aggravates all Ignites on the target",
+      "40% chance to Aggravate Bleeding on Hit",
+      "Corrupted"
+     ]
+    },
+    {
+     "slot": "Weapon 2",
+     "rarity": "Rare",
+     "name": "Endgame",
+     "base": "Tasalian Focus",
+     "req": 80,
+     "runes": [
+      "Greater Iron Rune"
+     ],
+     "implicits": [
+      [
+       "18% increased Armour, Evasion and Energy Shield",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+76 to maximum Energy Shield",
+      "125% increased Energy Shield",
+      "+31 to maximum Mana",
+      "+39% to Fire Resistance",
+      [
+       "+2 to Level of all Minion Skills",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Weapon 2 Swap",
+     "rarity": "Rare",
+     "name": "EndgameExposure",
+     "base": "Tasalian Focus",
+     "req": 80,
+     "runes": [
+      "Greater Desert Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "+18% to Fire Resistance",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+64 to maximum Energy Shield",
+      "76% increased Energy Shield",
+      "+25% to Fire Resistance",
+      "50% Increased Exposure Effect"
+     ]
+    },
+    {
+     "slot": "Helmet",
+     "rarity": "Rare",
+     "name": "Endgame",
+     "base": "Ancestral Tiara",
+     "req": 80,
+     "runes": [
+      "Idol of Ralakesh"
+     ],
+     "implicits": [
+      [
+       "Bonded: Minions Revive 8% faster",
+       "enchant/rune"
+      ],
+      [
+       "8% increased Reservation Efficiency of Minion Skills",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+57 to maximum Energy Shield",
+      "126% increased Energy Shield",
+      "+31 to maximum Mana",
+      "18% increased Rarity of Items found",
+      "+2 to Level of all Minion Skills",
+      "+34% to Cold Resistance",
+      "Corrupted"
+     ]
+    },
+    {
+     "slot": "Body Armour",
+     "rarity": "Rare",
+     "name": "Endgame",
+     "base": "Falconer's Jacket",
+     "req": 75,
+     "runes": [
+      "Craiceann's Rune of Warding",
+      "Soul Core of Ticaba"
+     ],
+     "implicits": [
+      [
+       "Hits against you have 50% reduced Critical Damage Bonus",
+       "enchant/rune"
+      ],
+      [
+       "50% reduced effect of Curses on you",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 8% increased Curse Magnitudes",
+       "enchant/rune"
+      ],
+      "5% increased Movement Speed"
+     ],
+     "mods": [
+      "+147 to Evasion Rating",
+      "+44 to maximum Energy Shield",
+      "104% increased Evasion and Energy Shield",
+      "+55 to Spirit",
+      "+26 to Intelligence",
+      "+38% to Lightning Resistance",
+      "Hits against you have 50% reduced Critical Damage Bonus"
+     ]
+    },
+    {
+     "slot": "Gloves",
+     "rarity": "Rare",
+     "name": "Endgame",
+     "base": "Secured Wraps",
+     "req": 80,
+     "runes": [
+      "Cadigan's Epiphany"
+     ],
+     "implicits": [
+      [
+       "Destroys all Augment Sockets on the item to create a Jewel Socket",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+67 to Evasion Rating",
+      "+22 to maximum Energy Shield",
+      "128% increased Evasion and Energy Shield",
+      "+40 to maximum Life",
+      "18% increased Rarity of Items found",
+      "+28% to Cold Resistance",
+      "+33% to Lightning Resistance"
+     ]
+    },
+    {
+     "slot": "Gloves Jewel Socket 1",
+     "rarity": "Rare",
+     "name": "Presence + AoE Deli",
+     "base": "Ruby",
+     "req": 0,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "25% increased Presence Area of Effect",
+      "Minions have 8% increased Area of Effect",
+      "60% increased Effect of Prefixes"
+     ]
+    },
+    {
+     "slot": "Boots",
+     "rarity": "Rare",
+     "name": "Endgame",
+     "base": "Daggerfoot Shoes",
+     "req": 80,
+     "runes": [
+      "Farrul's Rune of the Chase"
+     ],
+     "implicits": [
+      [
+       "5% increased Movement Speed",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 10% increased Cooldown Recovery Rate",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "35% increased Movement Speed",
+      "+64 to Evasion Rating",
+      "+21 to maximum Energy Shield",
+      "90% increased Evasion and Energy Shield",
+      "15% increased Rarity of Items found",
+      "+38% to Cold Resistance"
+     ]
+    },
+    {
+     "slot": "Amulet",
+     "rarity": "Rare",
+     "name": "Endgame",
+     "base": "Gold Amulet",
+     "req": 60,
+     "runes": [],
+     "implicits": [
+      [
+       "Allocates Gigantic Following",
+       "enchant"
+      ],
+      "20% increased Rarity of Items found"
+     ],
+     "mods": [
+      "43% increased maximum Energy Shield",
+      "+45 to Spirit",
+      "+3 to Level of all Minion Skills",
+      "+20 to all Attributes",
+      "30% increased Global Armour, Evasion and Energy Shield"
+     ]
+    },
+    {
+     "slot": "Ring 1",
+     "rarity": "Rare",
+     "name": "Endgame",
+     "base": "Topaz Ring",
+     "req": 38,
+     "runes": [],
+     "implicits": [
+      "+30% to Lightning Resistance"
+     ],
+     "mods": [
+      "14% increased Rarity of Items found",
+      "+27% to Fire Resistance",
+      "Minions have 18% increased maximum Life",
+      "Minions deal 18% increased Damage",
+      "Minions Have 40% Increased Magnitude of Damaging Ailments"
+     ]
+    },
+    {
+     "slot": "Ring 2",
+     "rarity": "Unique",
+     "name": "Kalandra's Touch",
+     "base": "Ring",
+     "req": 0,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "Reflects opposite Ring",
+      "Mirrored"
+     ]
+    },
+    {
+     "slot": "Belt",
+     "rarity": "Rare",
+     "name": "Endgame",
+     "base": "Heavy Belt",
+     "req": 61,
+     "runes": [],
+     "implicits": [
+      "30% increased Stun Threshold",
+      "Has 3 Charm Slot"
+     ],
+     "mods": [
+      "+33% to Cold Resistance",
+      "Minions have 26% increased maximum Life",
+      "Minions have 16% increased Movement Speed",
+      "Minions have 24% increased Area of Effect"
+     ]
+    },
+    {
+     "slot": "Charm 1",
+     "rarity": "Magic",
+     "name": "Experimenter's Thawing Charm of the Chemist",
+     "base": "Experimenter's Thawing Charm of the Chemist",
+     "req": 66,
+     "runes": [],
+     "implicits": [
+      "Used when you become Frozen"
+     ],
+     "mods": [
+      "40% increased Duration",
+      "32% reduced Charges per use"
+     ]
+    },
+    {
+     "slot": "Charm 2",
+     "rarity": "Unique",
+     "name": "The Fall of the Axe",
+     "base": "Silver Charm",
+     "req": 10,
+     "runes": [],
+     "implicits": [
+      "Used when you are affected by a Slow"
+     ],
+     "mods": [
+      "Grants Onslaught during effect"
+     ]
+    },
+    {
+     "slot": "Charm 3",
+     "rarity": "Unique",
+     "name": "Rite of Passage",
+     "base": "Golden Charm",
+     "req": 50,
+     "runes": [],
+     "implicits": [
+      "Used when you kill a Rare or Unique enemy"
+     ],
+     "mods": [
+      "Possessed by Spirit Of The Bear for 15 seconds on use",
+      "Possessed by Spirit Of The Boar for 15 seconds on use",
+      "Possessed by Spirit Of The Cat for 15 seconds on use",
+      "Possessed by Spirit Of The Owl for 15 seconds on use",
+      "Possessed by Spirit Of The Ox for 15 seconds on use",
+      "Possessed by Spirit Of The Primate for 15 seconds on use",
+      "Possessed by Spirit Of The Serpent for 15 seconds on use",
+      "Possessed by Spirit Of The Stag for 15 seconds on use",
+      "Possessed by Spirit Of The Wolf for 15 seconds on use"
+     ]
+    },
+    {
+     "slot": "Flask 2",
+     "rarity": "Unique",
+     "name": "Lavianga's Spirits",
+     "base": "Gargantuan Mana Flask",
+     "req": 49,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "70% reduced Amount Recovered"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Endgame: żółw",
+   "acts": [],
+   "note": "Tasalian Focus, Kalandra's Touch, Energy Shield.",
+   "slots": [
+    {
+     "slot": "Weapon 1",
+     "rarity": "Rare",
+     "name": "Endgame",
+     "base": "Shrine Sceptre (Purity of Fire)",
+     "req": 62,
+     "runes": [
+      "Primate Idol"
+     ],
+     "implicits": [
+      [
+       "Allies in your Presence deal 40% increased Damage",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 40% increased Damage while Shapeshifted",
+       "enchant/rune"
+      ],
+      "Grants Skill: Level 20 Purity of Fire"
+     ],
+     "mods": [
+      "54% increased Spirit",
+      "Allies in your Presence deal 97% increased Damage",
+      "+4 to Level of all Minion Skills",
+      "Minions have 44% increased maximum Life",
+      "Minions have 49% Increased Magnitude of Damaging Ailments"
+     ]
+    },
+    {
+     "slot": "Weapon 1 Swap",
+     "rarity": "Unique",
+     "name": "Saitha's Spear",
+     "base": "Barbed Spear",
+     "req": 33,
+     "runes": [
+      "Soul Core of Quipolatl"
+     ],
+     "implicits": [
+      [
+       "5% increased Attack Speed",
+       "enchant/rune"
+      ],
+      "Grants Skill: Spear Throw",
+      "Bleeding you inflict deals Damage 20% faster"
+     ],
+     "mods": [
+      "Adds 26 to 32 Physical Damage",
+      "Adds 41 to 53 Fire Damage",
+      "25% chance to cause Bleeding on Hit",
+      "Aggravating any Bleeding with this Weapon also Aggravates all Ignites on the target",
+      "40% chance to Aggravate Bleeding on Hit",
+      "Corrupted"
+     ]
+    },
+    {
+     "slot": "Weapon 2",
+     "rarity": "Rare",
+     "name": "Endgame",
+     "base": "Tasalian Focus",
+     "req": 80,
+     "runes": [
+      "Greater Iron Rune"
+     ],
+     "implicits": [
+      [
+       "18% increased Armour, Evasion and Energy Shield",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+76 to maximum Energy Shield",
+      "125% increased Energy Shield",
+      "+31 to maximum Mana",
+      "+39% to Fire Resistance",
+      [
+       "+2 to Level of all Minion Skills",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Weapon 2 Swap",
+     "rarity": "Rare",
+     "name": "EndgameExposure",
+     "base": "Tasalian Focus",
+     "req": 80,
+     "runes": [
+      "Greater Desert Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "+18% to Fire Resistance",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+64 to maximum Energy Shield",
+      "76% increased Energy Shield",
+      "+25% to Fire Resistance",
+      "50% Increased Exposure Effect"
+     ]
+    },
+    {
+     "slot": "Helmet",
+     "rarity": "Rare",
+     "name": "Endgame",
+     "base": "Ancestral Tiara",
+     "req": 80,
+     "runes": [
+      "Idol of Ralakesh"
+     ],
+     "implicits": [
+      [
+       "Bonded: Minions Revive 8% faster",
+       "enchant/rune"
+      ],
+      [
+       "8% increased Reservation Efficiency of Minion Skills",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+57 to maximum Energy Shield",
+      "126% increased Energy Shield",
+      "+31 to maximum Mana",
+      "18% increased Rarity of Items found",
+      "+2 to Level of all Minion Skills",
+      "+34% to Cold Resistance",
+      "Corrupted"
+     ]
+    },
+    {
+     "slot": "Body Armour",
+     "rarity": "Rare",
+     "name": "Endgame",
+     "base": "Falconer's Jacket",
+     "req": 75,
+     "runes": [
+      "Craiceann's Rune of Warding",
+      "Soul Core of Ticaba"
+     ],
+     "implicits": [
+      [
+       "Hits against you have 50% reduced Critical Damage Bonus",
+       "enchant/rune"
+      ],
+      [
+       "50% reduced effect of Curses on you",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 8% increased Curse Magnitudes",
+       "enchant/rune"
+      ],
+      "5% increased Movement Speed"
+     ],
+     "mods": [
+      "+147 to Evasion Rating",
+      "+44 to maximum Energy Shield",
+      "104% increased Evasion and Energy Shield",
+      "+55 to Spirit",
+      "+26 to Intelligence",
+      "+38% to Lightning Resistance",
+      "Hits against you have 50% reduced Critical Damage Bonus"
+     ]
+    },
+    {
+     "slot": "Gloves",
+     "rarity": "Rare",
+     "name": "Endgame",
+     "base": "Secured Wraps",
+     "req": 80,
+     "runes": [
+      "Cadigan's Epiphany"
+     ],
+     "implicits": [
+      [
+       "Destroys all Augment Sockets on the item to create a Jewel Socket",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+67 to Evasion Rating",
+      "+22 to maximum Energy Shield",
+      "128% increased Evasion and Energy Shield",
+      "+40 to maximum Life",
+      "18% increased Rarity of Items found",
+      "+28% to Cold Resistance",
+      "+33% to Lightning Resistance"
+     ]
+    },
+    {
+     "slot": "Gloves Jewel Socket 1",
+     "rarity": "Rare",
+     "name": "Presence + AoE Deli",
+     "base": "Ruby",
+     "req": 0,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "25% increased Presence Area of Effect",
+      "Minions have 8% increased Area of Effect",
+      "60% increased Effect of Prefixes"
+     ]
+    },
+    {
+     "slot": "Boots",
+     "rarity": "Rare",
+     "name": "Endgame",
+     "base": "Daggerfoot Shoes",
+     "req": 80,
+     "runes": [
+      "Farrul's Rune of the Chase"
+     ],
+     "implicits": [
+      [
+       "5% increased Movement Speed",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 10% increased Cooldown Recovery Rate",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "35% increased Movement Speed",
+      "+64 to Evasion Rating",
+      "+21 to maximum Energy Shield",
+      "90% increased Evasion and Energy Shield",
+      "15% increased Rarity of Items found",
+      "+38% to Cold Resistance"
+     ]
+    },
+    {
+     "slot": "Amulet",
+     "rarity": "Rare",
+     "name": "Endgame",
+     "base": "Gold Amulet",
+     "req": 60,
+     "runes": [],
+     "implicits": [
+      [
+       "Allocates Gigantic Following",
+       "enchant"
+      ],
+      "20% increased Rarity of Items found"
+     ],
+     "mods": [
+      "43% increased maximum Energy Shield",
+      "+45 to Spirit",
+      "+3 to Level of all Minion Skills",
+      "+20 to all Attributes",
+      "30% increased Global Armour, Evasion and Energy Shield"
+     ]
+    },
+    {
+     "slot": "Ring 1",
+     "rarity": "Rare",
+     "name": "Endgame",
+     "base": "Topaz Ring",
+     "req": 38,
+     "runes": [],
+     "implicits": [
+      "+30% to Lightning Resistance"
+     ],
+     "mods": [
+      "14% increased Rarity of Items found",
+      "+27% to Fire Resistance",
+      "Minions have 18% increased maximum Life",
+      "Minions deal 18% increased Damage",
+      "Minions Have 40% Increased Magnitude of Damaging Ailments"
+     ]
+    },
+    {
+     "slot": "Ring 2",
+     "rarity": "Unique",
+     "name": "Kalandra's Touch",
+     "base": "Ring",
+     "req": 0,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "Reflects opposite Ring",
+      "Mirrored"
+     ]
+    },
+    {
+     "slot": "Belt",
+     "rarity": "Rare",
+     "name": "Endgame",
+     "base": "Heavy Belt",
+     "req": 61,
+     "runes": [],
+     "implicits": [
+      "30% increased Stun Threshold",
+      "Has 3 Charm Slot"
+     ],
+     "mods": [
+      "+33% to Cold Resistance",
+      "Minions have 26% increased maximum Life",
+      "Minions have 16% increased Movement Speed",
+      "Minions have 24% increased Area of Effect"
+     ]
+    },
+    {
+     "slot": "Charm 1",
+     "rarity": "Magic",
+     "name": "Experimenter's Thawing Charm of the Chemist",
+     "base": "Experimenter's Thawing Charm of the Chemist",
+     "req": 66,
+     "runes": [],
+     "implicits": [
+      "Used when you become Frozen"
+     ],
+     "mods": [
+      "40% increased Duration",
+      "32% reduced Charges per use"
+     ]
+    },
+    {
+     "slot": "Charm 2",
+     "rarity": "Unique",
+     "name": "The Fall of the Axe",
+     "base": "Silver Charm",
+     "req": 10,
+     "runes": [],
+     "implicits": [
+      "Used when you are affected by a Slow"
+     ],
+     "mods": [
+      "Grants Onslaught during effect"
+     ]
+    },
+    {
+     "slot": "Charm 3",
+     "rarity": "Unique",
+     "name": "Rite of Passage",
+     "base": "Golden Charm",
+     "req": 50,
+     "runes": [],
+     "implicits": [
+      "Used when you kill a Rare or Unique enemy"
+     ],
+     "mods": [
+      "Possessed by Spirit Of The Bear for 15 seconds on use",
+      "Possessed by Spirit Of The Boar for 15 seconds on use",
+      "Possessed by Spirit Of The Cat for 15 seconds on use",
+      "Possessed by Spirit Of The Owl for 15 seconds on use",
+      "Possessed by Spirit Of The Ox for 15 seconds on use",
+      "Possessed by Spirit Of The Primate for 15 seconds on use",
+      "Possessed by Spirit Of The Serpent for 15 seconds on use",
+      "Possessed by Spirit Of The Stag for 15 seconds on use",
+      "Possessed by Spirit Of The Wolf for 15 seconds on use"
+     ]
+    },
+    {
+     "slot": "Flask 2",
+     "rarity": "Unique",
+     "name": "Lavianga's Spirits",
+     "base": "Gargantuan Mana Flask",
+     "req": 49,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "70% reduced Amount Recovered"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Aspiracyjny: osy",
+   "acts": [],
+   "note": "Najdroższa wersja (Mageblood).",
+   "slots": [
+    {
+     "slot": "Weapon 1",
+     "rarity": "Rare",
+     "name": "Victory Chant",
+     "base": "Shrine Sceptre",
+     "req": 65,
+     "runes": [
+      "Primate Idol",
+      "Rune of the Hunt"
+     ],
+     "implicits": [
+      [
+       "Allies in your Presence deal 40% increased Damage",
+       "enchant/rune"
+      ],
+      [
+       "Companions deal 30% increased Damage",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 40% increased Damage while Shapeshifted",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 8% increased Mana Recovery rate while your Companion is in your Presence",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      [
+       "+4 to Level of all Minion Skills",
+       "fractured"
+      ],
+      "62% increased Spirit",
+      "+103 to maximum Mana",
+      [
+       "Allies in your Presence deal 119% increased Damage",
+       "desecrated"
+      ],
+      "Minions have 49% increased maximum Life",
+      "Grants Skill: Level 18 Purity of Fire",
+      [
+       "Minions have 44% increased Magnitude of Damaging Ailments",
+       "crafted"
+      ]
+     ]
+    },
+    {
+     "slot": "Weapon 1 Swap",
+     "rarity": "Unique",
+     "name": "Saitha's Spear",
+     "base": "Barbed Spear",
+     "req": 33,
+     "runes": [
+      "Soul Core of Azcapa",
+      "Soul Core of Quipolatl"
+     ],
+     "implicits": [
+      [
+       "+15 to Spirit",
+       "enchant/rune"
+      ],
+      [
+       "5% increased Attack Speed",
+       "enchant/rune"
+      ],
+      "Bleeding you inflict deals Damage 12% faster",
+      "Grants Skill: Spear Throw"
+     ],
+     "mods": [
+      "Adds 16 to 27 Physical Damage",
+      "Adds 35 to 52 Fire Damage",
+      "40% chance to Aggravate Bleeding on Hit",
+      [
+       "Hits with this Weapon have Culling Strike against Bleeding Enemies",
+       "mutated"
+      ],
+      "Corrupted"
+     ]
+    },
+    {
+     "slot": "Weapon 2",
+     "rarity": "Rare",
+     "name": "Pain Barrier",
+     "base": "Tasalian Focus",
+     "req": 80,
+     "runes": [
+      "Perfect Iron Rune",
+      "Perfect Iron Rune"
+     ],
+     "implicits": [
+      [
+       "40% increased Armour, Evasion and Energy Shield",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +40 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +40 to maximum Mana",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      [
+       "+37% to Fire Resistance",
+       "fractured"
+      ],
+      "+90 to maximum Energy Shield",
+      "135% increased Energy Shield",
+      "+35 to maximum Mana",
+      "+32% to Cold Resistance",
+      [
+       "+2 to Level of all Minion Skills",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Weapon 2 Swap",
+     "rarity": "Rare",
+     "name": "Viper Refuge",
+     "base": "Tasalian Focus",
+     "req": 80,
+     "runes": [
+      "Perfect Glacial Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "+22% to Cold Resistance",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+80 to maximum Energy Shield",
+      "99% increased Energy Shield",
+      "41% increased Energy Shield",
+      "+35% to Fire Resistance",
+      [
+       "+33% to Fire Resistance",
+       "desecrated"
+      ],
+      "+39 to maximum Mana",
+      [
+       "49% increased Exposure Effect",
+       "crafted"
+      ]
+     ]
+    },
+    {
+     "slot": "Helmet",
+     "rarity": "Rare",
+     "name": "Honour Star",
+     "base": "Ancestral Tiara",
+     "req": 80,
+     "runes": [
+      "Idol of Egrin",
+      "Raven-Touched Shard"
+     ],
+     "implicits": [
+      [
+       "Bonded: 20% increased Area of Effect of Curses",
+       "enchant/rune"
+      ],
+      [
+       "Enemies you Curse take 6% increased Damage",
+       "enchant/rune"
+      ],
+      [
+       "Raven-Touched",
+       "enchant/rune"
+      ],
+      [
+       "Allocates Warlord Leader",
+       "enchant"
+      ]
+     ],
+     "mods": [
+      "+69 to maximum Energy Shield",
+      "99% increased Energy Shield",
+      [
+       "41% increased Energy Shield",
+       "desecrated"
+      ],
+      "+2 to Level of all Minion Skills",
+      "+31 to Intelligence",
+      [
+       "+39 to maximum Mana",
+       "desecrated"
+      ],
+      [
+       "17% increased Rarity of Items found",
+       "crafted"
+      ]
+     ]
+    },
+    {
+     "slot": "Body Armour",
+     "rarity": "Rare",
+     "name": "Rift Pelt",
+     "base": "Sacrificial Regalia",
+     "req": 65,
+     "runes": [
+      "Soul Core of Ticaba",
+      "Craiceann's Rune of Warding"
+     ],
+     "implicits": [
+      [
+       "Hits against you have 50% reduced Critical Damage Bonus",
+       "enchant/rune"
+      ],
+      [
+       "50% reduced effect of Curses on you",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 8% increased Curse Magnitudes",
+       "enchant/rune"
+      ],
+      "+1 to Level of all Corrupted Skill Gems"
+     ],
+     "mods": [
+      [
+       "Gain Deflection Rating equal to 26% of Evasion Rating",
+       "fractured"
+      ],
+      "+160 to Evasion Rating",
+      "+48 to maximum Energy Shield",
+      "107% increased Armour, Evasion and Energy Shield",
+      "Hits against you have 50% reduced Critical Damage Bonus",
+      "+42% to Lightning Resistance",
+      "13% of Physical Damage from Hits taken as Chaos Damage"
+     ]
+    },
+    {
+     "slot": "Gloves",
+     "rarity": "Rare",
+     "name": "Vortex Fist",
+     "base": "Secured Wraps",
+     "req": 80,
+     "runes": [
+      "Cadigan's Epiphany"
+     ],
+     "implicits": [
+      [
+       "Destroys all Augment Sockets on the item to create a Jewel Socket",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+77 to Evasion Rating",
+      "35% increased Evasion and Energy Shield",
+      [
+       "100% increased Evasion and Energy Shield",
+       "desecrated"
+      ],
+      "+45% to Cold Resistance",
+      "Gain Deflection Rating equal to 23% of Evasion Rating",
+      "+25 to maximum Energy Shield",
+      "+41 to maximum Life",
+      [
+       "16% increased Rarity of Items found",
+       "crafted"
+      ]
+     ]
+    },
+    {
+     "slot": "Gloves Jewel Socket 1",
+     "rarity": "Rare",
+     "name": "AspirationalPresence",
+     "base": "Ruby",
+     "req": 0,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "Minions have 15% increased maximum Life",
+      "25% increased Presence Area of Effect",
+      "Minions have 8% increased Area of Effect",
+      "+1 Prefix Modifier allowed",
+      "60% increased Effect of Prefixes"
+     ]
+    },
+    {
+     "slot": "Boots",
+     "rarity": "Rare",
+     "name": "Cataclysm Stride",
+     "base": "Daggerfoot Shoes",
+     "req": 80,
+     "runes": [
+      "Farrul's Rune of the Chase",
+      "Jiquani's Thesis"
+     ],
+     "implicits": [
+      [
+       "5% increased Movement Speed",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 10% increased Cooldown Recovery Rate",
+       "enchant/rune"
+      ],
+      [
+       "Increases and Reductions to Movement Speed also",
+       "enchant/rune"
+      ],
+      [
+       "apply to Energy Shield Recharge Rate",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      [
+       "+77 to Evasion Rating",
+       "fractured"
+      ],
+      [
+       "+24 to maximum Energy Shield",
+       "fractured"
+      ],
+      "35% increased Movement Speed",
+      [
+       "97% increased Evasion and Energy Shield",
+       "desecrated"
+      ],
+      "+35% to Fire Resistance",
+      "Gain Deflection Rating equal to 23% of Evasion Rating",
+      [
+       "17% increased Rarity of Items found",
+       "crafted"
+      ],
+      "Corrupted"
+     ]
+    },
+    {
+     "slot": "Amulet",
+     "rarity": "Rare",
+     "name": "Bramble Choker",
+     "base": "Gold Amulet",
+     "req": 60,
+     "runes": [],
+     "implicits": [
+      [
+       "Allocates Gigantic Following",
+       "enchant"
+      ],
+      "20% increased Rarity of Items found"
+     ],
+     "mods": [
+      [
+       "48% increased maximum Energy Shield",
+       "fractured"
+      ],
+      "+3 to Level of all Minion Skills",
+      "+19 to all Attributes",
+      "+35% to Cold Resistance",
+      [
+       "20% increased Deflection Rating",
+       "desecrated"
+      ],
+      [
+       "30% increased Global Armour, Evasion and Energy Shield",
+       "crafted"
+      ]
+     ]
+    },
+    {
+     "slot": "Ring 1",
+     "rarity": "Rare",
+     "name": "Rapture Whorl",
+     "base": "Gold Ring",
+     "req": 53,
+     "runes": [],
+     "implicits": [
+      "13% increased Rarity of Items found"
+     ],
+     "mods": [
+      "+14% to all Elemental Resistances",
+      "+35% to Lightning Resistance",
+      "Minions have 26% increased maximum Life",
+      "Minions deal 24% increased Damage",
+      "Minions have +18% to all Elemental Resistances",
+      [
+       "Minions have 43% increased Magnitude of Damaging Ailments",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Ring 2",
+     "rarity": "Unique",
+     "name": "Kalandra's Touch",
+     "base": "Ring",
+     "req": 0,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "Reflects opposite Ring",
+      "Mirrored"
+     ]
+    },
+    {
+     "slot": "Belt",
+     "rarity": "Unique",
+     "name": "Mageblood",
+     "base": "Utility Belt",
+     "req": 55,
+     "runes": [],
+     "implicits": [
+      "20% of Flask Recovery applied Instantly",
+      "Has 3 Charm Slots"
+     ],
+     "mods": [
+      "All Mage's Legacies have 50% increased effect per duplicate Mage's Legacy you have",
+      "Legacy of Quicksilver",
+      "Legacy of Jade",
+      "Legacy of Gold",
+      "Legacy of Stibnite"
+     ]
+    },
+    {
+     "slot": "Charm 1",
+     "rarity": "Magic",
+     "name": "Experimenter's Thawing Charm of the Chemist",
+     "base": "Experimenter's Thawing Charm of the Chemist",
+     "req": 66,
+     "runes": [],
+     "implicits": [
+      "Used when you become Frozen"
+     ],
+     "mods": [
+      "40% increased Duration",
+      "32% reduced Charges per use"
+     ]
+    },
+    {
+     "slot": "Charm 2",
+     "rarity": "Unique",
+     "name": "The Fall of the Axe",
+     "base": "Silver Charm",
+     "req": 10,
+     "runes": [],
+     "implicits": [
+      "Used when you are affected by a Slow"
+     ],
+     "mods": [
+      "Grants Onslaught during effect"
+     ]
+    },
+    {
+     "slot": "Charm 3",
+     "rarity": "Unique",
+     "name": "Rite of Passage",
+     "base": "Golden Charm",
+     "req": 50,
+     "runes": [],
+     "implicits": [
+      "Used when you kill a Rare or Unique enemy"
+     ],
+     "mods": [
+      "Possessed by Spirit Of The Bear for 15 seconds on use",
+      "Possessed by Spirit Of The Boar for 15 seconds on use",
+      "Possessed by Spirit Of The Cat for 15 seconds on use",
+      "Possessed by Spirit Of The Owl for 15 seconds on use",
+      "Possessed by Spirit Of The Ox for 15 seconds on use",
+      "Possessed by Spirit Of The Primate for 15 seconds on use",
+      "Possessed by Spirit Of The Serpent for 15 seconds on use",
+      "Possessed by Spirit Of The Stag for 15 seconds on use",
+      "Possessed by Spirit Of The Wolf for 15 seconds on use"
+     ]
+    },
+    {
+     "slot": "Flask 2",
+     "rarity": "Unique",
+     "name": "Lavianga's Spirits",
+     "base": "Gargantuan Mana Flask",
+     "req": 49,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "70% reduced Amount Recovered"
+     ]
+    },
+    {
+     "slot": "Arm 1",
+     "rarity": "Normal",
+     "name": "Deflective Arm",
+     "base": "Deflective Arm",
+     "req": 0,
+     "runes": [],
+     "implicits": [
+      "10% increased Deflection Rating"
+     ],
+     "mods": []
+    },
+    {
+     "slot": "Arm 2",
+     "rarity": "Normal",
+     "name": "Commanding Arm",
+     "base": "Commanding Arm",
+     "req": 0,
+     "runes": [],
+     "implicits": [
+      "25% increased Presence Area of Effect"
+     ],
+     "mods": []
+    },
+    {
+     "slot": "Leg 1",
+     "rarity": "Normal",
+     "name": "Evasive Leg",
+     "base": "Evasive Leg",
+     "req": 0,
+     "runes": [],
+     "implicits": [
+      "30% increased Evasion Rating"
+     ],
+     "mods": []
+    },
+    {
+     "slot": "Leg 2",
+     "rarity": "Normal",
+     "name": "Sturdy Leg",
+     "base": "Sturdy Leg",
+     "req": 0,
+     "runes": [],
+     "implicits": [
+      "25% increased Stun Threshold"
+     ],
+     "mods": []
+    }
+   ]
+  },
+  {
+   "t": "Aspiracyjny: żółw",
+   "acts": [],
+   "note": "Najdroższa wersja (Mageblood).",
+   "slots": [
+    {
+     "slot": "Weapon 1",
+     "rarity": "Rare",
+     "name": "Victory Chant",
+     "base": "Shrine Sceptre",
+     "req": 65,
+     "runes": [
+      "Primate Idol",
+      "Rune of the Hunt"
+     ],
+     "implicits": [
+      [
+       "Allies in your Presence deal 40% increased Damage",
+       "enchant/rune"
+      ],
+      [
+       "Companions deal 30% increased Damage",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 40% increased Damage while Shapeshifted",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 8% increased Mana Recovery rate while your Companion is in your Presence",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      [
+       "+4 to Level of all Minion Skills",
+       "fractured"
+      ],
+      "62% increased Spirit",
+      "+103 to maximum Mana",
+      [
+       "Allies in your Presence deal 119% increased Damage",
+       "desecrated"
+      ],
+      "Minions have 49% increased maximum Life",
+      "Grants Skill: Level 18 Purity of Fire",
+      [
+       "Minions have 44% increased Magnitude of Damaging Ailments",
+       "crafted"
+      ]
+     ]
+    },
+    {
+     "slot": "Weapon 1 Swap",
+     "rarity": "Unique",
+     "name": "Saitha's Spear",
+     "base": "Barbed Spear",
+     "req": 33,
+     "runes": [
+      "Soul Core of Quipolatl",
+      "Soul Core of Quipolatl"
+     ],
+     "implicits": [
+      [
+       "10% increased Attack Speed",
+       "enchant/rune"
+      ],
+      "Bleeding you inflict deals Damage 11% faster",
+      "Grants Skill: Spear Throw"
+     ],
+     "mods": [
+      "Adds 11 to 24 Physical Damage",
+      "Adds 33 to 48 Fire Damage",
+      "25% chance to cause Bleeding on Hit",
+      "45% chance to Aggravate Bleeding on Hit",
+      "Corrupted"
+     ]
+    },
+    {
+     "slot": "Weapon 2",
+     "rarity": "Rare",
+     "name": "Pain Barrier",
+     "base": "Tasalian Focus",
+     "req": 80,
+     "runes": [
+      "Perfect Iron Rune",
+      "Perfect Iron Rune"
+     ],
+     "implicits": [
+      [
+       "40% increased Armour, Evasion and Energy Shield",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +40 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +40 to maximum Mana",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      [
+       "+37% to Fire Resistance",
+       "fractured"
+      ],
+      "+90 to maximum Energy Shield",
+      "135% increased Energy Shield",
+      "+35 to maximum Mana",
+      "+32% to Cold Resistance",
+      [
+       "+2 to Level of all Minion Skills",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Weapon 2 Swap",
+     "rarity": "Rare",
+     "name": "Viper Refuge",
+     "base": "Tasalian Focus",
+     "req": 80,
+     "runes": [
+      "Perfect Glacial Rune"
+     ],
+     "implicits": [
+      [
+       "Bonded: +20 to maximum Life",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: +20 to maximum Mana",
+       "enchant/rune"
+      ],
+      [
+       "+22% to Cold Resistance",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+80 to maximum Energy Shield",
+      "99% increased Energy Shield",
+      "41% increased Energy Shield",
+      "+35% to Fire Resistance",
+      [
+       "+33% to Fire Resistance",
+       "desecrated"
+      ],
+      "+39 to maximum Mana",
+      [
+       "49% increased Exposure Effect",
+       "crafted"
+      ]
+     ]
+    },
+    {
+     "slot": "Helmet",
+     "rarity": "Rare",
+     "name": "Honour Star",
+     "base": "Ancestral Tiara",
+     "req": 80,
+     "runes": [
+      "Idol of Egrin",
+      "Raven-Touched Shard"
+     ],
+     "implicits": [
+      [
+       "Bonded: 20% increased Area of Effect of Curses",
+       "enchant/rune"
+      ],
+      [
+       "Enemies you Curse take 6% increased Damage",
+       "enchant/rune"
+      ],
+      [
+       "Raven-Touched",
+       "enchant/rune"
+      ],
+      [
+       "Allocates Warlord Leader",
+       "enchant"
+      ]
+     ],
+     "mods": [
+      "+69 to maximum Energy Shield",
+      "99% increased Energy Shield",
+      [
+       "41% increased Energy Shield",
+       "desecrated"
+      ],
+      "+2 to Level of all Minion Skills",
+      "+31 to Intelligence",
+      [
+       "+39 to maximum Mana",
+       "desecrated"
+      ],
+      [
+       "17% increased Rarity of Items found",
+       "crafted"
+      ]
+     ]
+    },
+    {
+     "slot": "Body Armour",
+     "rarity": "Rare",
+     "name": "Rift Pelt",
+     "base": "Sacrificial Regalia",
+     "req": 65,
+     "runes": [
+      "Soul Core of Ticaba",
+      "Craiceann's Rune of Warding"
+     ],
+     "implicits": [
+      [
+       "Hits against you have 50% reduced Critical Damage Bonus",
+       "enchant/rune"
+      ],
+      [
+       "50% reduced effect of Curses on you",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 8% increased Curse Magnitudes",
+       "enchant/rune"
+      ],
+      "+1 to Level of all Corrupted Skill Gems"
+     ],
+     "mods": [
+      [
+       "Gain Deflection Rating equal to 26% of Evasion Rating",
+       "fractured"
+      ],
+      "+160 to Evasion Rating",
+      "+48 to maximum Energy Shield",
+      "107% increased Armour, Evasion and Energy Shield",
+      "Hits against you have 50% reduced Critical Damage Bonus",
+      "+42% to Lightning Resistance",
+      "13% of Physical Damage from Hits taken as Chaos Damage"
+     ]
+    },
+    {
+     "slot": "Gloves",
+     "rarity": "Rare",
+     "name": "Vortex Fist",
+     "base": "Secured Wraps",
+     "req": 80,
+     "runes": [
+      "Cadigan's Epiphany"
+     ],
+     "implicits": [
+      [
+       "Destroys all Augment Sockets on the item to create a Jewel Socket",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      "+77 to Evasion Rating",
+      "35% increased Evasion and Energy Shield",
+      [
+       "100% increased Evasion and Energy Shield",
+       "desecrated"
+      ],
+      "+45% to Cold Resistance",
+      "Gain Deflection Rating equal to 23% of Evasion Rating",
+      "+25 to maximum Energy Shield",
+      "+41 to maximum Life",
+      [
+       "16% increased Rarity of Items found",
+       "crafted"
+      ]
+     ]
+    },
+    {
+     "slot": "Gloves Jewel Socket 1",
+     "rarity": "Rare",
+     "name": "AspirationalPresence",
+     "base": "Ruby",
+     "req": 0,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "Minions have 15% increased maximum Life",
+      "25% increased Presence Area of Effect",
+      "Minions have 8% increased Area of Effect",
+      "+1 Prefix Modifier allowed",
+      "60% increased Effect of Prefixes"
+     ]
+    },
+    {
+     "slot": "Boots",
+     "rarity": "Rare",
+     "name": "Cataclysm Stride",
+     "base": "Daggerfoot Shoes",
+     "req": 80,
+     "runes": [
+      "Farrul's Rune of the Chase",
+      "Jiquani's Thesis"
+     ],
+     "implicits": [
+      [
+       "5% increased Movement Speed",
+       "enchant/rune"
+      ],
+      [
+       "Bonded: 10% increased Cooldown Recovery Rate",
+       "enchant/rune"
+      ],
+      [
+       "Increases and Reductions to Movement Speed also",
+       "enchant/rune"
+      ],
+      [
+       "apply to Energy Shield Recharge Rate",
+       "enchant/rune"
+      ]
+     ],
+     "mods": [
+      [
+       "+77 to Evasion Rating",
+       "fractured"
+      ],
+      [
+       "+24 to maximum Energy Shield",
+       "fractured"
+      ],
+      "35% increased Movement Speed",
+      [
+       "97% increased Evasion and Energy Shield",
+       "desecrated"
+      ],
+      "+35% to Fire Resistance",
+      "Gain Deflection Rating equal to 23% of Evasion Rating",
+      [
+       "17% increased Rarity of Items found",
+       "crafted"
+      ],
+      "Corrupted"
+     ]
+    },
+    {
+     "slot": "Amulet",
+     "rarity": "Rare",
+     "name": "Bramble Choker",
+     "base": "Gold Amulet",
+     "req": 60,
+     "runes": [],
+     "implicits": [
+      [
+       "Allocates Gigantic Following",
+       "enchant"
+      ],
+      "20% increased Rarity of Items found"
+     ],
+     "mods": [
+      [
+       "48% increased maximum Energy Shield",
+       "fractured"
+      ],
+      "+3 to Level of all Minion Skills",
+      "+19 to all Attributes",
+      "+35% to Cold Resistance",
+      [
+       "20% increased Deflection Rating",
+       "desecrated"
+      ],
+      [
+       "30% increased Global Armour, Evasion and Energy Shield",
+       "crafted"
+      ]
+     ]
+    },
+    {
+     "slot": "Ring 1",
+     "rarity": "Rare",
+     "name": "Rapture Whorl",
+     "base": "Gold Ring",
+     "req": 53,
+     "runes": [],
+     "implicits": [
+      "13% increased Rarity of Items found"
+     ],
+     "mods": [
+      "+14% to all Elemental Resistances",
+      "+35% to Lightning Resistance",
+      "Minions have 26% increased maximum Life",
+      "Minions deal 24% increased Damage",
+      "Minions have +18% to all Elemental Resistances",
+      [
+       "Minions have 43% increased Magnitude of Damaging Ailments",
+       "desecrated"
+      ]
+     ]
+    },
+    {
+     "slot": "Ring 2",
+     "rarity": "Unique",
+     "name": "Kalandra's Touch",
+     "base": "Ring",
+     "req": 0,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "Reflects opposite Ring",
+      "Mirrored"
+     ]
+    },
+    {
+     "slot": "Belt",
+     "rarity": "Unique",
+     "name": "Mageblood",
+     "base": "Utility Belt",
+     "req": 55,
+     "runes": [],
+     "implicits": [
+      "20% of Flask Recovery applied Instantly",
+      "Has 3 Charm Slots"
+     ],
+     "mods": [
+      "All Mage's Legacies have 50% increased effect per duplicate Mage's Legacy you have",
+      "Legacy of Quicksilver",
+      "Legacy of Jade",
+      "Legacy of Gold",
+      "Legacy of Stibnite"
+     ]
+    },
+    {
+     "slot": "Charm 1",
+     "rarity": "Magic",
+     "name": "Experimenter's Thawing Charm of the Chemist",
+     "base": "Experimenter's Thawing Charm of the Chemist",
+     "req": 66,
+     "runes": [],
+     "implicits": [
+      "Used when you become Frozen"
+     ],
+     "mods": [
+      "40% increased Duration",
+      "32% reduced Charges per use"
+     ]
+    },
+    {
+     "slot": "Charm 2",
+     "rarity": "Unique",
+     "name": "The Fall of the Axe",
+     "base": "Silver Charm",
+     "req": 10,
+     "runes": [],
+     "implicits": [
+      "Used when you are affected by a Slow"
+     ],
+     "mods": [
+      "Grants Onslaught during effect"
+     ]
+    },
+    {
+     "slot": "Charm 3",
+     "rarity": "Unique",
+     "name": "Rite of Passage",
+     "base": "Golden Charm",
+     "req": 50,
+     "runes": [],
+     "implicits": [
+      "Used when you kill a Rare or Unique enemy"
+     ],
+     "mods": [
+      "Possessed by Spirit Of The Bear for 15 seconds on use",
+      "Possessed by Spirit Of The Boar for 15 seconds on use",
+      "Possessed by Spirit Of The Cat for 15 seconds on use",
+      "Possessed by Spirit Of The Owl for 15 seconds on use",
+      "Possessed by Spirit Of The Ox for 15 seconds on use",
+      "Possessed by Spirit Of The Primate for 15 seconds on use",
+      "Possessed by Spirit Of The Serpent for 15 seconds on use",
+      "Possessed by Spirit Of The Stag for 15 seconds on use",
+      "Possessed by Spirit Of The Wolf for 15 seconds on use"
+     ]
+    },
+    {
+     "slot": "Flask 2",
+     "rarity": "Unique",
+     "name": "Lavianga's Spirits",
+     "base": "Gargantuan Mana Flask",
+     "req": 49,
+     "runes": [],
+     "implicits": [],
+     "mods": [
+      "70% reduced Amount Recovered"
+     ]
+    },
+    {
+     "slot": "Arm 1",
+     "rarity": "Normal",
+     "name": "Deflective Arm",
+     "base": "Deflective Arm",
+     "req": 0,
+     "runes": [],
+     "implicits": [
+      "10% increased Deflection Rating"
+     ],
+     "mods": []
+    },
+    {
+     "slot": "Arm 2",
+     "rarity": "Normal",
+     "name": "Commanding Arm",
+     "base": "Commanding Arm",
+     "req": 0,
+     "runes": [],
+     "implicits": [
+      "25% increased Presence Area of Effect"
+     ],
+     "mods": []
+    },
+    {
+     "slot": "Leg 1",
+     "rarity": "Normal",
+     "name": "Evasive Leg",
+     "base": "Evasive Leg",
+     "req": 0,
+     "runes": [],
+     "implicits": [
+      "30% increased Evasion Rating"
+     ],
+     "mods": []
+    },
+    {
+     "slot": "Leg 2",
+     "rarity": "Normal",
+     "name": "Sturdy Leg",
+     "base": "Sturdy Leg",
+     "req": 0,
+     "runes": [],
+     "implicits": [
+      "25% increased Stun Threshold"
+     ],
+     "mods": []
+    }
+   ]
+  }
+ ],
+ "filter": {
+  "name": "NeverSink's filter (FilterBlade)",
+  "url": "https://www.filterblade.xyz/",
+  "strict": "Regular albo Semi-Strict na kampanię",
+  "steps": [
+   "Wejdź na filterblade.xyz i wybierz Path of Exile 2 (zaloguj się kontem PoE).",
+   "Ustaw strictness: Regular albo Semi-Strict na kampanię (Strict dopiero w mapach).",
+   "Kliknij „Auto-Adjust for build”: wybierz swoją postać, filtr sam dopasuje klasy broni i pancerzy.",
+   "Popraw ręcznie według listy niżej (Pokaż / Ukryj).",
+   "Export → nadaj nazwę → wyślij na konto, potem w grze: Opcje → Gra → Item Filter."
+  ],
+  "show": [
+   "Akty 1-4: rękawice i amulety (+Melee Skills), pierścienie (Adds Cold Damage to Attacks)",
+   "od Interludiów: sceptre i tarcze (bucklery)",
+   "Evasion i Evasion/Energy Shield",
+   "buty (Movement Speed)"
+  ],
+  "hide": [
+   "wszystkie bronie poza sceptre (do Aktu 4 grasz bez broni)",
+   "czyste Armour"
+  ],
+  "alt": "Bez zmian: na pathofexile.com → konto → Item Filter Ladder → Path of Exile 2 → NeverSink (Semi-Strict) → Follow. Aktualizuje się sam, ale nie da się go dopasować do buildu.",
+  "note": "Po respecu w Interludiach przestaw w FilterBlade sceptre i tarcze na „pokaż”. Maxroll blokuje mi odczyt poradnika, więc nie wiem, czy ma filtr pod ten build. Polecam standard: filtr NeverSinka, który Maxroll też promuje."
+ },
+ "gemMain": "Akty 1-4: Ice Strike, od Interludiów: Companion: Plague Harvester"
+}

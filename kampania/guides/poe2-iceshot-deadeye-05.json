@@ -2485,5 +2485,182 @@
   "alt": "Bez zmian: na pathofexile.com → konto → Item Filter Ladder → Path of Exile 2 → NeverSink (Semi-Strict) → Follow. Aktualizuje się sam, ale nie da się go dopasować do buildu.",
   "note": "Maxroll blokuje mi odczyt poradnika, więc nie wiem, czy ma filtr pod ten build. Polecam standard: filtr NeverSinka, który Maxroll też promuje."
  },
- "gemMain": "do 31 lvl Lightning Arrow, potem Ice Shot"
+ "gemMain": "do 31 lvl Lightning Arrow, potem Ice Shot",
+ "goals": {
+  "0": {
+   "src": "est",
+   "items": [
+    [
+     "Lightning Arrow",
+     5
+    ],
+    [
+     "Lightning Rod",
+     5
+    ],
+    [
+     "Frost Bomb",
+     5
+    ],
+    [
+     "Ice-Tipped Arrows",
+     5
+    ],
+    [
+     "Herald of Thunder",
+     5
+    ]
+   ]
+  },
+  "1": {
+   "src": "est",
+   "items": [
+    [
+     "Lightning Arrow",
+     8
+    ],
+    [
+     "Lightning Rod",
+     8
+    ],
+    [
+     "Snipe",
+     8
+    ],
+    [
+     "Frost Bomb",
+     8
+    ],
+    [
+     "Herald of Thunder",
+     8
+    ]
+   ]
+  },
+  "2": {
+   "src": "est",
+   "items": [
+    [
+     "Ice Shot",
+     11
+    ],
+    [
+     "Snipe",
+     11
+    ],
+    [
+     "Freezing Mark",
+     11
+    ],
+    [
+     "Herald of Ice",
+     11
+    ],
+    [
+     "Tornado Shot",
+     11
+    ]
+   ]
+  },
+  "3": {
+   "src": "est",
+   "items": [
+    [
+     "Ice Shot",
+     14
+    ],
+    [
+     "Snipe",
+     14
+    ],
+    [
+     "Freezing Mark",
+     14
+    ],
+    [
+     "Herald of Ice",
+     14
+    ],
+    [
+     "Tornado Shot",
+     14
+    ]
+   ]
+  },
+  "4": {
+   "src": "est",
+   "items": [
+    [
+     "Ice Shot",
+     16
+    ],
+    [
+     "Snipe",
+     16
+    ],
+    [
+     "Freezing Mark",
+     16
+    ],
+    [
+     "Herald of Ice",
+     16
+    ],
+    [
+     "Tornado Shot",
+     16
+    ]
+   ]
+  },
+  "5": {
+   "src": "est",
+   "items": [
+    [
+     "Ice Shot",
+     16
+    ],
+    [
+     "Snipe",
+     16
+    ],
+    [
+     "Freezing Mark",
+     16
+    ],
+    [
+     "Herald of Ice",
+     16
+    ],
+    [
+     "Tornado Shot",
+     16
+    ]
+   ]
+  },
+  "6": {
+   "src": "est",
+   "items": [
+    [
+     "Ice Shot",
+     16
+    ],
+    [
+     "Snipe",
+     16
+    ],
+    [
+     "Freezing Mark",
+     16
+    ],
+    [
+     "Herald of Ice",
+     16
+    ],
+    [
+     "Tornado Shot",
+     16
+    ]
+   ]
+  }
+ }
 }

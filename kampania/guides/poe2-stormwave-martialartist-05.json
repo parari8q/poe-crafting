@@ -2175,5 +2175,198 @@
   "alt": "Bez zmian: na pathofexile.com → konto → Item Filter Ladder → Path of Exile 2 → NeverSink (Semi-Strict) → Follow. Aktualizuje się sam, ale nie da się go dopasować do buildu.",
   "note": "Maxroll blokuje mi odczyt poradnika, więc nie wiem, czy ma filtr pod ten build. Polecam standard: filtr NeverSinka, który Maxroll też promuje."
  },
- "gemMain": "Akt 1: Glacial Cascade, od Aktu 2: Storm Wave"
+ "gemMain": "Akt 1: Glacial Cascade, od Aktu 2: Storm Wave",
+ "goals": {
+  "0": {
+   "src": "est",
+   "items": [
+    [
+     "Glacial Cascade",
+     5
+    ],
+    [
+     "Frozen Locus",
+     5
+    ],
+    [
+     "Ice Strike",
+     5
+    ],
+    [
+     "Frost Bomb",
+     5
+    ],
+    [
+     "Herald of Ice",
+     5
+    ]
+   ]
+  },
+  "1": {
+   "src": "est",
+   "items": [
+    [
+     "Storm Wave",
+     8
+    ],
+    [
+     "Tempest Bell",
+     8
+    ],
+    [
+     "Ice Strike",
+     8
+    ],
+    [
+     "Frost Bomb",
+     8
+    ],
+    [
+     "Herald of Ice",
+     8
+    ]
+   ]
+  },
+  "2": {
+   "src": "est",
+   "items": [
+    [
+     "Storm Wave",
+     11
+    ],
+    [
+     "Tempest Bell",
+     11
+    ],
+    [
+     "Frost Bomb",
+     11
+    ],
+    [
+     "Herald of Ice",
+     11
+    ],
+    [
+     "Wind Dancer",
+     11
+    ]
+   ]
+  },
+  "3": {
+   "src": "est",
+   "items": [
+    [
+     "Storm Wave",
+     14
+    ],
+    [
+     "Tempest Bell",
+     14
+    ],
+    [
+     "Shattering Palm",
+     14
+    ],
+    [
+     "Herald of Ice",
+     14
+    ],
+    [
+     "Wind Dancer",
+     14
+    ],
+    [
+     "Ghost Dance",
+     14
+    ]
+   ]
+  },
+  "4": {
+   "src": "est",
+   "items": [
+    [
+     "Storm Wave",
+     16
+    ],
+    [
+     "Tempest Bell",
+     16
+    ],
+    [
+     "Shattering Palm",
+     16
+    ],
+    [
+     "Herald of Ice",
+     16
+    ],
+    [
+     "Wind Dancer",
+     16
+    ],
+    [
+     "Ghost Dance",
+     16
+    ]
+   ]
+  },
+  "5": {
+   "src": "est",
+   "items": [
+    [
+     "Storm Wave",
+     16
+    ],
+    [
+     "Tempest Bell",
+     16
+    ],
+    [
+     "Shattering Palm",
+     16
+    ],
+    [
+     "Herald of Ice",
+     16
+    ],
+    [
+     "Wind Dancer",
+     16
+    ],
+    [
+     "Ghost Dance",
+     16
+    ]
+   ]
+  },
+  "6": {
+   "src": "est",
+   "items": [
+    [
+     "Storm Wave",
+     16
+    ],
+    [
+     "Tempest Bell",
+     16
+    ],
+    [
+     "Shattering Palm",
+     16
+    ],
+    [
+     "Herald of Ice",
+     16
+    ],
+    [
+     "Wind Dancer",
+     16
+    ],
+    [
+     "Ghost Dance",
+     16
+    ]
+   ]
+  }
+ }
 }

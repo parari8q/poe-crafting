@@ -6666,5 +6666,242 @@
   "alt": "Bez zmian: na pathofexile.com → konto → Item Filter Ladder → Path of Exile 2 → NeverSink (Semi-Strict) → Follow. Aktualizuje się sam, ale nie da się go dopasować do buildu.",
   "note": "Po respecu w Interludiach przestaw w FilterBlade sceptre i tarcze na „pokaż”. Maxroll blokuje mi odczyt poradnika, więc nie wiem, czy ma filtr pod ten build. Polecam standard: filtr NeverSinka, który Maxroll też promuje."
  },
- "gemMain": "Akty 1-4: Ice Strike, od Interludiów: Companion: Plague Harvester"
+ "gemMain": "Akty 1-4: Ice Strike, od Interludiów: Companion: Plague Harvester",
+ "goals": {
+  "0": {
+   "src": "pob",
+   "items": [
+    [
+     "Frozen Locus",
+     5
+    ],
+    [
+     "Glacial Cascade",
+     5
+    ],
+    [
+     "Ice Strike",
+     5
+    ],
+    [
+     "Herald of Ice",
+     5
+    ],
+    [
+     "Frost Bomb",
+     5
+    ]
+   ]
+  },
+  "1": {
+   "src": "pob",
+   "items": [
+    [
+     "Into the Breach",
+     9
+    ],
+    [
+     "Ice Strike",
+     8
+    ],
+    [
+     "Herald of Ice",
+     8
+    ],
+    [
+     "Freezing Mark",
+     8
+    ],
+    [
+     "Frozen Locus",
+     8
+    ],
+    [
+     "Frost Bomb",
+     8
+    ],
+    [
+     "Tempest Bell",
+     8
+    ]
+   ]
+  },
+  "2": {
+   "src": "pob",
+   "items": [
+    [
+     "Into the Breach",
+     11
+    ],
+    [
+     "Ice Strike",
+     11
+    ],
+    [
+     "Herald of Ice",
+     11
+    ],
+    [
+     "Tempest Bell",
+     11
+    ],
+    [
+     "Hand of Chayula",
+     11
+    ],
+    [
+     "Elemental Weakness",
+     11
+    ],
+    [
+     "Freezing Mark",
+     11
+    ],
+    [
+     "Shattering Palm",
+     11
+    ],
+    [
+     "Ghost Dance",
+     11
+    ],
+    [
+     "Frost Bomb",
+     11
+    ]
+   ]
+  },
+  "3": {
+   "src": "pob",
+   "items": [
+    [
+     "Into the Breach",
+     13
+    ],
+    [
+     "Ice Strike",
+     14
+    ],
+    [
+     "Herald of Ice",
+     14
+    ],
+    [
+     "Tempest Bell",
+     14
+    ],
+    [
+     "Hand of Chayula",
+     14
+    ],
+    [
+     "Elemental Weakness",
+     14
+    ],
+    [
+     "Freezing Mark",
+     14
+    ],
+    [
+     "Shattering Palm",
+     14
+    ],
+    [
+     "Ghost Dance",
+     14
+    ],
+    [
+     "Frost Bomb",
+     14
+    ]
+   ]
+  },
+  "4": {
+   "src": "pob",
+   "items": [
+    [
+     "Companion: Plague Harvester",
+     13
+    ],
+    [
+     "Companion: Diretusk Boar",
+     13
+    ],
+    [
+     "Into the Breach",
+     14
+    ],
+    [
+     "Ghost Dance",
+     13
+    ],
+    [
+     "Elemental Weakness",
+     13
+    ],
+    [
+     "Frost Bomb",
+     13
+    ]
+   ]
+  },
+  "5": {
+   "src": "pob",
+   "items": [
+    [
+     "Companion: Plague Harvester",
+     16
+    ],
+    [
+     "Companion: Diretusk Boar",
+     16
+    ],
+    [
+     "Into the Breach",
+     16
+    ],
+    [
+     "Ghost Dance",
+     16
+    ],
+    [
+     "Elemental Weakness",
+     16
+    ],
+    [
+     "Frost Bomb",
+     16
+    ]
+   ]
+  },
+  "6": {
+   "src": "pob",
+   "items": [
+    [
+     "Companion: Plague Harvester",
+     16
+    ],
+    [
+     "Companion: Diretusk Boar",
+     16
+    ],
+    [
+     "Into the Breach",
+     16
+    ],
+    [
+     "Ghost Dance",
+     16
+    ],
+    [
+     "Elemental Weakness",
+     16
+    ],
+    [
+     "Frost Bomb",
+     16
+    ]
+   ]
+  }
+ }
 }

@@ -4591,5 +4591,254 @@
   "alt": "Bez zmian: na pathofexile.com → konto → Item Filter Ladder → Path of Exile 2 → NeverSink (Semi-Strict) → Follow. Aktualizuje się sam, ale nie da się go dopasować do buildu.",
   "note": "Po przejściu na miniony w Akcie 3 przestaw w FilterBlade kusze na „ukryj”, a sceptre i tarcze na „pokaż”. Maxroll blokuje mi odczyt poradnika, więc nie wiem, czy ma filtr pod ten build. Polecam standard: filtr NeverSinka, który Maxroll też promuje."
  },
- "gemMain": "Akty 1-2: Fragmentation Rounds, od Aktu 3: Supporting Fire"
+ "gemMain": "Akty 1-2: Fragmentation Rounds, od Aktu 3: Supporting Fire",
+ "goals": {
+  "0": {
+   "src": "pob",
+   "items": [
+    [
+     "Fragmentation Rounds",
+     5
+    ],
+    [
+     "Permafrost Bolts",
+     5
+    ],
+    [
+     "Frost Bomb",
+     5
+    ],
+    [
+     "Herald of Ice",
+     5
+    ]
+   ]
+  },
+  "1": {
+   "src": "pob",
+   "items": [
+    [
+     "Fragmentation Rounds",
+     5
+    ],
+    [
+     "Permafrost Bolts",
+     5
+    ],
+    [
+     "Frost Bomb",
+     5
+    ],
+    [
+     "Herald of Ice",
+     5
+    ],
+    [
+     "Freezing Mark",
+     8
+    ],
+    [
+     "Supporting Fire",
+     8
+    ]
+   ]
+  },
+  "2": {
+   "src": "pob",
+   "items": [
+    [
+     "Supporting Fire",
+     11
+    ],
+    [
+     "Skeletal Sniper",
+     11
+    ],
+    [
+     "Wolf Pack",
+     11
+    ],
+    [
+     "Elemental Weakness",
+     11
+    ],
+    [
+     "Frost Bomb",
+     11
+    ],
+    [
+     "Skeletal Reaver",
+     11
+    ],
+    [
+     "Purity of Fire",
+     10
+    ]
+   ]
+  },
+  "3": {
+   "src": "pob",
+   "items": [
+    [
+     "Supporting Fire",
+     11
+    ],
+    [
+     "Skeletal Sniper",
+     11
+    ],
+    [
+     "Wolf Pack",
+     11
+    ],
+    [
+     "Elemental Weakness",
+     11
+    ],
+    [
+     "Frost Bomb",
+     11
+    ],
+    [
+     "Skeletal Reaver",
+     11
+    ],
+    [
+     "Skeletal Storm Mage",
+     16
+    ],
+    [
+     "Skeletal Cleric",
+     16
+    ],
+    [
+     "Purity of Fire",
+     10
+    ]
+   ]
+  },
+  "4": {
+   "src": "pob",
+   "items": [
+    [
+     "Supporting Fire",
+     11
+    ],
+    [
+     "Skeletal Sniper",
+     11
+    ],
+    [
+     "Wolf Pack",
+     11
+    ],
+    [
+     "Elemental Weakness",
+     11
+    ],
+    [
+     "Frost Bomb",
+     11
+    ],
+    [
+     "Skeletal Reaver",
+     11
+    ],
+    [
+     "Skeletal Storm Mage",
+     16
+    ],
+    [
+     "Skeletal Cleric",
+     16
+    ],
+    [
+     "Purity of Fire",
+     10
+    ]
+   ]
+  },
+  "5": {
+   "src": "pob",
+   "items": [
+    [
+     "Supporting Fire",
+     11
+    ],
+    [
+     "Skeletal Sniper",
+     11
+    ],
+    [
+     "Wolf Pack",
+     11
+    ],
+    [
+     "Elemental Weakness",
+     11
+    ],
+    [
+     "Frost Bomb",
+     11
+    ],
+    [
+     "Skeletal Reaver",
+     11
+    ],
+    [
+     "Skeletal Storm Mage",
+     16
+    ],
+    [
+     "Skeletal Cleric",
+     16
+    ],
+    [
+     "Purity of Fire",
+     10
+    ]
+   ]
+  },
+  "6": {
+   "src": "pob",
+   "items": [
+    [
+     "Supporting Fire",
+     11
+    ],
+    [
+     "Skeletal Sniper",
+     11
+    ],
+    [
+     "Wolf Pack",
+     11
+    ],
+    [
+     "Elemental Weakness",
+     11
+    ],
+    [
+     "Frost Bomb",
+     11
+    ],
+    [
+     "Skeletal Reaver",
+     11
+    ],
+    [
+     "Skeletal Storm Mage",
+     16
+    ],
+    [
+     "Skeletal Cleric",
+     16
+    ],
+    [
+     "Purity of Fire",
+     10
+    ]
+   ]
+  }
+ }
 }

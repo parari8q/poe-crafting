@@ -4787,5 +4787,198 @@
   "alt": "Bez zmian: na pathofexile.com → konto → Item Filter Ladder → Path of Exile 2 → NeverSink (Semi-Strict) → Follow. Aktualizuje się sam, ale nie da się go dopasować do buildu.",
   "note": "Maxroll blokuje mi odczyt poradnika, więc nie wiem, czy ma filtr pod ten build. Polecam standard: filtr NeverSinka, który Maxroll też promuje."
  },
- "gemMain": "Akt 1: Bone Cage, Akty 2-3: Entangle, od Aktu 4: Grim Pillars (w Spell Totem)"
+ "gemMain": "Akt 1: Bone Cage, Akty 2-3: Entangle, od Aktu 4: Grim Pillars (w Spell Totem)",
+ "goals": {
+  "0": {
+   "src": "pobest",
+   "items": [
+    [
+     "Contagion",
+     5
+    ],
+    [
+     "Volcano",
+     5
+    ],
+    [
+     "Entangle",
+     5
+    ],
+    [
+     "Frost Bomb",
+     5
+    ],
+    [
+     "Bone Cage",
+     5
+    ],
+    [
+     "Bonestorm",
+     5
+    ],
+    [
+     "Ravenous Swarm",
+     5
+    ]
+   ]
+  },
+  "1": {
+   "src": "pobest",
+   "items": [
+    [
+     "Entangle",
+     8
+    ],
+    [
+     "Bonestorm",
+     8
+    ],
+    [
+     "Thunderstorm",
+     8
+    ],
+    [
+     "Thrashing Vines",
+     8
+    ],
+    [
+     "Ravenous Swarm",
+     8
+    ]
+   ]
+  },
+  "2": {
+   "src": "pobest",
+   "items": [
+    [
+     "Entangle",
+     11
+    ],
+    [
+     "Bonestorm",
+     11
+    ],
+    [
+     "Thunderstorm",
+     11
+    ],
+    [
+     "Thrashing Vines",
+     11
+    ],
+    [
+     "Ravenous Swarm",
+     11
+    ]
+   ]
+  },
+  "3": {
+   "src": "pobest",
+   "items": [
+    [
+     "Spell Totem",
+     14
+    ],
+    [
+     "Grim Pillars",
+     14
+    ],
+    [
+     "Entangle",
+     14
+    ],
+    [
+     "Mana Tempest",
+     14
+    ]
+   ]
+  },
+  "4": {
+   "src": "pobest",
+   "items": [
+    [
+     "Spell Totem",
+     16
+    ],
+    [
+     "Grim Pillars",
+     16
+    ],
+    [
+     "Entangle",
+     16
+    ],
+    [
+     "Mana Tempest",
+     16
+    ],
+    [
+     "Elemental Weakness",
+     16
+    ],
+    [
+     "Frost Bomb",
+     16
+    ]
+   ]
+  },
+  "5": {
+   "src": "pobest",
+   "items": [
+    [
+     "Spell Totem",
+     16
+    ],
+    [
+     "Grim Pillars",
+     16
+    ],
+    [
+     "Entangle",
+     16
+    ],
+    [
+     "Mana Tempest",
+     16
+    ],
+    [
+     "Elemental Weakness",
+     16
+    ],
+    [
+     "Frost Bomb",
+     16
+    ]
+   ]
+  },
+  "6": {
+   "src": "pobest",
+   "items": [
+    [
+     "Spell Totem",
+     16
+    ],
+    [
+     "Grim Pillars",
+     16
+    ],
+    [
+     "Entangle",
+     16
+    ],
+    [
+     "Mana Tempest",
+     16
+    ],
+    [
+     "Elemental Weakness",
+     16
+    ],
+    [
+     "Frost Bomb",
+     16
+    ]
+   ]
+  }
+ }
 }

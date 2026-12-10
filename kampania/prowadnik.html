@@ -222,6 +222,11 @@ ol.route::before{content:"";position:absolute;left:21px;top:14px;bottom:14px;wid
 .tord .nr{font:700 13px "Alegreya Sans",sans-serif;color:var(--ice);padding-top:2px}.tord .nr small{display:block;color:var(--mute);font-weight:400}
 .tord b{display:block}.tord span.d{color:var(--mute)}
 .tordn{font-size:13px;color:var(--mute);margin:4px 0 8px}
+.goal{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--moss);border-radius:12px;padding:8px 14px;margin:6px 0 12px}
+.goal h3{margin:0 0 6px;font:700 15px "Alegreya Sans",sans-serif}
+.goal ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.goal li{border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:14px}.goal li b{color:var(--gold);margin-left:4px}
+.goal p{margin:6px 0 0;font-size:13px;color:var(--mute)}
 .leg{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:12px;padding:8px 14px;margin:0 0 12px}
 .leg summary{cursor:pointer;font-size:15px;font-weight:700;padding:4px 0}
 .leg ul{margin:6px 0;padding-left:18px;font-size:15px}.leg li{margin:4px 0}.leg p{margin:6px 0;font-size:15px}.leg b{color:var(--gold)}
@@ -265,7 +270,8 @@ ol.route::before{content:"";position:absolute;left:21px;top:14px;bottom:14px;wid
   <details><summary>Co łapie</summary><ul id="rxParts"></ul><p class="rn" id="rxNote"></p></details>
 </div></section>
 <main class="wrap">
-  <section id="routeView"><div class="timer" id="timer"><span class="tml">Stoper</span><span id="tmAct"></span><span class="tmn" id="tmNow">0:00</span><button class="btn" id="tmGo">Start</button><button class="btn" id="tmNext">Akt ukończony</button><span class="tmc" id="tmCmp"></span><span class="tmc">razem <b id="tmTot">0:00</b></span></div><div class="acthead"><h2 id="actName"></h2><span class="lvl" id="actLvl"></span></div><button class="toTree" id="toTree" hidden></button><p class="hnote" id="hnote" hidden></p><ol class="route" id="route"></ol></section>
+  <section id="routeView"><div class="timer" id="timer"><span class="tml">Stoper</span><span id="tmAct"></span><span class="tmn" id="tmNow">0:00</span><button class="btn" id="tmGo">Start</button><button class="btn" id="tmNext">Akt ukończony</button><span class="tmc" id="tmCmp"></span><span class="tmc">razem <b id="tmTot">0:00</b></span></div><div class="acthead"><h2 id="actName"></h2><span class="lvl" id="actLvl"></span></div><button class="toTree" id="toTree" hidden></button>
+    <div class="goal" id="goalBox" hidden></div><p class="hnote" id="hnote" hidden></p><ol class="route" id="route"></ol></section>
   <section id="gemView" hidden><details class="rules" id="rulesBox" open><summary>Jak działają gemy</summary><dl id="rules"></dl></details><div class="acthead"><h2 id="gemName"></h2></div><div id="gemList"></div></section>
   <section id="treeView" hidden>
     <div class="tvhead"><h2 id="tName"></h2><span class="tvsum" id="tSum"></span></div>
@@ -333,6 +339,9 @@ function renderRoute(){
   $('route').classList.toggle('hideg',!$('fGem').checked);
   $('route').classList.toggle('hideh',!$('fHint').checked);
   $('hnote').hidden=!a.hintNote||!$('fHint').checked;$('hnote').textContent=a.hintNote||'';
+  const gl=D.goals&&D.goals[String(act)];$('goalBox').hidden=!gl||!gl.items.length;
+  if(gl&&gl.items.length){const src={pob:'Poziomy z kodu PoB autora.',pobest:'Skille z kodu PoB, poziomy to szacunek (autor nie ustawił poziomów na kampanię): tyle mają uncut gemy w tym akcie.',est:'Szacunek: tyle mają uncut gemy dostępne do końca tego aktu.'}[gl.src]||'';
+    $('goalBox').innerHTML=`<h3>🎯 Gemy na koniec tego aktu</h3><ul>${gl.items.map(x=>`<li>${esc(x[0])}<b>lvl ${x[1]}</b></li>`).join('')}</ul><p>${src} Gem podnosisz uncut gemem o wyższym poziomie (ramki 💎). Nie musisz trafić dokładnie, to orientacja.</p>`}
   const si=T?T.stages.findIndex(g=>g.acts.includes(act)):-1;
   $('toTree').hidden=si<0;if(si>=0){$('toTree').textContent='Drzewko na ten akt: '+T.stages[si].t;$('toTree').dataset.i=si}
 }

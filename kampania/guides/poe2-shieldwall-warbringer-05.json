@@ -1193,5 +1193,174 @@
   "alt": "Bez zmian: na pathofexile.com → konto → Item Filter Ladder → Path of Exile 2 → NeverSink (Semi-Strict) → Follow. Aktualizuje się sam, ale nie da się go dopasować do buildu.",
   "note": "Maxroll blokuje mi odczyt poradnika, więc nie wiem, czy ma filtr pod ten build. Polecam standard: filtr NeverSinka, który Maxroll też promuje."
  },
- "gemMain": "Akt 1: Rolling Slam, od Aktu 2: Shield Wall"
+ "gemMain": "Akt 1: Rolling Slam, od Aktu 2: Shield Wall",
+ "goals": {
+  "0": {
+   "src": "est",
+   "items": [
+    [
+     "Rolling Slam",
+     5
+    ],
+    [
+     "Boneshatter",
+     5
+    ],
+    [
+     "Perfect Strike",
+     5
+    ],
+    [
+     "Herald of Ash",
+     5
+    ]
+   ]
+  },
+  "1": {
+   "src": "est",
+   "items": [
+    [
+     "Shield Wall",
+     8
+    ],
+    [
+     "Infernal Cry",
+     8
+    ],
+    [
+     "Fortifying Cry",
+     8
+    ],
+    [
+     "Herald of Ash",
+     8
+    ]
+   ]
+  },
+  "2": {
+   "src": "est",
+   "items": [
+    [
+     "Shield Wall",
+     11
+    ],
+    [
+     "Infernal Cry",
+     11
+    ],
+    [
+     "Fortifying Cry",
+     11
+    ],
+    [
+     "Herald of Ash",
+     11
+    ],
+    [
+     "Berserk albo War Banner",
+     11
+    ]
+   ]
+  },
+  "3": {
+   "src": "est",
+   "items": [
+    [
+     "Shield Wall",
+     14
+    ],
+    [
+     "Infernal Cry",
+     14
+    ],
+    [
+     "Fortifying Cry",
+     14
+    ],
+    [
+     "Herald of Ash",
+     14
+    ],
+    [
+     "Berserk albo War Banner",
+     14
+    ]
+   ]
+  },
+  "4": {
+   "src": "est",
+   "items": [
+    [
+     "Shield Wall",
+     16
+    ],
+    [
+     "Infernal Cry",
+     16
+    ],
+    [
+     "Fortifying Cry",
+     16
+    ],
+    [
+     "Herald of Ash",
+     16
+    ],
+    [
+     "Berserk albo War Banner",
+     16
+    ]
+   ]
+  },
+  "5": {
+   "src": "est",
+   "items": [
+    [
+     "Shield Wall",
+     16
+    ],
+    [
+     "Infernal Cry",
+     16
+    ],
+    [
+     "Fortifying Cry",
+     16
+    ],
+    [
+     "Herald of Ash",
+     16
+    ],
+    [
+     "Berserk albo War Banner",
+     16
+    ]
+   ]
+  },
+  "6": {
+   "src": "est",
+   "items": [
+    [
+     "Shield Wall",
+     16
+    ],
+    [
+     "Infernal Cry",
+     16
+    ],
+    [
+     "Fortifying Cry",
+     16
+    ],
+    [
+     "Herald of Ash",
+     16
+    ],
+    [
+     "Berserk albo War Banner",
+     16
+    ]
+   ]
+  }
+ }
 }

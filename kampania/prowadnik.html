@@ -252,6 +252,13 @@ ol.route::before{content:"";position:absolute;left:21px;top:14px;bottom:14px;wid
 .ep{fill:none;stroke:var(--moss);stroke-width:22;stroke-dasharray:40 26;opacity:.9}
 .np{fill:none;stroke:var(--moss);stroke-width:14}
 .nfind{fill:none;stroke:#e0c040;stroke-width:16}
+.tcv{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.tbox.art{background:#07090c}.tbox.art svg{position:relative}
+.art .e0,.art .e1{stroke:none}.art .n0,.art .n0.k{fill:transparent}
+.art .n1{fill:none;stroke:none}.art .n2{fill:none;stroke:var(--ice);stroke-width:7;stroke-dasharray:18 10}
+.art .n3{fill:none;stroke:#7fd07a;stroke-width:8}.art .e2{stroke:none}.art .e3{stroke:#7fd07a;stroke-width:8;opacity:.8}
+.art .tl{fill:#f0e2c0;stroke:#07090c}.art .ta{fill:#fff;stroke:#000;stroke-width:12px;paint-order:stroke}
+.art .ep{stroke:#9be08f}.art .np{stroke:none}
 .tpick{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0 0}
 .tpick .btn.on{background:var(--gold);color:var(--bg)}
 .tstats{margin:16px 0 0;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:6px 14px}
@@ -357,6 +364,7 @@ function renderGems(){
 }
 
 const T=D.tree&&D.tree.stages&&D.tree.stages.length?D.tree:null;
+const ART={on:false,cur:new Set(),path:new Set(),img:{},raf:0};
 let TD=null,fitNext=true,sel=null,vb=null,ADJ=null,ROOT=null,AROOT=null,editOn=false,findQ='';
 let edits={};try{edits=JSON.parse(localStorage.getItem(LS+':tree')||'{}')}catch(e){}
 const saveEd=()=>{try{localStorage.setItem(LS+':tree',JSON.stringify(edits))}catch(e){}};
@@ -379,10 +387,12 @@ async function loadTree(){
   $('tAsc').innerHTML=`<path class="e0" d="${pa}"/><g>${dots(n=>n[5]===T.asc)}</g><g id="tOverA"></g><g id="tPrevA"></g><g id="tFindA"></g>`;
   $('tAsc').setAttribute('viewBox',bbox(Object.values(N).filter(n=>n[5]===T.asc),160).join(' '));
   $('tAscH').textContent='Ascendancy: '+T.asc;
+  TD.pm=pm;TD.pa=pa;artInit();
+  if(TD.art&&TD.art.ascBg[T.asc]){const b=TD.art.ascBg[T.asc],r=b[2]*ABG/2;$('tAsc').setAttribute('viewBox',bbox(Object.values(N).filter(n=>n[5]===T.asc).concat([[b[0]-r,b[1]-r],[b[0]+r,b[1]+r]]),60).join(' '))}
   return TD;
 }
 function bbox(arr,pad){let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;for(const n of arr){x0=Math.min(x0,n[0]);y0=Math.min(y0,n[1]);x1=Math.max(x1,n[0]);y1=Math.max(y1,n[1])}return [x0-pad,y0-pad,x1-x0+2*pad,y1-y0+2*pad]}
-function setVB(){$('tSvg').setAttribute('viewBox',`${vb[0]} ${vb[1]} ${vb[2]} ${vb[3]}`)}
+function setVB(){$('tSvg').setAttribute('viewBox',`${vb[0]} ${vb[1]} ${vb[2]} ${vb[3]}`);artDraw()}
 function fitTo(ids){
   const N=TD.nodes,arr=ids.map(i=>N[i]).filter(n=>n&&!n[5]);if(!arr.length)return;
   let b=bbox(arr,500);const r=$('tSvg').getBoundingClientRect(),asp=(r.width||1)/(r.height||1);
@@ -423,8 +433,9 @@ function toggle(id){
   setCur(S,attr);sel=id;renderTree();
 }
 function preview(id){
-  $('tPrev').innerHTML='';$('tPrevA').innerHTML='';if(!editOn||!id||!allowed(id))return;
-  const S=curSet();const p=pathTo(id,S);if(!p||!p.length)return;
+  $('tPrev').innerHTML='';$('tPrevA').innerHTML='';const had=ART.path.size;ART.path=new Set();if(!editOn||!id||!allowed(id)){if(had)artDraw(1);return}
+  const S=curSet();const p=pathTo(id,S);if(!p||!p.length){if(had)artDraw(1);return}
+  ART.path=new Set(p);artDraw(1);
   const N=TD.nodes,set=new Set([...p]);let d='';
   for(const x of p)for(const y of ADJ[x]||[])if((set.has(y)&&x<y)||S.has(y)){const e=TD.edges.find(e=>(String(e[0])===x&&String(e[1])===y)||(String(e[0])===y&&String(e[1])===x));if(e)d+=TD.seg(e)}
   const g=N[id][5]?$('tPrevA'):$('tPrev');
@@ -450,10 +461,11 @@ async function renderTree(){
     for(const id of cur){const n=N[id];if(!n||!!n[5]!==isAsc)continue;
       c+=`<circle class="${cls(id)}" data-id="${id}" cx="${n[0]}" cy="${n[1]}" r="${(RAD[n[2]]||26)+8}"/>`;
       if(attr[id])c+=`<text class="ta" x="${n[0]}" y="${n[1]}">${attr[id]}</text>`;
-      if(['N','K','aN'].includes(n[2]))l+=`<text class="tl" x="${n[0]+70}" y="${n[1]+36}">${esc(n[3])}</text>`}
+      if(['N','K','aN'].includes(n[2]))l+=`<text class="tl" x="${n[0]+(ART.on?120:70)}" y="${n[1]+36}">${esc(n[3])}</text>`}
     if(ed)for(const id of orig)if(!cur.has(id)){const n=N[id];if(n&&!!n[5]===isAsc)r+=`<circle class="nrm" data-id="${id}" cx="${n[0]}" cy="${n[1]}" r="${(RAD[n[2]]||26)+14}"/>`}
     return `<path class="e1" d="${p.n1}"/><path class="e2" d="${p.n2}"/><path class="e3" d="${p.n3}"/>${r}${c}${l}`};
   $('tOver').innerHTML=mk(false);$('tOverA').innerHTML=mk(true);
+  ART.cur=cur;ART.em=null;ART.ea=null;let em='',ea='';for(const e of edges){if(TD.nodes[e[0]][5])ea+=TD.seg(e);else em+=TD.seg(e)}ART.ems=em;ART.eas=ea;artDraw(1);
   const cnt=S=>[...S].filter(id=>N[id]&&PT.includes(N[id][2])).length,acnt=S=>[...S].filter(id=>N[id]&&APT.includes(N[id][2])).length;
   const pts=cnt(cur),nn=[...cur].filter(id=>tact>0&&!prev.has(id)&&N[id]&&PT.includes(N[id][2])).length;
   const actsTxt=st.acts.length?' · '+st.acts.map(i=>D.acts[i]&&D.acts[i].name).filter(Boolean).join(', '):'';
@@ -477,7 +489,7 @@ async function renderTree(){
   $('tChg').innerHTML=(ordHtml?`<h3>Kolejność punktów</h3><p class="tordn">Moja propozycja: zawsze najkrótsza droga do najbliższego notable z tego etapu. Kod PoB nie zapisuje kolejności autora${lv?', a poziomy są szacunkowe':''}.${base?` Zaczynasz od ${base} punktów z poprzedniego etapu.`:''}</p><ol class="tord">${ordHtml}</ol>`:'')
     +(ascHtml?`<h3 style="margin-top:14px">Ascendancy w tym etapie</h3><ol class="tord">${ascHtml}</ol>`:'')
     +(rem.length?`<h3 style="margin-top:14px">Zdejmujesz (respec)</h3><ul>${rem.map(id=>li(id,'rm')).join('')}</ul>`:'');
-  $('tNums').innerHTML=$('tOrd').checked?pl.main.map((o,i)=>{const n=N[o.id];return `<circle class="tnb" cx="${n[0]+52}" cy="${n[1]-52}" r="44"/><text class="tn" x="${n[0]+52}" y="${n[1]-50}">${i+1}</text>`}).join(''):'';
+  $('tNums').innerHTML=$('tOrd').checked?pl.main.map((o,i)=>{const n=N[o.id];return `<circle class="tnb" cx="${n[0]+(ART.on?72:52)}" cy="${n[1]-(ART.on?72:52)}" r="44"/><text class="tn" x="${n[0]+(ART.on?72:52)}" y="${n[1]-(ART.on?70:50)}">${i+1}</text>`}).join(''):'';
   const ss=statSum(cur,attr);
   $('tStats').innerHTML=ss.map(x=>`<li>${esc(x.t)}${x.c>1?`<span> ×${x.c}</span>`:''}</li>`).join('');$('tStatsN').textContent='('+ss.length+')';
   $('tOff').innerHTML=st.url&&!ed?`<a href="${esc(st.url)}" target="_blank" rel="noopener">Otwórz ten etap w oficjalnym drzewku</a>`:'';
@@ -526,6 +538,51 @@ if(T){
   $('tFind').addEventListener('input',()=>{findQ=$('tFind').value;doFind()});
   $('tFindGo').addEventListener('click',()=>fitTo(TD.found));
   $('tInfo').addEventListener('click',e=>{const b=e.target.closest('[data-at]');if(!b||!sel)return;const S=curSet(),a=Object.assign({},curAttr());a[sel]=b.dataset.at;setCur(S,a);renderTree()});
+}
+// ---- grafika drzewka jak w grze (atlasy z plików PoB) ----
+const FRK=1.3,ABG=2; // px tekstury → jednostki drzewka
+const ICD={n:84,T:84,O:84,a:90,N:128,aN:136,K:176};
+function artInit(){
+  const a=TD.art;if(!a||ART.on)return;ART.on=true;
+  for(const [box,svg] of [[$('tBox'),$('tSvg')],[$('tAsc').parentNode,$('tAsc')]]){box.classList.add('art');const c=document.createElement('canvas');c.className='tcv';box.insertBefore(c,svg)}
+  const ld=(k,src)=>{const im=new Image();im.onload=()=>artDraw(1);im.src='trees/'+a.dir+src;ART.img[k]=im};
+  ld('ic','icons.webp');ld('icd','icons-dim.webp');ld('fr','frames.webp');
+  if(a.ascBg[T.asc])ld('asc','asc/'+T.asc.replace(/ /g,'_')+'.webp');
+  ART.pm=new Path2D(TD.pm);ART.pa=new Path2D(TD.pa);
+  new ResizeObserver(()=>artDraw(1)).observe($('tBox'));
+}
+function artDraw(now){
+  if(!ART.on)return;if(now){cancelAnimationFrame(ART.raf);ART.raf=0;artPaint();return}
+  if(!ART.raf)ART.raf=requestAnimationFrame(()=>{ART.raf=0;artPaint()});
+}
+window.__artPaint=()=>artPaint();
+function artPaint(){
+  if(vb)paintOne($('tSvg').previousSibling,vb,false);
+  const v=($('tAsc').getAttribute('viewBox')||'').split(' ').map(Number);if(v.length===4)paintOne($('tAsc').previousSibling,v,true);
+}
+function paintOne(cv,v,isAsc){
+  if(!cv||cv.tagName!=='CANVAS')return;const r=cv.getBoundingClientRect();if(!r.width)return;
+  const dpr=Math.min(window.devicePixelRatio||1,2),W=Math.round(r.width*dpr),H=Math.round(r.height*dpr);
+  if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H}
+  const g=cv.getContext('2d'),s=Math.min(W/v[2],H/v[3]),tx=(W-v[2]*s)/2-v[0]*s,ty=(H-v[3]*s)/2-v[1]*s;
+  g.setTransform(1,0,0,1,0,0);g.fillStyle='#07090c';g.fillRect(0,0,W,H);g.setTransform(s,0,0,s,tx,ty);
+  const a=TD.art,N=TD.nodes,I=ART.img,ok=k=>I[k]&&I[k].complete&&I[k].naturalWidth;
+  const x0=-tx/s,y0=-ty/s,x1=x0+W/s,y1=y0+H/s,m=300;
+  if(isAsc&&ok('asc')&&a.ascBg[T.asc]){const b=a.ascBg[T.asc],w=b[2]*ABG;g.globalAlpha=.7;g.drawImage(I.asc,b[0]-w/2,b[1]-w/2,w,w);g.globalAlpha=1}
+  if(!isAsc&&ROOT&&N[ROOT]&&a.start>=0&&ok('fr')){const q=a.sprites[a.start],w=q[2]/a.fs*FRK;g.drawImage(I.fr,q[0],q[1],q[2],q[3],N[ROOT][0]-w/2,N[ROOT][1]-w/2,w,w)}
+  g.lineCap='round';
+  g.strokeStyle='#3a3124';g.lineWidth=Math.max(16,1.2/s);g.stroke(isAsc?ART.pa:ART.pm);
+  const es=isAsc?ART.eas:ART.ems;
+  if(es){const p=new Path2D(es);g.strokeStyle='rgba(120,80,20,.55)';g.lineWidth=Math.max(40,4/s);g.stroke(p);g.strokeStyle='#e8bd62';g.lineWidth=Math.max(16,1.6/s);g.stroke(p)}
+  const det=s*84>5; // przy dużym oddaleniu tylko ramki/kropki
+  for(const id in N){const n=N[id];if(!!n[5]!==isAsc||(isAsc&&n[5]!==T.asc))continue;
+    if(n[0]<x0-m||n[0]>x1+m||n[1]<y0-m||n[1]>y1+m)continue;
+    const on=ART.cur.has(id),pa=!on&&ART.path.has(id);
+    const ic=n[6],fr=n[7];
+    if(det&&ic>=0&&ok('ic')){const d=ICD[n[2]]||36,c=a.cell;g.drawImage(on||pa?I.ic:I.icd,(ic%a.cols)*c,Math.floor(ic/a.cols)*c,c,c,n[0]-d/2,n[1]-d/2,d,d)}
+    else if(!det||ic<0){if(n[2]!=='J'&&n[2]!=='A'&&n[2]!=='S'){g.fillStyle=on?'#e8bd62':'#4a4134';g.beginPath();g.arc(n[0],n[1],(ICD[n[2]]||36)/2,0,7);g.fill()}}
+    if(fr>=0&&ok('fr')){const si=a.frames[fr][on?1:pa?2:0];if(si>=0){const q=a.sprites[si],w=q[2]/a.fs*FRK,h=q[3]/a.fs*FRK;g.drawImage(I.fr,q[0],q[1],q[2],q[3],n[0]-w/2,n[1]-h/2,w,h)}}
+  }
 }
 // ---- kolejność punktów ----
 function planOrder(cur,prev){

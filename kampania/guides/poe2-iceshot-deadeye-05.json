@@ -1,11 +1,15 @@
 {
  "id": "poe2-iceshot-deadeye-05",
  "game": "Path of Exile 2",
- "patch": "0.5.x (Akty 1-4 + Interludia)",
+ "patch": "1.0 (Akty 1-6)",
  "build": "Ice Shot Deadeye",
- "updated": "2026-12-06",
- "note": "11.12.2026 wchodzi 1.0: Interludia znikają, dochodzą Akty 5-6. Ice Shot dopiero od 31 lvl, do tego czasu Lightning Arrow + Lightning Rod.",
+ "updated": "2026-12-13",
+ "note": "Deadeye na Ice Shot, trasa Akty 1-6 pod 1.0. Do 31 lvl Lightning Arrow + Lightning Rod, potem Ice Shot. Ice-Tipped Arrows w 1.0 dochodzi dopiero w Akcie 3.",
  "buildGlobal": [
+  {
+   "t": "Zmiany w 1.0",
+   "d": "Ice-Tipped Arrows ma teraz wyższy tier (9), więc nie wytniesz go w Akcie 1. Dochodzi w Akcie 3 z gemu lvl 10 w Utzaal. Ice Shot ma niższy tier (5), ale i tak zostaw go na gem lvl 9 z Sandswept Marsh, bo wtedy od razu jest mocniejszy. Liczby odłamków z Ice Shot nie da się już zwiększać. Mark of Siphoning nazywa się teraz Mark of Siphoning I. Z drzewka 1.0 zniknęła większość węzłów na kryt (m.in. Heartstopping, Heartbreaking, Struck Through), więc endgame z PoB trzeba będzie przeliczyć."
+  },
   {
    "t": "Ascendancy",
    "d": "1. Point Blank (Projectile Proximity Specialisation), 2. Endless Munitions, 3. Gathering Winds, 4. Mirage Deadeye (3 i 4 w endgame)."
@@ -53,14 +57,6 @@
    "https://poe2db.tw/us/Act_4"
   ],
   [
-   "Nagrody 0.5",
-   "https://mobalytics.gg/poe-2/guides/0-5-campaign-checklist-stats-rewards-skillpoints-and-more"
-  ],
-  [
-   "Stolen Barya",
-   "https://poe2db.tw/us/Interlude_The_Stolen_Barya"
-  ],
-  [
    "Build: Fubgun leveling",
    "https://mobalytics.gg/poe-2/builds/ice-shot-snipe-ranger-leveling"
   ],
@@ -71,6 +67,26 @@
   [
    "Build: Timesaver 0.5.5",
    "https://timesaver.gg/blog/poe2-0-5-5-ice-shot-deadeye-leveling-guide"
+  ],
+  [
+   "Patch notes 1.0 (zestawienie)",
+   "https://exilesbase.com/poe2/patch-notes/1.0.0"
+  ],
+  [
+   "Akt 5 (1.0)",
+   "https://pathofexile.gg/path-of-exile-2-act-5-walkthrough/"
+  ],
+  [
+   "Akt 6 (1.0)",
+   "https://pathofexile.gg/path-of-exile-2-act-6-walkthrough/"
+  ],
+  [
+   "Akty 5–6, lokacje (poe2db)",
+   "https://poe2db.tw/us/Act_5"
+  ],
+  [
+   "Gemy i drzewko 1.0: dane PathOfBuilding-PoE2",
+   "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
   ]
  ],
  "acts": [
@@ -297,7 +313,7 @@
       {
        "src": "Uncut Skill Gem lvl 4 · zasadzka przy Crop Circle",
        "kind": "skill",
-       "do": "Wybierz z listy skill: Ice-Tipped Arrows albo użyj gemu, żeby podnieść Lightning Arrow do poziomu 4.",
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Lightning Arrow do poziomu 4. (Ice-Tipped Arrows w 1.0 wymaga gemu poziomu 9, więc dojdzie dopiero w Akcie 3.)",
        "raw": "Wytnij Ice-Tipped Arrows albo podnieś Lightning Arrow do lvl 4."
       }
      ]
@@ -339,7 +355,7 @@
       {
        "src": "Uncut Support Gem lvl 1 · The Gallows (wisielec)",
        "kind": "support",
-       "do": "Wybierz z listy support: Magnified Area I. Na razie go odłóż: włożysz go pod Ice-Tipped Arrows (ok. 14 lvl).",
+       "do": "Wybierz z listy support: Magnified Area I. Na razie go odłóż: włożysz go pod Ice-Tipped Arrows w Akcie 3.",
        "raw": "Magnified Area I → zachowaj do Ice-Tipped Arrows (ok. 14 lvl)."
       }
      ]
@@ -349,13 +365,6 @@
      "type": "F",
      "do": "Zabij Candlemassa, potem Geonora (Sapphire Charm na zimne promienie). Hooded One, Akt 2.",
      "reward": "+20 Life",
-     "build": [
-      {
-       "lvl": "14",
-       "t": "Ice-Tipped Arrows",
-       "d": "Dodaj z Magnified Area I albo Elemental Armament I."
-      }
-     ],
      "hint": "Piętro 1: na północny wschód, przez most, Candlemass przy NE lub NW ścianie, schody na SE od niego. Piętra 2-3: idź przeciwnie do wejścia przez most. Count krzyczy, zjedź windą."
     }
    ],
@@ -744,7 +753,7 @@
       {
        "src": "Uncut Skill Gem lvl 10 · quest Treasures of Utzaal",
        "kind": "skill",
-       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Ice Shot albo Snipe do poziomu 10.",
+       "do": "Wybierz z listy skill: Ice-Tipped Arrows i włóż pod niego Magnified Area I. To skill na bossy (w 1.0 wymaga gemu poziomu 9 albo wyższego).",
        "raw": "Podnieś Ice Shot albo Snipe do lvl 10."
       }
      ]
@@ -909,171 +918,196 @@
    ]
   },
   {
-   "name": "Curse of Holten",
-   "lvl": "54-65",
+   "name": "Akt 5",
+   "lvl": "54-60",
    "steps": [
     {
-     "loc": "The Refuge",
+     "loc": "Kingsmarch",
      "type": "M",
-     "do": "Interludia w dowolnej kolejności.",
+     "do": "Po zabiciu Tavakaia porozmawiaj z Hooded One i popłyń do Oriath. Interludiów w 1.0 już nie ma, od razu zaczynasz Akt 5."
+    },
+    {
+     "loc": "Oriath Harbour",
+     "type": "F",
+     "do": "Idź w głąb lądu do murów miasta i uwolnij Cedrusa. Idź za nim i zabij Odyga, zanim zdąży donieść straży.",
+     "hint": "Na dwóch pustych statkach (The Admiral i The Fair Marylene) są klucz i zamknięta skrzynia. To opcjonalne, ale szybkie."
+    },
+    {
+     "loc": "The Hideaway",
+     "type": "M",
+     "do": "Miasto tego aktu. Porozmawiaj z Cedrusem i Hooded One, a potem z Elwynian: da Ci zadanie Restoring the Supply. Varric prowadzi misje Conquerors of Wraeclast, możesz je pominąć.",
      "build": [
       {
        "lvl": "54+",
-       "t": "Interludia",
+       "t": "Akt 5",
        "d": "Build się nie zmienia, tylko gemy i gear."
+      },
+      {
+       "lvl": "~58",
+       "t": "Ascendancy 3",
+       "d": "3. punkt ascendancy (punkty 5 i 6) robisz w Trial of the Sekhemas z Djinn Barya poziomu 60 lub wyżej. Taka Barya może wypaść już pod koniec Aktu 5 albo w Akcie 6, inaczej zrobisz to na początku endgame'u. Tu: Gathering Winds."
       }
      ]
     },
     {
-     "loc": "Scorched Farmlands",
+     "loc": "Slums of Theopolis",
      "type": "F",
-     "do": "Zabij Isolde i Heldrę."
+     "do": "Znajdź wejście do The Cisterns. Bossa Ursea możesz pominąć.",
+     "hint": "Tu nie ma waypointa, więc przejdź tę lokację za jednym razem."
     },
     {
-     "loc": "Stones of Serle",
+     "loc": "The Cisterns",
      "type": "F",
-     "do": "6 megalithów, Siora. W ciemności biegnij do świecącego kamienia.",
-     "hint": "6 megalithów na krawędzi mapy, Siora w kamiennym kręgu w środku."
+     "do": "Zniszcz gniazda karaluchów (Roach Nests), które blokują koło wodne. Zabij Vermin Lorda i idź dalej do Plaza of Patrons. Gdy będziesz w mieście, oddaj zadanie Elwynian: dostaniesz Mysterious Vial, wypij go.",
+     "reward": "+5% max Life",
+     "hint": "Bez zniszczenia gniazd nie dostaniesz nagrody, więc zrób to po drodze."
     },
     {
-     "loc": "The Blackwood",
+     "loc": "Plaza of Patrons",
      "type": "F",
-     "do": "Znajdź wejście do Holten."
+     "do": "Przywołaj Cedrusa (zaczyna się zadanie Dear Veronica). Znajdź dwa wejścia: do The Grand Arena i do Eternal Pantheon. Profane Colossusa możesz pominąć."
     },
     {
-     "loc": "Holten",
-     "type": "F",
-     "do": "Wejścia do Wolvenhold i Estate. Sigberta i Godwina pomiń."
-    },
-    {
-     "loc": "Wolvenhold",
+     "loc": "The Grand Arena",
      "type": "B",
-     "do": "Zabij Oswina, Warden's Ledger.",
-     "reward": "+2 skill pointy"
+     "do": "Zabij Thraxa, podnieś Veronicę i zanieś ją Cedrusowi do The Hideaway. Dostaniesz Book of Specialisation: kliknij ją prawym przyciskiem, bo dopiero wtedy liczy się nagroda.",
+     "reward": "+2 punkty Weapon Set",
+     "hint": "Boczna lokacja z Plaza of Patrons. Krótka i warta tych punktów."
     },
     {
-     "loc": "Holten Estate",
+     "loc": "Eternal Pantheon",
      "type": "F",
-     "do": "Zabij Wulfrica i Elswyth."
-    }
-   ]
-  },
-  {
-   "name": "Stolen Barya",
-   "lvl": "54-65",
-   "steps": [
-    {
-     "loc": "The Khari Bazaar",
-     "type": "M",
-     "do": "Hooded One i Asala."
+     "do": "Znajdź Temple of Innocence, przywołaj tam Cedrusa i Hooded One i porozmawiaj z Innocence. Phanosa możesz pominąć.",
+     "hint": "Krąg ośmiu posągów wokół zamkniętej skrzyni jest opcjonalny. Poradniki różnie opisują, jak działa, więc jeśli Ci się nie chce, omiń go."
     },
     {
-     "loc": "The Khari Crossing",
+     "loc": "The Hallowed Tombs",
      "type": "F",
-     "do": "Zabij Akthi i Anundra, zgłoś się do Risu. Zbierz waypointy.",
-     "reward": "+2 skill pointy",
-     "hint": "Arena bossów jest otwarta, z checkpointem obok. Wejścia z bazaru są ze wszystkich 4 stron."
+     "do": "Przejdź do Gardens of Cecilia. Po drodze jest boczne wejście do Blighted Crypt, wejdź tam (następny krok). Caelusa możesz pominąć."
     },
     {
-     "loc": "Skullmaw Stairway",
+     "loc": "Blighted Crypt",
      "type": "B",
-     "do": "Przy Molten Shrine. Molten One's Gift.",
-     "reward": "+5% Life",
-     "hint": "Wejście w zewnętrznej ścianie Khari Crossing, na północ od bazaru."
-    },
-    {
-     "loc": "Pools of Khatal",
-     "type": "F",
-     "do": "Tylko przejście."
-    },
-    {
-     "loc": "Sel Khari Sanctuary",
-     "type": "F",
-     "do": "Zabij Elzarah."
-    },
-    {
-     "loc": "The Galai Gates",
-     "type": "F",
-     "do": "Zabij Vornasa."
-    },
-    {
-     "loc": "Qimah",
-     "type": "B",
-     "do": "Orbala's Pillar: wybierz boon. Jado.",
-     "reward": "Boon",
-     "build": [
+     "do": "Przywołaj Elwynian, znajdź źródło zarazy i zniszcz Heart of the Blight. Rozbij Gemcrust Skull, który z niego wypadnie, i wróć do Elwynian do miasta.",
+     "reward": "+40 Spirit",
+     "hint": "Ta czaszka była wcześniej w Interludiach. Teraz to jedyne +40 Spirit w Aktach 5–6, więc nie pomijaj.",
+     "gems": [
       {
-       "lvl": "~60",
-       "t": "Boon",
-       "d": "Resy, movement speed albo global defences."
+       "src": "Uncut Skill Gem lvl 14 · Blighted Crypt (nagroda od Elwynian)",
+       "kind": "skill",
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Ice Shot do poziomu 14.",
+       "raw": ""
       }
-     ],
-     "hint": "Jeden z filarów jest schowany w niszy przy krawędzi mapy."
+     ]
     },
     {
-     "loc": "Qimah Reservoir",
+     "loc": "Gardens of Cecilia",
      "type": "F",
-     "do": "Zabij Azmadiego, Grand Barya."
+     "do": "Tylko przejście do Fallen Estates. Labirynt z żywopłotu i szklarnia są opcjonalne."
+    },
+    {
+     "loc": "Fallen Estates",
+     "type": "F",
+     "do": "Dojdź do bramy, przywołaj Cedrusa i Elwynian i wejdź do Estate of the High Templar.",
+     "hint": "Tu jest jedno z dwóch wejść do Den of Pleasure. Drugie jest w The Undercroft, więc możesz tam wejść później."
+    },
+    {
+     "loc": "Estate of the High Templar",
+     "type": "F",
+     "do": "Znajdź w posiadłości cztery popiersia (Busts) i połóż je na postumentach w Dining Hall. Potem zabij Siro.",
+     "hint": "Popiersia są porozrzucane po pokojach. Sprawdzaj boczne pomieszczenia, zanim pójdziesz do jadalni."
+    },
+    {
+     "loc": "Den of Pleasure",
+     "type": "B",
+     "do": "Zabij Armando w Theater of Flesh. Dostaniesz Book of Specialisation: kliknij ją prawym przyciskiem.",
+     "reward": "+2 punkty Weapon Set"
+    },
+    {
+     "loc": "The Undercroft",
+     "type": "F",
+     "do": "Znajdź wyjście do Cradle of the Nine. Rozmowa z Rafe w Makeshift Prison jest opcjonalna."
+    },
+    {
+     "loc": "Cradle of the Nine",
+     "type": "F",
+     "do": "Obejrzyj ceremonię, dojdź do sarkofagu, porozmawiaj z Essie i zabij Paulusa. Potem porozmawiaj z Innocence."
+    },
+    {
+     "loc": "The Procession Hall",
+     "type": "F",
+     "do": "Zabij Nero i idź do Noble Terraces."
+    },
+    {
+     "loc": "Noble Terraces",
+     "type": "F",
+     "do": "Znajdź Sea Gate, zabij Magnusa i otwórz bramę dźwignią."
+    },
+    {
+     "loc": "Square of the Saviour",
+     "type": "F",
+     "do": "Porozmawiaj z Hooded One i zabij Lumeriusa. Koniec aktu.",
+     "hint": "Przed walką stoją skrzynie z zapasami (Twilight Bureaus). Otwórz je, zanim zaczniesz."
     }
    ]
   },
   {
-   "name": "Doryani's Contingency",
-   "lvl": "54-65",
+   "name": "Akt 6",
+   "lvl": "61-65",
    "steps": [
     {
-     "loc": "The Glade",
+     "loc": "All That Remains",
      "type": "M",
-     "do": "Pogadaj z NPC."
+     "do": "Miasto tego aktu. Porozmawiaj z Hooded One i wejdź do Corrupted Expanse."
     },
     {
-     "loc": "Ashen Forest",
+     "loc": "Corrupted Expanse",
      "type": "F",
-     "do": "Wejście do Kriar Village."
+     "do": "To centrum aktu: stąd wchodzisz do czterech snów i tu wracasz po każdym z nich. Porozmawiaj z Hooded One.",
+     "hint": "Trzy pierwsze sny możesz zrobić w dowolnej kolejności."
     },
     {
-     "loc": "Kriar Village",
+     "loc": "Asala's Dream",
      "type": "F",
-     "do": "Zabij Lytharę szybko, Gemcrust Skull.",
-     "reward": "+40 Spirit"
+     "do": "Uwolnij Asalę: pokonaj Asala, the Divine Sekhema, a potem otwórz kokon."
     },
     {
-     "loc": "Glacial Tarn",
+     "loc": "Doryani's Dream",
      "type": "F",
-     "do": "Zabij Rakkara."
+     "do": "To samo co wyżej: pokonaj Doryani, the Prodigium i otwórz kokon."
     },
     {
-     "loc": "Howling Caves",
-     "type": "B",
-     "do": "Zabij Yeti, Icy Tusks dla Hildy.",
-     "reward": "+2 skill pointy"
-    },
-    {
-     "loc": "Kriar Peaks",
+     "loc": "Tavakai's Dream",
      "type": "F",
-     "do": "Darmowy unique od Madoxa.",
-     "hint": "Wejdź na szczyt, platforma w dół prowadzi do Etched Ravine."
+     "do": "To samo co wyżej: pokonaj Tavakai, the Ngakuramakoi i otwórz kokon."
     },
     {
-     "loc": "Etched Ravine",
+     "loc": "Oriana's Dream",
      "type": "F",
-     "do": "Zabij Stormgore."
+     "do": "Wróć do Hooded One w Corrupted Expanse i wejdź do snu Oriany. Pokonaj ją w Church of the Fractured. Dostaniesz Book of Specialisation: kliknij ją prawym przyciskiem.",
+     "reward": "+2 punkty Weapon Set"
     },
     {
-     "loc": "The Cuachic Vault",
+     "loc": "Domain of the Beast",
      "type": "F",
-     "do": "Zabij Zelinę i Zolina."
+     "do": "Dojdź do wejścia do Nexus of Nightmare. Kryształy z Essence po drodze są opcjonalne.",
+     "hint": "Przed Bestią sprawdź resy: najlepiej 75% na ogień, zimno i błyskawice."
     },
     {
-     "loc": "Kingsmarch",
+     "loc": "Nexus of Nightmare",
      "type": "F",
-     "do": "Po 3 interludiach: Hooded One, Oriath, endgame.",
-     "reward": "+2 skill pointy",
+     "do": "Pokonaj Bestię, ostatniego bossa kampanii, i porozmawiaj z Doryanim. Z bossa wypada Book of Specialisation: kliknij ją prawym przyciskiem.",
+     "reward": "+2 punkty Weapon Set"
+    },
+    {
+     "loc": "The Ziggurat Refuge",
+     "type": "M",
+     "do": "Koniec kampanii. To miasto endgame'u, stąd zaczynasz mapy.",
      "build": [
       {
        "lvl": "65",
        "t": "Endgame",
-       "d": "Przejdź na endgame'owy setup buildu."
+       "d": "Przejdź na endgame'owy setup buildu (zakładka Gemy → Endgame)."
       }
      ]
     }
@@ -1091,7 +1125,7 @@
   },
   {
    "t": "Odkładaj wysokie gemy",
-   "d": "Gem wyższego poziomu nie musi iść od razu. Zostaw go na skill, który dopiero dojdzie (tu: lvl 7 na Freezing Mark, lvl 9 na Ice Shot)."
+   "d": "Gem wyższego poziomu nie musi iść od razu. Zostaw go na skill, który dopiero dojdzie (tu: lvl 7 na Freezing Mark, lvl 9 na Ice Shot, lvl 10 na Ice-Tipped Arrows)."
   },
   {
    "t": "Support gemy",
@@ -1159,11 +1193,6 @@
        "lvl": "~11",
        "t": "Spirit Gem z Freythorn",
        "d": "Herald of Thunder."
-      },
-      {
-       "lvl": "14",
-       "t": "Ice-Tipped Arrows",
-       "d": "Dodaj, gdy dostaniesz gem."
       }
      ]
     },
@@ -1198,7 +1227,7 @@
       {
        "lvl": "14",
        "t": "Magnified Area I",
-       "d": "Na Ice-Tipped Arrows (albo Elemental Armament I, gdy brakuje atrybutów)."
+       "d": "Odłóż na Ice-Tipped Arrows (Akt 3)."
       }
      ]
     },
@@ -1332,8 +1361,8 @@
       },
       {
        "lvl": "~38",
-       "t": "lvl 10 z Mektula, lvl 11 z Utzaal",
-       "d": "Na Ice Shot / Snipe."
+       "t": "lvl 10 z Utzaal",
+       "d": "Wytnij Ice-Tipped Arrows (w 1.0 tier 9) z Magnified Area I. Kolejne gemy na Ice Shot i Snipe."
       },
       {
        "lvl": "41",
@@ -1370,7 +1399,7 @@
    ]
   },
   {
-   "name": "Akt 4 i Interludia",
+   "name": "Akty 4–6",
    "groups": [
     {
      "t": "Podnoszenie",
@@ -1403,7 +1432,7 @@
       {
        "lvl": "54+",
        "t": "Wyższe tiery",
-       "d": "W Interludiach wypadają mocniejsze tiery. Wymieniaj I i II na wyższe na Ice Shot i Snipe."
+       "d": "W Aktach 5–6 wypadają mocniejsze tiery. Wymieniaj I i II na wyższe na Ice Shot i Snipe."
       }
      ]
     }
@@ -1423,7 +1452,7 @@
       {
        "lvl": "",
        "t": "Snipe",
-       "d": "Window of Opportunity II, Elemental Armament II, Concentrated Area, Elemental Focus, Inexorable Critical I, Garukhan's Resolve"
+       "d": "Window of Opportunity II, Elemental Armament II, Concentrated Area, Elemental Focus, Inexorable Critical I (usunięty w 1.0), Garukhan's Resolve"
       },
       {
        "lvl": "",
@@ -1433,17 +1462,17 @@
       {
        "lvl": "",
        "t": "Ice-Tipped Arrows",
-       "d": "Magnified Area II, Elemental Armament II, Short Fuse I, Blindside, Longshot II"
+       "d": "Magnified Area II, Elemental Armament II, Short Fuse I, Blindside (usunięty w 1.0), Longshot II"
       },
       {
        "lvl": "",
        "t": "Tornado Shot",
-       "d": "Overabundance II, Prolonged Duration II, Durability, Blind II"
+       "d": "Overabundance II, Prolonged Duration II, Durability I, Blinding Potency (Blind I i II usunięte w 1.0)"
       },
       {
        "lvl": "",
        "t": "Wind Dancer",
-       "d": "Blind II, Pin II, Knockback"
+       "d": "Blinding Potency (Blind I i II usunięte w 1.0), Pin, Knockback"
       },
       {
        "lvl": "",
@@ -1795,11 +1824,10 @@
     "auto": true
    },
    {
-    "t": "Interludia",
+    "t": "Akty 5–6",
     "acts": [
      4,
-     5,
-     6
+     5
     ],
     "nodes": [
      50459,
@@ -2097,7 +2125,8 @@
     "url": "https://www.pathofexile.com/passive-skill-tree/AAAABgIBg4OxZ8yMPf6JiaKO4PAVEPra7W2Mhz0vLnCj9ABg0gIXwA3woe8Md-dQxQxibZJl-38h3IUuMTmF3UsUuWw5hXiZyZBwI1rARDRr-ZC5DpZdLVTDTKJsrujhD_lW0N8kvZXGAVCjldbIvoUKFkSM7FmCt323D5MHMQt4d8HJ-1rVPw5_-ze2kztZG7v06Uh-P17fLl-oSjXXlokNZxLGNTjxipaNDdegOdlFRoHtP-B25DpIdDjL5rhh39bH3g_xFrmaFqqE3xGnXqKFuS48QsA1nItMeslBQQcJgwYAPKWwfFFNYFW5zkCnKgAeRb50r-oJo5Nhftcwl0hxQH_ROm5uYi_dNF8AAA=="
    }
   ],
-  "note": "Etapy Akt 1 – Interludia ułożyłam sama z drzewka docelowego (kod PoB ma tylko build końcowy): najkrótsza droga do najbliższego notable, liczba punktów szacunkowa na koniec aktu. Drzewko pokazuję w wersji 0.4, bo na niej autor zrobił kod; w 0.5 Crashing Wave, The Wild Cat i Deadly Force mają trochę inne staty, a jeden mały węzeł zmienił nazwę."
+  "note": "Etapy Akt 1 – Akt 6 ułożyłam sama z drzewka docelowego (kod PoB ma tylko build końcowy): najkrótsza droga do najbliższego notable, liczba punktów szacunkowa na koniec aktu. Drzewko pokazuję w wersji 0.4, bo na niej autor zrobił kod; w 0.5 Crashing Wave, The Wild Cat i Deadly Force mają trochę inne staty, a jeden mały węzeł zmienił nazwę.",
+  "warn": "Drzewko jest jeszcze z kodu PoB na 0.4. W 1.0 drzewko mocno się zmieniło: doszły setki nowych węzłów, ścieżki biegną inaczej, a kryt, ładunki, Bleed, Blind i Armour Break straciły większość węzłów. Nazwy notable dalej pomagają, ale kolejność i ścieżki traktuj orientacyjnie. Gdy autor wyda kod PoB na 1.0, wklej mi go, to podmienię drzewko."
  },
  "gear": [
   {
@@ -2503,10 +2532,6 @@
      5
     ],
     [
-     "Ice-Tipped Arrows",
-     5
-    ],
-    [
      "Herald of Thunder",
      5
     ]
@@ -2559,6 +2584,10 @@
     [
      "Tornado Shot",
      11
+    ],
+    [
+     "Ice-Tipped Arrows",
+     10
     ]
    ]
   },
@@ -2592,52 +2621,27 @@
    "items": [
     [
      "Ice Shot",
-     16
+     14
     ],
     [
      "Snipe",
-     16
+     14
     ],
     [
      "Freezing Mark",
-     16
+     14
     ],
     [
      "Herald of Ice",
-     16
+     14
     ],
     [
      "Tornado Shot",
-     16
+     14
     ]
    ]
   },
   "5": {
-   "src": "est",
-   "items": [
-    [
-     "Ice Shot",
-     16
-    ],
-    [
-     "Snipe",
-     16
-    ],
-    [
-     "Freezing Mark",
-     16
-    ],
-    [
-     "Herald of Ice",
-     16
-    ],
-    [
-     "Tornado Shot",
-     16
-    ]
-   ]
-  },
-  "6": {
    "src": "est",
    "items": [
     [

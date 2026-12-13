@@ -1,11 +1,15 @@
 {
  "id": "poe2-shieldwall-warbringer-05",
  "game": "Path of Exile 2",
- "patch": "0.5.x (Akty 1-4 + Interludia)",
+ "patch": "1.0 (Akty 1-6)",
  "build": "Shield Wall Warbringer (Warrior)",
- "updated": "2026-12-07",
- "note": "Warrior → Warbringer: Akt 1 na buławie (Rolling Slam, Boneshatter), od Aktu 2 tarcza, Shield Wall i warcry, które ją wysadzają. Maxroll blokuje pobieranie, więc build złożony z innych poradników Shield Wall na 0.5. 11.12.2026 wchodzi PoE 2 1.0, wtedy do aktualizacji.",
+ "updated": "2026-12-13",
+ "note": "Warrior → Warbringer, trasa Akty 1-6 pod 1.0. Akt 1 na buławie (Rolling Slam, Boneshatter), od Aktu 2 tarcza, Shield Wall i warcry, które ją wysadzają. Build złożony z kilku poradników na 0.5 (bez kodu PoB).",
  "buildGlobal": [
+  {
+   "t": "Zmiany w 1.0",
+   "d": "Raise Shield ma teraz poziomy jak inne gemy, więc warto go podnosić uncut gemami. Z drzewka 1.0 zniknęły węzły na Armour Break i większość ładunków Endurance, a support Armour Break jest wycofany. Łamanie Armour daje więc głównie ascendancy Anvil's Weight. Shield Wall i warcry działają jak wcześniej."
+  },
   {
    "t": "Plan",
    "d": "Akt 1: dwuręczna buława, Rolling Slam czyści, Boneshatter i Mace Strike (potem Perfect Strike) na bossy. Od Aktu 2: buława jednoręczna + tarcza. Stawiasz Shield Wall, a warcry (Infernal Cry, Fortifying Cry) albo slam ją wysadzają."
@@ -24,7 +28,7 @@
   },
   {
    "t": "Drzewko",
-   "d": "Kodu PoB nie było, więc nie ma zakładki Drzewko. Priorytety: atak, melee, obszar, Attack Speed i tarcza. Armour Break i Fire na Weapon Set 1, węzły warcry na Weapon Set 2, resztę w Armour. Jeśli wkleisz kod PoB z Maxroll, dodam drzewko i ekwipunek."
+   "d": "Kodu PoB nie było, więc nie ma zakładki Drzewko. Priorytety: atak, melee, obszar, Attack Speed i tarcza. Ogień na Weapon Set 1, węzły warcry na Weapon Set 2, resztę w Armour (węzłów Armour Break w 1.0 już nie ma). Jeśli wkleisz kod PoB z Maxroll na 1.0, dodam drzewko i ekwipunek."
   }
  ],
  "sources": [
@@ -59,6 +63,26 @@
   [
    "Akt 3 i 4 (poe2db)",
    "https://poe2db.tw/us/Act_3"
+  ],
+  [
+   "Patch notes 1.0 (zestawienie)",
+   "https://exilesbase.com/poe2/patch-notes/1.0.0"
+  ],
+  [
+   "Akt 5 (1.0)",
+   "https://pathofexile.gg/path-of-exile-2-act-5-walkthrough/"
+  ],
+  [
+   "Akt 6 (1.0)",
+   "https://pathofexile.gg/path-of-exile-2-act-6-walkthrough/"
+  ],
+  [
+   "Akty 5–6, lokacje (poe2db)",
+   "https://poe2db.tw/us/Act_5"
+  ],
+  [
+   "Gemy i drzewko 1.0: dane PathOfBuilding-PoE2",
+   "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
   ]
  ],
  "acts": [
@@ -784,159 +808,186 @@
    ]
   },
   {
-   "name": "Curse of Holten",
-   "lvl": "54-65",
+   "name": "Akt 5",
+   "lvl": "54-60",
    "steps": [
     {
-     "loc": "The Refuge",
+     "loc": "Kingsmarch",
      "type": "M",
-     "do": "Interludia w dowolnej kolejności."
+     "do": "Po zabiciu Tavakaia porozmawiaj z Hooded One i popłyń do Oriath. Interludiów w 1.0 już nie ma, od razu zaczynasz Akt 5."
     },
     {
-     "loc": "Scorched Farmlands",
+     "loc": "Oriath Harbour",
      "type": "F",
-     "do": "Zabij Isolde i Heldrę."
+     "do": "Idź w głąb lądu do murów miasta i uwolnij Cedrusa. Idź za nim i zabij Odyga, zanim zdąży donieść straży.",
+     "hint": "Na dwóch pustych statkach (The Admiral i The Fair Marylene) są klucz i zamknięta skrzynia. To opcjonalne, ale szybkie."
     },
     {
-     "loc": "Stones of Serle",
-     "type": "F",
-     "do": "6 megalithów, Siora. W ciemności biegnij do świecącego kamienia.",
-     "hint": "6 megalithów na krawędzi mapy, Siora w kamiennym kręgu w środku."
-    },
-    {
-     "loc": "The Blackwood",
-     "type": "F",
-     "do": "Znajdź wejście do Holten."
-    },
-    {
-     "loc": "Holten",
-     "type": "F",
-     "do": "Wejścia do Wolvenhold i Estate. Sigberta i Godwina pomiń."
-    },
-    {
-     "loc": "Wolvenhold",
-     "type": "B",
-     "do": "Zabij Oswina, Warden's Ledger.",
-     "reward": "+2 skill pointy",
+     "loc": "The Hideaway",
+     "type": "M",
+     "do": "Miasto tego aktu. Porozmawiaj z Cedrusem i Hooded One, a potem z Elwynian: da Ci zadanie Restoring the Supply. Varric prowadzi misje Conquerors of Wraeclast, możesz je pominąć.",
      "build": [
       {
        "lvl": "~58",
        "t": "Ascendancy 3",
-       "d": "Warbringer: Jade Heritage (Encase in Jade, mniej obrażeń fizycznych)."
+       "d": "3. punkt ascendancy (punkty 5 i 6) robisz w Trial of the Sekhemas z Djinn Barya poziomu 60 lub wyżej. Taka Barya może wypaść już pod koniec Aktu 5 albo w Akcie 6, inaczej zrobisz to na początku endgame'u. Tu: Jade Heritage (Encase in Jade, mniej obrażeń fizycznych)."
       }
      ]
     },
     {
-     "loc": "Holten Estate",
+     "loc": "Slums of Theopolis",
      "type": "F",
-     "do": "Zabij Wulfrica i Elswyth."
+     "do": "Znajdź wejście do The Cisterns. Bossa Ursea możesz pominąć.",
+     "hint": "Tu nie ma waypointa, więc przejdź tę lokację za jednym razem."
+    },
+    {
+     "loc": "The Cisterns",
+     "type": "F",
+     "do": "Zniszcz gniazda karaluchów (Roach Nests), które blokują koło wodne. Zabij Vermin Lorda i idź dalej do Plaza of Patrons. Gdy będziesz w mieście, oddaj zadanie Elwynian: dostaniesz Mysterious Vial, wypij go.",
+     "reward": "+5% max Life",
+     "hint": "Bez zniszczenia gniazd nie dostaniesz nagrody, więc zrób to po drodze."
+    },
+    {
+     "loc": "Plaza of Patrons",
+     "type": "F",
+     "do": "Przywołaj Cedrusa (zaczyna się zadanie Dear Veronica). Znajdź dwa wejścia: do The Grand Arena i do Eternal Pantheon. Profane Colossusa możesz pominąć."
+    },
+    {
+     "loc": "The Grand Arena",
+     "type": "B",
+     "do": "Zabij Thraxa, podnieś Veronicę i zanieś ją Cedrusowi do The Hideaway. Dostaniesz Book of Specialisation: kliknij ją prawym przyciskiem, bo dopiero wtedy liczy się nagroda.",
+     "reward": "+2 punkty Weapon Set",
+     "hint": "Boczna lokacja z Plaza of Patrons. Krótka i warta tych punktów."
+    },
+    {
+     "loc": "Eternal Pantheon",
+     "type": "F",
+     "do": "Znajdź Temple of Innocence, przywołaj tam Cedrusa i Hooded One i porozmawiaj z Innocence. Phanosa możesz pominąć.",
+     "hint": "Krąg ośmiu posągów wokół zamkniętej skrzyni jest opcjonalny. Poradniki różnie opisują, jak działa, więc jeśli Ci się nie chce, omiń go."
+    },
+    {
+     "loc": "The Hallowed Tombs",
+     "type": "F",
+     "do": "Przejdź do Gardens of Cecilia. Po drodze jest boczne wejście do Blighted Crypt, wejdź tam (następny krok). Caelusa możesz pominąć."
+    },
+    {
+     "loc": "Blighted Crypt",
+     "type": "B",
+     "do": "Przywołaj Elwynian, znajdź źródło zarazy i zniszcz Heart of the Blight. Rozbij Gemcrust Skull, który z niego wypadnie, i wróć do Elwynian do miasta.",
+     "reward": "+40 Spirit",
+     "hint": "Ta czaszka była wcześniej w Interludiach. Teraz to jedyne +40 Spirit w Aktach 5–6, więc nie pomijaj.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 14 · Blighted Crypt (nagroda od Elwynian)",
+       "kind": "skill",
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Shield Wall do poziomu 14.",
+       "raw": ""
+      }
+     ]
+    },
+    {
+     "loc": "Gardens of Cecilia",
+     "type": "F",
+     "do": "Tylko przejście do Fallen Estates. Labirynt z żywopłotu i szklarnia są opcjonalne."
+    },
+    {
+     "loc": "Fallen Estates",
+     "type": "F",
+     "do": "Dojdź do bramy, przywołaj Cedrusa i Elwynian i wejdź do Estate of the High Templar.",
+     "hint": "Tu jest jedno z dwóch wejść do Den of Pleasure. Drugie jest w The Undercroft, więc możesz tam wejść później."
+    },
+    {
+     "loc": "Estate of the High Templar",
+     "type": "F",
+     "do": "Znajdź w posiadłości cztery popiersia (Busts) i połóż je na postumentach w Dining Hall. Potem zabij Siro.",
+     "hint": "Popiersia są porozrzucane po pokojach. Sprawdzaj boczne pomieszczenia, zanim pójdziesz do jadalni."
+    },
+    {
+     "loc": "Den of Pleasure",
+     "type": "B",
+     "do": "Zabij Armando w Theater of Flesh. Dostaniesz Book of Specialisation: kliknij ją prawym przyciskiem.",
+     "reward": "+2 punkty Weapon Set"
+    },
+    {
+     "loc": "The Undercroft",
+     "type": "F",
+     "do": "Znajdź wyjście do Cradle of the Nine. Rozmowa z Rafe w Makeshift Prison jest opcjonalna."
+    },
+    {
+     "loc": "Cradle of the Nine",
+     "type": "F",
+     "do": "Obejrzyj ceremonię, dojdź do sarkofagu, porozmawiaj z Essie i zabij Paulusa. Potem porozmawiaj z Innocence."
+    },
+    {
+     "loc": "The Procession Hall",
+     "type": "F",
+     "do": "Zabij Nero i idź do Noble Terraces."
+    },
+    {
+     "loc": "Noble Terraces",
+     "type": "F",
+     "do": "Znajdź Sea Gate, zabij Magnusa i otwórz bramę dźwignią."
+    },
+    {
+     "loc": "Square of the Saviour",
+     "type": "F",
+     "do": "Porozmawiaj z Hooded One i zabij Lumeriusa. Koniec aktu.",
+     "hint": "Przed walką stoją skrzynie z zapasami (Twilight Bureaus). Otwórz je, zanim zaczniesz."
     }
    ]
   },
   {
-   "name": "Stolen Barya",
-   "lvl": "54-65",
+   "name": "Akt 6",
+   "lvl": "61-65",
    "steps": [
     {
-     "loc": "The Khari Bazaar",
+     "loc": "All That Remains",
      "type": "M",
-     "do": "Hooded One i Asala."
+     "do": "Miasto tego aktu. Porozmawiaj z Hooded One i wejdź do Corrupted Expanse."
     },
     {
-     "loc": "The Khari Crossing",
+     "loc": "Corrupted Expanse",
      "type": "F",
-     "do": "Zabij Akthi i Anundra, zgłoś się do Risu. Zbierz waypointy.",
-     "reward": "+2 skill pointy",
-     "hint": "Arena bossów jest otwarta, z checkpointem obok. Wejścia z bazaru są ze wszystkich 4 stron."
+     "do": "To centrum aktu: stąd wchodzisz do czterech snów i tu wracasz po każdym z nich. Porozmawiaj z Hooded One.",
+     "hint": "Trzy pierwsze sny możesz zrobić w dowolnej kolejności."
     },
     {
-     "loc": "Skullmaw Stairway",
-     "type": "B",
-     "do": "Przy Molten Shrine. Molten One's Gift.",
-     "reward": "+5% Life",
-     "hint": "Wejście w zewnętrznej ścianie Khari Crossing, na północ od bazaru."
-    },
-    {
-     "loc": "Pools of Khatal",
+     "loc": "Asala's Dream",
      "type": "F",
-     "do": "Tylko przejście."
+     "do": "Uwolnij Asalę: pokonaj Asala, the Divine Sekhema, a potem otwórz kokon."
     },
     {
-     "loc": "Sel Khari Sanctuary",
+     "loc": "Doryani's Dream",
      "type": "F",
-     "do": "Zabij Elzarah."
+     "do": "To samo co wyżej: pokonaj Doryani, the Prodigium i otwórz kokon."
     },
     {
-     "loc": "The Galai Gates",
+     "loc": "Tavakai's Dream",
      "type": "F",
-     "do": "Zabij Vornasa."
+     "do": "To samo co wyżej: pokonaj Tavakai, the Ngakuramakoi i otwórz kokon."
     },
     {
-     "loc": "Qimah",
-     "type": "B",
-     "do": "Orbala's Pillar: wybierz boon. Jado.",
-     "reward": "Boon",
-     "hint": "Jeden z filarów jest schowany w niszy przy krawędzi mapy."
-    },
-    {
-     "loc": "Qimah Reservoir",
+     "loc": "Oriana's Dream",
      "type": "F",
-     "do": "Zabij Azmadiego, Grand Barya."
-    }
-   ]
-  },
-  {
-   "name": "Doryani's Contingency",
-   "lvl": "54-65",
-   "steps": [
+     "do": "Wróć do Hooded One w Corrupted Expanse i wejdź do snu Oriany. Pokonaj ją w Church of the Fractured. Dostaniesz Book of Specialisation: kliknij ją prawym przyciskiem.",
+     "reward": "+2 punkty Weapon Set"
+    },
     {
-     "loc": "The Glade",
+     "loc": "Domain of the Beast",
+     "type": "F",
+     "do": "Dojdź do wejścia do Nexus of Nightmare. Kryształy z Essence po drodze są opcjonalne.",
+     "hint": "Przed Bestią sprawdź resy: najlepiej 75% na ogień, zimno i błyskawice."
+    },
+    {
+     "loc": "Nexus of Nightmare",
+     "type": "F",
+     "do": "Pokonaj Bestię, ostatniego bossa kampanii, i porozmawiaj z Doryanim. Z bossa wypada Book of Specialisation: kliknij ją prawym przyciskiem.",
+     "reward": "+2 punkty Weapon Set"
+    },
+    {
+     "loc": "The Ziggurat Refuge",
      "type": "M",
-     "do": "Pogadaj z NPC."
-    },
-    {
-     "loc": "Ashen Forest",
-     "type": "F",
-     "do": "Wejście do Kriar Village."
-    },
-    {
-     "loc": "Kriar Village",
-     "type": "F",
-     "do": "Zabij Lytharę szybko, Gemcrust Skull.",
-     "reward": "+40 Spirit"
-    },
-    {
-     "loc": "Glacial Tarn",
-     "type": "F",
-     "do": "Zabij Rakkara."
-    },
-    {
-     "loc": "Howling Caves",
-     "type": "B",
-     "do": "Zabij Yeti, Icy Tusks dla Hildy.",
-     "reward": "+2 skill pointy"
-    },
-    {
-     "loc": "Kriar Peaks",
-     "type": "F",
-     "do": "Darmowy unique od Madoxa.",
-     "hint": "Wejdź na szczyt, platforma w dół prowadzi do Etched Ravine."
-    },
-    {
-     "loc": "Etched Ravine",
-     "type": "F",
-     "do": "Zabij Stormgore."
-    },
-    {
-     "loc": "The Cuachic Vault",
-     "type": "F",
-     "do": "Zabij Zelinę i Zolina."
-    },
-    {
-     "loc": "Kingsmarch",
-     "type": "F",
-     "do": "Po 3 interludiach: Hooded One, Oriath, endgame.",
-     "reward": "+2 skill pointy",
+     "do": "Koniec kampanii. To miasto endgame'u, stąd zaczynasz mapy.",
      "build": [
       {
        "lvl": "~65",
@@ -1092,7 +1143,7 @@
    ]
   },
   {
-   "name": "Akt 3-4",
+   "name": "Akty 3–6",
    "groups": [
     {
      "t": "Podnoszenie",
@@ -1292,52 +1343,27 @@
    "items": [
     [
      "Shield Wall",
-     16
+     14
     ],
     [
      "Infernal Cry",
-     16
+     14
     ],
     [
      "Fortifying Cry",
-     16
+     14
     ],
     [
      "Herald of Ash",
-     16
+     14
     ],
     [
      "Berserk albo War Banner",
-     16
+     14
     ]
    ]
   },
   "5": {
-   "src": "est",
-   "items": [
-    [
-     "Shield Wall",
-     16
-    ],
-    [
-     "Infernal Cry",
-     16
-    ],
-    [
-     "Fortifying Cry",
-     16
-    ],
-    [
-     "Herald of Ash",
-     16
-    ],
-    [
-     "Berserk albo War Banner",
-     16
-    ]
-   ]
-  },
-  "6": {
    "src": "est",
    "items": [
     [

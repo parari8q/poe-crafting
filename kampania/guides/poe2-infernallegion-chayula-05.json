@@ -1,14 +1,18 @@
 {
  "id": "poe2-infernallegion-chayula-05",
  "game": "Path of Exile 2",
- "patch": "0.5.x (Akty 1-4 + Interludia)",
+ "patch": "1.0 (Akty 1-6)",
  "build": "Infernal Legion Acolyte of Chayula (Monk)",
- "updated": "2026-12-10",
- "note": "Monk → Acolyte of Chayula: Akty 1-4 bez broni (Hollow Palm Technique) na chłodzie: Ice Strike, Herald of Ice, Tempest Bell. Na początku Interludiów respec na towarzyszy (Companion) z Infernal Legion. 12 etapów drzewka, gemy i gear z kodu PoB do poradnika Maxroll. 11.12.2026 wchodzi PoE 2 1.0, wtedy do aktualizacji.",
+ "updated": "2026-12-13",
+ "note": "Monk → Acolyte of Chayula, trasa Akty 1-6 pod 1.0. Akty 1-4 bez broni (Hollow Palm Technique) na chłodzie: Ice Strike, Herald of Ice, Tempest Bell. Na początku Aktu 5 respec na towarzyszy (Companion) z Infernal Legion. Drzewko, gemy i gear z kodu PoB (wersja 0.5).",
  "buildGlobal": [
   {
+   "t": "Zmiany w 1.0",
+   "d": "Towarzysze (Companion) odradzają się teraz po 15 s zamiast 7,5 s, więc pilnuj, żeby Plague Harvester nie ginął za często. Acolyte of Chayula dostał w 1.0 nowe węzły ascendancy (Order of the Keepers, Shared Teachings), których kod PoB jeszcze nie zna. Supporty: Remnant Potency ma teraz jeden tier (3), więc w Akcie 2 bierzesz Abundant Remnants I. Mark of Siphoning to teraz Mark of Siphoning I. Selfless Remnants i Heightened Curse mają tier 5, czyli są od Aktu 5, i tam też są w tym buildzie. Overcharge, Upwelling, Bleed III, Blind II i supporty na kryt zniknęły: zamienniki są wpisane przy gemach."
+  },
+  {
    "t": "Plan",
-   "d": "Akty 1-4: walczysz gołymi rękami dzięki Hollow Palm Technique (bez broni i tarczy). Ice Strike, Frozen Locus i Glacial Cascade czyszczą, Herald of Ice wysadza zamrożone potwory, Tempest Bell i Frost Bomb na bossy. Od Interludiów: towarzysze (Companion: Plague Harvester z Infernal Legion i Diretusk Boar), Shrine Sceptre z Purity of Fire i tarcza."
+   "d": "Akty 1-4: walczysz gołymi rękami dzięki Hollow Palm Technique (bez broni i tarczy). Ice Strike, Frozen Locus i Glacial Cascade czyszczą, Herald of Ice wysadza zamrożone potwory, Tempest Bell i Frost Bomb na bossy. Od Aktu 5: towarzysze (Companion: Plague Harvester z Infernal Legion i Diretusk Boar), Shrine Sceptre z Purity of Fire i tarcza."
   },
   {
    "t": "Ascendancy (z PoB)",
@@ -16,14 +20,14 @@
   },
   {
    "t": "Respec na Infernal Legion",
-   "d": "Na początku Interludiów zdejmujesz notable pod walkę wręcz (Hollow Palm Technique, Tenfold Attacks, Thin Ice, Heavy Frost, Flow State i inne) i bierzesz towarzyszy: Living Death, Bond of the Ape, Unspoken Bond, Trusted Kinship, Long Distance Relationship. Odłóż złoto."
+   "d": "Na początku Aktu 5 zdejmujesz notable pod walkę wręcz (Hollow Palm Technique, Tenfold Attacks, Thin Ice, Heavy Frost, Flow State i inne) i bierzesz towarzyszy: Living Death, Bond of the Ape, Unspoken Bond, Trusted Kinship, Long Distance Relationship. Odłóż złoto."
   },
   {
    "t": "Gear w Aktach 1-4",
    "d": "Bez broni. Rękawice i amulet z +Level of all Melee Skills, pierścień z Adds Cold Damage to Attacks, Leech of Physical Attack Damage as Mana, Evasion/Energy Shield, buty 25% Movement Speed, Life + resy."
   },
   {
-   "t": "Gear od Interludiów",
+   "t": "Gear od Aktu 5",
    "d": "Shrine Sceptre (Purity of Fire) z Allies in your Presence deal increased Damage i +Minion Skills, Array Buckler, hełm i amulet z +Minion Skills. Potem Trenchtimbre i Saitha's Spear (Spearfield) w drugim zestawie broni."
   },
   {
@@ -51,6 +55,26 @@
   [
    "Akt 3 i 4 (poe2db)",
    "https://poe2db.tw/us/Act_3"
+  ],
+  [
+   "Patch notes 1.0 (zestawienie)",
+   "https://exilesbase.com/poe2/patch-notes/1.0.0"
+  ],
+  [
+   "Akt 5 (1.0)",
+   "https://pathofexile.gg/path-of-exile-2-act-5-walkthrough/"
+  ],
+  [
+   "Akt 6 (1.0)",
+   "https://pathofexile.gg/path-of-exile-2-act-6-walkthrough/"
+  ],
+  [
+   "Akty 5–6, lokacje (poe2db)",
+   "https://poe2db.tw/us/Act_5"
+  ],
+  [
+   "Gemy i drzewko 1.0: dane PathOfBuilding-PoE2",
+   "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
   ]
  ],
  "acts": [
@@ -334,7 +358,7 @@
       {
        "lvl": "~16",
        "t": "Into the Breach",
-       "d": "Into the Breach (Remnant Potency I, Harmonic Remnants I): zbierasz Remnants Chayuli."
+       "d": "Into the Breach (Abundant Remnants I (Remnant Potency w 1.0 jest dopiero od tieru 3), Harmonic Remnants I): zbierasz Remnants Chayuli."
       }
      ]
     },
@@ -398,7 +422,7 @@
       {
        "src": "Uncut Support Gem lvl 2 · quest A Theft of Ivory (nagroda w karawanie)",
        "kind": "support",
-       "do": "Wybierz z listy support: Mark of Siphoning. Na razie go odłóż: włożysz go pod Freezing Mark (Akt 2).",
+       "do": "Wybierz z listy support: Mark of Siphoning I. Na razie go odłóż: włożysz go pod Freezing Mark (Akt 2).",
        "raw": "Mark of Siphoning → zachowaj do Freezing Mark (Akt 2)."
       }
      ]
@@ -453,7 +477,7 @@
       {
        "lvl": "~25",
        "t": "Bossy",
-       "d": "Gemy lvl 8: Freezing Mark (Mark of Siphoning) i Tempest Bell (Magnified Area I, Overabundance I, Execute I). Herald of Ice dostaje Elemental Armament II."
+       "d": "Gemy lvl 8: Freezing Mark (Mark of Siphoning I) i Tempest Bell (Magnified Area I, Overabundance I, Execute I). Herald of Ice dostaje Elemental Armament II."
       }
      ]
     },
@@ -524,7 +548,7 @@
       {
        "lvl": "~31",
        "t": "Hand of Chayula",
-       "d": "Hand of Chayula z Elemental Weakness i Freezing Mark (Mark of Siphoning). Shattering Palm (Magnified Area II, Embitter). Embitter też do Ice Strike i Herald of Ice."
+       "d": "Hand of Chayula z Elemental Weakness i Freezing Mark (Mark of Siphoning I). Shattering Palm (Magnified Area II, Embitter). Embitter też do Ice Strike i Herald of Ice."
       }
      ]
     },
@@ -797,164 +821,196 @@
    ]
   },
   {
-   "name": "Curse of Holten",
-   "lvl": "54-65",
+   "name": "Akt 5",
+   "lvl": "54-60",
    "steps": [
     {
-     "loc": "The Refuge",
+     "loc": "Kingsmarch",
      "type": "M",
-     "do": "Interludia w dowolnej kolejności.",
+     "do": "Po zabiciu Tavakaia porozmawiaj z Hooded One i popłyń do Oriath. Interludiów w 1.0 już nie ma, od razu zaczynasz Akt 5."
+    },
+    {
+     "loc": "Oriath Harbour",
+     "type": "F",
+     "do": "Idź w głąb lądu do murów miasta i uwolnij Cedrusa. Idź za nim i zabij Odyga, zanim zdąży donieść straży.",
+     "hint": "Na dwóch pustych statkach (The Admiral i The Fair Marylene) są klucz i zamknięta skrzynia. To opcjonalne, ale szybkie."
+    },
+    {
+     "loc": "The Hideaway",
+     "type": "M",
+     "do": "Miasto tego aktu. Porozmawiaj z Cedrusem i Hooded One, a potem z Elwynian: da Ci zadanie Restoring the Supply. Varric prowadzi misje Conquerors of Wraeclast, możesz je pominąć.",
      "build": [
       {
        "lvl": "~54",
        "t": "Respec na Infernal Legion",
-       "d": "Zakładka Drzewko → etap Infernal Legion. Companion: Plague Harvester (Infernal Legion II, Feeding Frenzy II, Hulking Minions), Companion: Diretusk Boar (Loyalty, Stormfire, Overcharge). Shrine Sceptre z Purity of Fire, tarcza z Parry. Frost Bomb: Overabundance II, Spell Echo, Long Fuse II."
+       "d": "Zakładka Drzewko → etap Infernal Legion. Companion: Plague Harvester (Infernal Legion II, Feeding Frenzy II, Hulking Minions), Companion: Diretusk Boar (Loyalty, Stormfire, Lightning Exposure). Shrine Sceptre z Purity of Fire, tarcza z Parry. Frost Bomb: Overabundance II, Spell Echo, Long Fuse II."
+      },
+      {
+       "lvl": "~58",
+       "t": "Ascendancy 3",
+       "d": "3. punkt ascendancy (punkty 5 i 6) robisz w Trial of the Sekhemas z Djinn Barya poziomu 60 lub wyżej. Taka Barya może wypaść już pod koniec Aktu 5 albo w Akcie 6, inaczej zrobisz to na początku endgame'u. Tu: Chayula's Gift."
       }
      ]
     },
     {
-     "loc": "Scorched Farmlands",
+     "loc": "Slums of Theopolis",
      "type": "F",
-     "do": "Zabij Isolde i Heldrę."
+     "do": "Znajdź wejście do The Cisterns. Bossa Ursea możesz pominąć.",
+     "hint": "Tu nie ma waypointa, więc przejdź tę lokację za jednym razem."
     },
     {
-     "loc": "Stones of Serle",
+     "loc": "The Cisterns",
      "type": "F",
-     "do": "6 megalithów, Siora. W ciemności biegnij do świecącego kamienia.",
-     "hint": "6 megalithów na krawędzi mapy, Siora w kamiennym kręgu w środku."
+     "do": "Zniszcz gniazda karaluchów (Roach Nests), które blokują koło wodne. Zabij Vermin Lorda i idź dalej do Plaza of Patrons. Gdy będziesz w mieście, oddaj zadanie Elwynian: dostaniesz Mysterious Vial, wypij go.",
+     "reward": "+5% max Life",
+     "hint": "Bez zniszczenia gniazd nie dostaniesz nagrody, więc zrób to po drodze."
     },
     {
-     "loc": "The Blackwood",
+     "loc": "Plaza of Patrons",
      "type": "F",
-     "do": "Znajdź wejście do Holten."
+     "do": "Przywołaj Cedrusa (zaczyna się zadanie Dear Veronica). Znajdź dwa wejścia: do The Grand Arena i do Eternal Pantheon. Profane Colossusa możesz pominąć."
     },
     {
-     "loc": "Holten",
-     "type": "F",
-     "do": "Wejścia do Wolvenhold i Estate. Sigberta i Godwina pomiń."
-    },
-    {
-     "loc": "Wolvenhold",
+     "loc": "The Grand Arena",
      "type": "B",
-     "do": "Zabij Oswina, Warden's Ledger.",
-     "reward": "+2 skill pointy"
+     "do": "Zabij Thraxa, podnieś Veronicę i zanieś ją Cedrusowi do The Hideaway. Dostaniesz Book of Specialisation: kliknij ją prawym przyciskiem, bo dopiero wtedy liczy się nagroda.",
+     "reward": "+2 punkty Weapon Set",
+     "hint": "Boczna lokacja z Plaza of Patrons. Krótka i warta tych punktów."
     },
     {
-     "loc": "Holten Estate",
+     "loc": "Eternal Pantheon",
      "type": "F",
-     "do": "Zabij Wulfrica i Elswyth."
+     "do": "Znajdź Temple of Innocence, przywołaj tam Cedrusa i Hooded One i porozmawiaj z Innocence. Phanosa możesz pominąć.",
+     "hint": "Krąg ośmiu posągów wokół zamkniętej skrzyni jest opcjonalny. Poradniki różnie opisują, jak działa, więc jeśli Ci się nie chce, omiń go."
+    },
+    {
+     "loc": "The Hallowed Tombs",
+     "type": "F",
+     "do": "Przejdź do Gardens of Cecilia. Po drodze jest boczne wejście do Blighted Crypt, wejdź tam (następny krok). Caelusa możesz pominąć."
+    },
+    {
+     "loc": "Blighted Crypt",
+     "type": "B",
+     "do": "Przywołaj Elwynian, znajdź źródło zarazy i zniszcz Heart of the Blight. Rozbij Gemcrust Skull, który z niego wypadnie, i wróć do Elwynian do miasta.",
+     "reward": "+40 Spirit",
+     "hint": "Ta czaszka była wcześniej w Interludiach. Teraz to jedyne +40 Spirit w Aktach 5–6, więc nie pomijaj.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 14 · Blighted Crypt (nagroda od Elwynian)",
+       "kind": "skill",
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Companion: Plague Harvester do poziomu 14.",
+       "raw": ""
+      }
+     ]
+    },
+    {
+     "loc": "Gardens of Cecilia",
+     "type": "F",
+     "do": "Tylko przejście do Fallen Estates. Labirynt z żywopłotu i szklarnia są opcjonalne."
+    },
+    {
+     "loc": "Fallen Estates",
+     "type": "F",
+     "do": "Dojdź do bramy, przywołaj Cedrusa i Elwynian i wejdź do Estate of the High Templar.",
+     "hint": "Tu jest jedno z dwóch wejść do Den of Pleasure. Drugie jest w The Undercroft, więc możesz tam wejść później."
+    },
+    {
+     "loc": "Estate of the High Templar",
+     "type": "F",
+     "do": "Znajdź w posiadłości cztery popiersia (Busts) i połóż je na postumentach w Dining Hall. Potem zabij Siro.",
+     "hint": "Popiersia są porozrzucane po pokojach. Sprawdzaj boczne pomieszczenia, zanim pójdziesz do jadalni."
+    },
+    {
+     "loc": "Den of Pleasure",
+     "type": "B",
+     "do": "Zabij Armando w Theater of Flesh. Dostaniesz Book of Specialisation: kliknij ją prawym przyciskiem.",
+     "reward": "+2 punkty Weapon Set"
+    },
+    {
+     "loc": "The Undercroft",
+     "type": "F",
+     "do": "Znajdź wyjście do Cradle of the Nine. Rozmowa z Rafe w Makeshift Prison jest opcjonalna."
+    },
+    {
+     "loc": "Cradle of the Nine",
+     "type": "F",
+     "do": "Obejrzyj ceremonię, dojdź do sarkofagu, porozmawiaj z Essie i zabij Paulusa. Potem porozmawiaj z Innocence."
+    },
+    {
+     "loc": "The Procession Hall",
+     "type": "F",
+     "do": "Zabij Nero i idź do Noble Terraces."
+    },
+    {
+     "loc": "Noble Terraces",
+     "type": "F",
+     "do": "Znajdź Sea Gate, zabij Magnusa i otwórz bramę dźwignią."
+    },
+    {
+     "loc": "Square of the Saviour",
+     "type": "F",
+     "do": "Porozmawiaj z Hooded One i zabij Lumeriusa. Koniec aktu.",
+     "hint": "Przed walką stoją skrzynie z zapasami (Twilight Bureaus). Otwórz je, zanim zaczniesz."
     }
    ]
   },
   {
-   "name": "Stolen Barya",
-   "lvl": "54-65",
+   "name": "Akt 6",
+   "lvl": "61-65",
    "steps": [
     {
-     "loc": "The Khari Bazaar",
+     "loc": "All That Remains",
      "type": "M",
-     "do": "Hooded One i Asala."
+     "do": "Miasto tego aktu. Porozmawiaj z Hooded One i wejdź do Corrupted Expanse."
     },
     {
-     "loc": "The Khari Crossing",
+     "loc": "Corrupted Expanse",
      "type": "F",
-     "do": "Zabij Akthi i Anundra, zgłoś się do Risu. Zbierz waypointy.",
-     "reward": "+2 skill pointy",
-     "hint": "Arena bossów jest otwarta, z checkpointem obok. Wejścia z bazaru są ze wszystkich 4 stron."
+     "do": "To centrum aktu: stąd wchodzisz do czterech snów i tu wracasz po każdym z nich. Porozmawiaj z Hooded One.",
+     "hint": "Trzy pierwsze sny możesz zrobić w dowolnej kolejności."
     },
     {
-     "loc": "Skullmaw Stairway",
-     "type": "B",
-     "do": "Przy Molten Shrine. Molten One's Gift.",
-     "reward": "+5% Life",
-     "hint": "Wejście w zewnętrznej ścianie Khari Crossing, na północ od bazaru."
-    },
-    {
-     "loc": "Pools of Khatal",
+     "loc": "Asala's Dream",
      "type": "F",
-     "do": "Tylko przejście."
+     "do": "Uwolnij Asalę: pokonaj Asala, the Divine Sekhema, a potem otwórz kokon."
     },
     {
-     "loc": "Sel Khari Sanctuary",
+     "loc": "Doryani's Dream",
      "type": "F",
-     "do": "Zabij Elzarah."
+     "do": "To samo co wyżej: pokonaj Doryani, the Prodigium i otwórz kokon."
     },
     {
-     "loc": "The Galai Gates",
+     "loc": "Tavakai's Dream",
      "type": "F",
-     "do": "Zabij Vornasa."
+     "do": "To samo co wyżej: pokonaj Tavakai, the Ngakuramakoi i otwórz kokon."
     },
     {
-     "loc": "Qimah",
-     "type": "B",
-     "do": "Orbala's Pillar: wybierz boon. Jado.",
-     "reward": "Boon",
-     "hint": "Jeden z filarów jest schowany w niszy przy krawędzi mapy."
-    },
-    {
-     "loc": "Qimah Reservoir",
+     "loc": "Oriana's Dream",
      "type": "F",
-     "do": "Zabij Azmadiego, Grand Barya."
-    }
-   ]
-  },
-  {
-   "name": "Doryani's Contingency",
-   "lvl": "54-65",
-   "steps": [
+     "do": "Wróć do Hooded One w Corrupted Expanse i wejdź do snu Oriany. Pokonaj ją w Church of the Fractured. Dostaniesz Book of Specialisation: kliknij ją prawym przyciskiem.",
+     "reward": "+2 punkty Weapon Set"
+    },
     {
-     "loc": "The Glade",
+     "loc": "Domain of the Beast",
+     "type": "F",
+     "do": "Dojdź do wejścia do Nexus of Nightmare. Kryształy z Essence po drodze są opcjonalne.",
+     "hint": "Przed Bestią sprawdź resy: najlepiej 75% na ogień, zimno i błyskawice."
+    },
+    {
+     "loc": "Nexus of Nightmare",
+     "type": "F",
+     "do": "Pokonaj Bestię, ostatniego bossa kampanii, i porozmawiaj z Doryanim. Z bossa wypada Book of Specialisation: kliknij ją prawym przyciskiem.",
+     "reward": "+2 punkty Weapon Set"
+    },
+    {
+     "loc": "The Ziggurat Refuge",
      "type": "M",
-     "do": "Pogadaj z NPC."
-    },
-    {
-     "loc": "Ashen Forest",
-     "type": "F",
-     "do": "Wejście do Kriar Village."
-    },
-    {
-     "loc": "Kriar Village",
-     "type": "F",
-     "do": "Zabij Lytharę szybko, Gemcrust Skull.",
-     "reward": "+40 Spirit"
-    },
-    {
-     "loc": "Glacial Tarn",
-     "type": "F",
-     "do": "Zabij Rakkara."
-    },
-    {
-     "loc": "Howling Caves",
-     "type": "B",
-     "do": "Zabij Yeti, Icy Tusks dla Hildy.",
-     "reward": "+2 skill pointy"
-    },
-    {
-     "loc": "Kriar Peaks",
-     "type": "F",
-     "do": "Darmowy unique od Madoxa.",
-     "hint": "Wejdź na szczyt, platforma w dół prowadzi do Etched Ravine."
-    },
-    {
-     "loc": "Etched Ravine",
-     "type": "F",
-     "do": "Zabij Stormgore."
-    },
-    {
-     "loc": "The Cuachic Vault",
-     "type": "F",
-     "do": "Zabij Zelinę i Zolina."
-    },
-    {
-     "loc": "Kingsmarch",
-     "type": "F",
-     "do": "Po 3 interludiach: Hooded One, Oriath, endgame.",
-     "reward": "+2 skill pointy",
+     "do": "Koniec kampanii. To miasto endgame'u, stąd zaczynasz mapy.",
      "build": [
       {
        "lvl": "~65",
        "t": "Koniec kampanii",
-       "d": "Ascendancy 3: Chayula's Gift. Plague Harvester dostaje Searing Flame II. Dalej Early Mapping: Blasphemy z Elemental Weakness, Withering Presence, Spearfield na Saitha's Spear."
+       "d": "Plague Harvester dostaje Searing Flame II. Dalej Early Mapping: Blasphemy z Elemental Weakness, Withering Presence, Spearfield na Saitha's Spear."
       }
      ]
     }
@@ -1053,7 +1109,7 @@
       {
        "lvl": "9",
        "t": "Into the Breach",
-       "d": "Remnant Potency I, Harmonic Remnants I"
+       "d": "Abundant Remnants I (Remnant Potency w 1.0 jest dopiero od tieru 3), Harmonic Remnants I"
       },
       {
        "lvl": "8",
@@ -1068,7 +1124,7 @@
       {
        "lvl": "8",
        "t": "Freezing Mark",
-       "d": "Mark of Siphoning"
+       "d": "Mark of Siphoning I"
       },
       {
        "lvl": "8",
@@ -1098,7 +1154,7 @@
       {
        "lvl": "11",
        "t": "Into the Breach",
-       "d": "Remnant Potency II, Harmonic Remnants II"
+       "d": "Remnant Potency, Harmonic Remnants II"
       },
       {
        "lvl": "11",
@@ -1118,7 +1174,7 @@
       {
        "lvl": "11",
        "t": "Hand of Chayula",
-       "d": "w nim: Elemental Weakness, Freezing Mark, Mark of Siphoning"
+       "d": "w nim: Elemental Weakness, Freezing Mark, Mark of Siphoning I"
       },
       {
        "lvl": "11",
@@ -1148,7 +1204,7 @@
       {
        "lvl": "13",
        "t": "Into the Breach",
-       "d": "Remnant Potency III, Harmonic Remnants II"
+       "d": "Remnant Potency, Harmonic Remnants II"
       },
       {
        "lvl": "14",
@@ -1203,12 +1259,12 @@
       {
        "lvl": "13",
        "t": "Companion: Diretusk Boar",
-       "d": "Loyalty, Stormfire, Overcharge"
+       "d": "Loyalty, Stormfire, Lightning Exposure (zamiast Overcharge, usuniętego w 1.0)"
       },
       {
        "lvl": "14",
        "t": "Into the Breach",
-       "d": "Remnant Potency III, Selfless Remnants, Harmonic Remnants II"
+       "d": "Remnant Potency, Selfless Remnants, Harmonic Remnants II"
       },
       {
        "lvl": "13",
@@ -1228,7 +1284,7 @@
       {
        "lvl": "14",
        "t": "Purity of Fire",
-       "d": "Upwelling II, Vitality II, Clarity II (z broni)"
+       "d": "Vitality II, Clarity II (z broni)"
       }
      ]
     }
@@ -1248,12 +1304,12 @@
       {
        "lvl": "16",
        "t": "Companion: Diretusk Boar",
-       "d": "Loyalty, Stormfire, Overcharge"
+       "d": "Loyalty, Stormfire, Lightning Exposure (zamiast Overcharge, usuniętego w 1.0)"
       },
       {
        "lvl": "16",
        "t": "Into the Breach",
-       "d": "Remnant Potency III, Harmonic Remnants II, Selfless Remnants"
+       "d": "Remnant Potency, Harmonic Remnants II, Selfless Remnants"
       },
       {
        "lvl": "16",
@@ -1273,7 +1329,7 @@
       {
        "lvl": "16",
        "t": "Purity of Fire",
-       "d": "Upwelling II, Vitality II, Clarity II (z broni)"
+       "d": "Vitality II, Clarity II (z broni)"
       }
      ]
     }
@@ -1293,12 +1349,12 @@
       {
        "lvl": "18",
        "t": "Companion: Diretusk Boar",
-       "d": "Loyalty, Stormfire, Overcharge, Blind II"
+       "d": "Loyalty, Stormfire, Lightning Exposure (zamiast Overcharge, usuniętego w 1.0), Blinding Potency (Blind I i II usunięte w 1.0)"
       },
       {
        "lvl": "19",
        "t": "Into the Breach",
-       "d": "Remnant Potency III, Harmonic Remnants II, Selfless Remnants"
+       "d": "Remnant Potency, Harmonic Remnants II, Selfless Remnants"
       },
       {
        "lvl": "18",
@@ -1323,12 +1379,12 @@
       {
        "lvl": "18",
        "t": "Spearfield",
-       "d": "Bleed III, Rearm II, Magnified Area II"
+       "d": "Bleed III (usunięty w 1.0), Rearm II, Magnified Area II"
       },
       {
        "lvl": "19",
        "t": "Purity of Fire",
-       "d": "Upwelling II, Vitality II, Clarity II (z broni)"
+       "d": "Vitality II, Clarity II (z broni)"
       }
      ]
     }
@@ -1348,12 +1404,12 @@
       {
        "lvl": "19",
        "t": "Companion: Diretusk Boar",
-       "d": "Loyalty, Stormfire, Overcharge, Blind II, Meat Shield II"
+       "d": "Loyalty, Stormfire, Lightning Exposure (zamiast Overcharge, usuniętego w 1.0), Blinding Potency (Blind I i II usunięte w 1.0), Meat Shield II"
       },
       {
        "lvl": "20",
        "t": "Into the Breach",
-       "d": "Remnant Potency III, Harmonic Remnants II, Selfless Remnants"
+       "d": "Remnant Potency, Harmonic Remnants II, Selfless Remnants"
       },
       {
        "lvl": "19",
@@ -1378,12 +1434,12 @@
       {
        "lvl": "18",
        "t": "Spearfield",
-       "d": "Bleed III, Rearm II, Magnified Area II, Rapid Attacks III"
+       "d": "Bleed III (usunięty w 1.0), Rearm II, Magnified Area II, Rapid Attacks II (III usunięty w 1.0)"
       },
       {
        "lvl": "16",
        "t": "Purity of Fire",
-       "d": "Upwelling II, Vitality II, Clarity II, Cannibalism II (z broni)"
+       "d": "Vitality II, Clarity II, Cannibalism II (z broni)"
       }
      ]
     },
@@ -1423,7 +1479,7 @@
       {
        "lvl": "20",
        "t": "Into the Breach",
-       "d": "Remnant Potency III, Harmonic Remnants II, Selfless Remnants, Khatal's Rejuvenation"
+       "d": "Remnant Potency, Harmonic Remnants II, Selfless Remnants, Khatal's Rejuvenation"
       },
       {
        "lvl": "20",
@@ -1443,7 +1499,7 @@
       {
        "lvl": "20",
        "t": "Sniper's Mark",
-       "d": "Charged Mark, Stormfire, Overcharge, Prolonged Duration II, Magnified Area II"
+       "d": "Charged Mark, Stormfire, Lightning Exposure (zamiast Overcharge, usuniętego w 1.0), Prolonged Duration II, Magnified Area II"
       },
       {
        "lvl": "19",
@@ -1453,12 +1509,12 @@
       {
        "lvl": "20",
        "t": "Spearfield",
-       "d": "Bleed III, Rearm II, Inexorable Critical II, Pinpoint Critical, Rapid Attacks III"
+       "d": "Bleed III (usunięty w 1.0), Rearm II, Inexorable Critical II (usunięty w 1.0), Pinpoint Critical (usunięty w 1.0), Rapid Attacks II (III usunięty w 1.0)"
       },
       {
        "lvl": "19",
        "t": "Purity of Fire",
-       "d": "Upwelling II, Cool Headed, Strong Hearted, Warm Blooded, Fire Mastery (z broni)"
+       "d": "Cool Headed, Strong Hearted, Warm Blooded, Fire Mastery (z broni)"
       }
      ]
     },
@@ -1488,12 +1544,12 @@
       {
        "lvl": "20",
        "t": "Companion: Diretusk Boar",
-       "d": "Romira's Requital, Stormfire, Overcharge, Meat Shield II, Elemental Army"
+       "d": "Romira's Requital, Stormfire, Lightning Exposure (zamiast Overcharge, usuniętego w 1.0), Meat Shield II, Elemental Army"
       },
       {
        "lvl": "20",
        "t": "Into the Breach",
-       "d": "Remnant Potency III, Harmonic Remnants II, Selfless Remnants, Khatal's Rejuvenation"
+       "d": "Remnant Potency, Harmonic Remnants II, Selfless Remnants, Khatal's Rejuvenation"
       },
       {
        "lvl": "20",
@@ -1518,12 +1574,12 @@
       {
        "lvl": "19",
        "t": "Spearfield",
-       "d": "Bleed III, Rearm II, Magnified Area II, Rapid Attacks III, Prolonged Duration II"
+       "d": "Bleed III (usunięty w 1.0), Rearm II, Magnified Area II, Rapid Attacks II (III usunięty w 1.0), Prolonged Duration II"
       },
       {
        "lvl": "16",
        "t": "Purity of Fire",
-       "d": "Upwelling II, Cool Headed, Strong Hearted, Warm Blooded, Fire Mastery (z broni)"
+       "d": "Cool Headed, Strong Hearted, Warm Blooded, Fire Mastery (z broni)"
       }
      ]
     },
@@ -1563,7 +1619,7 @@
       {
        "lvl": "20",
        "t": "Into the Breach",
-       "d": "Remnant Potency III, Harmonic Remnants II, Selfless Remnants, Khatal's Rejuvenation"
+       "d": "Remnant Potency, Harmonic Remnants II, Selfless Remnants, Khatal's Rejuvenation"
       },
       {
        "lvl": "20",
@@ -1578,7 +1634,7 @@
       {
        "lvl": "20",
        "t": "Sniper's Mark",
-       "d": "Charged Mark, Stormfire, Overcharge, Prolonged Duration II, Magnified Area II"
+       "d": "Charged Mark, Stormfire, Lightning Exposure (zamiast Overcharge, usuniętego w 1.0), Prolonged Duration II, Magnified Area II"
       },
       {
        "lvl": "19",
@@ -1588,12 +1644,12 @@
       {
        "lvl": "20",
        "t": "Spearfield",
-       "d": "Bleed III, Rearm II, Inexorable Critical II, Pinpoint Critical, Rapid Attacks III"
+       "d": "Bleed III (usunięty w 1.0), Rearm II, Inexorable Critical II (usunięty w 1.0), Pinpoint Critical (usunięty w 1.0), Rapid Attacks II (III usunięty w 1.0)"
       },
       {
        "lvl": "18",
        "t": "Purity of Fire",
-       "d": "Her Declaration, Seraph's Heart, Upwelling II, Strong Hearted, Cool Headed (z broni)"
+       "d": "Her Declaration, Seraph's Heart, Strong Hearted, Cool Headed (z broni)"
       }
      ]
     },
@@ -1623,12 +1679,12 @@
       {
        "lvl": "20",
        "t": "Companion: Diretusk Boar",
-       "d": "Romira's Requital, Stormfire, Overcharge, Meat Shield II, Elemental Army"
+       "d": "Romira's Requital, Stormfire, Lightning Exposure (zamiast Overcharge, usuniętego w 1.0), Meat Shield II, Elemental Army"
       },
       {
        "lvl": "20",
        "t": "Into the Breach",
-       "d": "Remnant Potency III, Harmonic Remnants II, Selfless Remnants, Khatal's Rejuvenation"
+       "d": "Remnant Potency, Harmonic Remnants II, Selfless Remnants, Khatal's Rejuvenation"
       },
       {
        "lvl": "20",
@@ -1648,12 +1704,12 @@
       {
        "lvl": "20",
        "t": "Spearfield",
-       "d": "Bleed III, Magnified Area II, Rearm II, Rapid Attacks III, Prolonged Duration II"
+       "d": "Bleed III (usunięty w 1.0), Magnified Area II, Rearm II, Rapid Attacks II (III usunięty w 1.0), Prolonged Duration II"
       },
       {
        "lvl": "18",
        "t": "Purity of Fire",
-       "d": "Her Declaration, Seraph's Heart, Upwelling II, Strong Hearted, Cool Headed (z broni)"
+       "d": "Her Declaration, Seraph's Heart, Strong Hearted, Cool Headed (z broni)"
       }
      ]
     },
@@ -1679,7 +1735,7 @@
    ],
    [
     "(lee|ion) skills$",
-    "+# to Level of all Melee Skills (Akty 1-4) / Minion Skills (od Interludiów)"
+    "+# to Level of all Melee Skills (Akty 1-4) / Minion Skills (od Aktu 5)"
    ],
    [
     "ds.*att",
@@ -2135,8 +2191,7 @@
    {
     "t": "Koniec kampanii",
     "acts": [
-     5,
-     6
+     5
     ],
     "nodes": [
      74,
@@ -3521,7 +3576,8 @@
     },
     "url": "https://www.pathofexile.com/passive-skill-tree/AAAABgoDlwIFApgCyALSBUMFqAXiCM4KFgyzDXMP2xTCFzAZghsmHxghqCL9IxclqieTKEsoUCiOLVQt-y4xMl004TZVN7s4bjjUOUo77zv-PZ8-DT5nQLhCwEPWR4pJOEoaVeBXp13jXs1e31-bYEdg0mINZbJnvGmobDlxUXKxd6p3wXhYeT15mXwVfFJ_-4HYgzGDTISChN-GFIeOiDKOm5LZktqWP5h9mkedCJ9PoBmjhaRepWOnNa0LrdKufbEfsz212rbjtyK4QLkPuVO7aLv0vEa-hcDMwS_BaMKMw7LDuMUzyh3L58yrzvTU-dVo1sjXjNlw2u3cHd4G3nzeveFu4d3k4efi6JLolekJ6W_rT-uk7T_uLu_b7-vxivGS9NX01_YI9iH2WPcO-IL-j_-dAAA="
    }
-  ]
+  ],
+  "warn": "Drzewko jest jeszcze z wersji 0.5 (kod PoB autora). W 1.0 drzewko mocno się zmieniło: doszły setki nowych węzłów, ścieżki biegną inaczej, a kryt, ładunki, Bleed, Blind i Armour Break straciły większość węzłów. Nazwy notable dalej pomagają, ale kolejność i ścieżki traktuj orientacyjnie. Gdy autor wyda kod PoB na 1.0, wklej mi go, to podmienię drzewko."
  },
  "gear": [
   {
@@ -3762,7 +3818,7 @@
    ]
   },
   {
-   "t": "Kampania: Infernal Legion (od Interludiów)",
+   "t": "Kampania: Infernal Legion (od Aktu 5)",
    "acts": [
     4,
     5,
@@ -6655,7 +6711,7 @@
   ],
   "show": [
    "Akty 1-4: rękawice i amulety (+Melee Skills), pierścienie (Adds Cold Damage to Attacks)",
-   "od Interludiów: sceptre i tarcze (bucklery)",
+   "od Aktu 5: sceptre i tarcze (bucklery)",
    "Evasion i Evasion/Energy Shield",
    "buty (Movement Speed)"
   ],
@@ -6664,9 +6720,9 @@
    "czyste Armour"
   ],
   "alt": "Bez zmian: na pathofexile.com → konto → Item Filter Ladder → Path of Exile 2 → NeverSink (Semi-Strict) → Follow. Aktualizuje się sam, ale nie da się go dopasować do buildu.",
-  "note": "Po respecu w Interludiach przestaw w FilterBlade sceptre i tarcze na „pokaż”. Maxroll blokuje mi odczyt poradnika, więc nie wiem, czy ma filtr pod ten build. Polecam standard: filtr NeverSinka, który Maxroll też promuje."
+  "note": "Po respecu na początku Aktu 5 przestaw w FilterBlade sceptre i tarcze na „pokaż”. Maxroll blokuje mi odczyt poradnika, więc nie wiem, czy ma filtr pod ten build. Polecam standard: filtr NeverSinka, który Maxroll też promuje."
  },
- "gemMain": "Akty 1-4: Ice Strike, od Interludiów: Companion: Plague Harvester",
+ "gemMain": "Akty 1-4: Ice Strike, od Aktu 5: Companion: Plague Harvester",
  "goals": {
   "0": {
    "src": "pob",
@@ -6846,35 +6902,6 @@
    ]
   },
   "5": {
-   "src": "pob",
-   "items": [
-    [
-     "Companion: Plague Harvester",
-     16
-    ],
-    [
-     "Companion: Diretusk Boar",
-     16
-    ],
-    [
-     "Into the Breach",
-     16
-    ],
-    [
-     "Ghost Dance",
-     16
-    ],
-    [
-     "Elemental Weakness",
-     16
-    ],
-    [
-     "Frost Bomb",
-     16
-    ]
-   ]
-  },
-  "6": {
    "src": "pob",
    "items": [
     [

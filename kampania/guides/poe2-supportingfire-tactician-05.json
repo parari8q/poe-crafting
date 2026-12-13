@@ -1,11 +1,15 @@
 {
  "id": "poe2-supportingfire-tactician-05",
  "game": "Path of Exile 2",
- "patch": "0.5.x (Akty 1-4 + Interludia)",
+ "patch": "1.0 (Akty 1-6)",
  "build": "Supporting Fire Tactician (Mercenary)",
- "updated": "2026-12-07",
- "note": "Mercenary → Tactician: Akty 1-2 na kuszy (Fragmentation Rounds, Permafrost Bolts), od Aktu 3 respec na miniony z Supporting Fire. Etapy drzewka, gemy i gear od autora (kod PoB do poradnika Maxroll). 11.12.2026 wchodzi PoE 2 1.0 (Akty 5-6), wtedy do aktualizacji.",
+ "updated": "2026-12-13",
+ "note": "Mercenary → Tactician, trasa Akty 1-6 pod 1.0. Akty 1-2 na kuszy (Fragmentation Rounds, Permafrost Bolts), od Aktu 3 respec na miniony z Supporting Fire. Etapy drzewka, gemy i gear od autora (kod PoB na 0.5).",
  "buildGlobal": [
+  {
+   "t": "Zmiany w 1.0",
+   "d": "Kusza w Aktach 1-2: amunicja przeładowuje się teraz w tle, gdy używasz innego skilla na amunicję, ale skille kuszy kosztują dużo więcej many, więc pilnuj many. Heightened Curse ma teraz tier 5, więc dokładasz go dopiero w Akcie 5. Bidding III, Overcharge, Lightning Penetration, Upwelling, Armour Break, Blind II i supporty na kryt zniknęły: zamienniki są wpisane przy gemach."
+  },
   {
    "t": "Plan",
    "d": "Akty 1-2: kusza, Fragmentation Rounds na pakiety i Permafrost Bolts na bossy, Frost Bomb na Cold Exposure. Akt 3: duży respec na miniony: Supporting Fire (strzelcy z Command), szkielety, Wolf Pack, sceptre z aurą i tarcza."
@@ -47,6 +51,26 @@
   [
    "Akt 3 i 4 (poe2db)",
    "https://poe2db.tw/us/Act_3"
+  ],
+  [
+   "Patch notes 1.0 (zestawienie)",
+   "https://exilesbase.com/poe2/patch-notes/1.0.0"
+  ],
+  [
+   "Akt 5 (1.0)",
+   "https://pathofexile.gg/path-of-exile-2-act-5-walkthrough/"
+  ],
+  [
+   "Akt 6 (1.0)",
+   "https://pathofexile.gg/path-of-exile-2-act-6-walkthrough/"
+  ],
+  [
+   "Akty 5–6, lokacje (poe2db)",
+   "https://poe2db.tw/us/Act_5"
+  ],
+  [
+   "Gemy i drzewko 1.0: dane PathOfBuilding-PoE2",
+   "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
   ]
  ],
  "acts": [
@@ -553,7 +577,7 @@
       {
        "lvl": "~36",
        "t": "Spirit i klątwa",
-       "d": "Purity of Fire (Upwelling I, Vitality I, Clarity I). Elemental Weakness z Cursed Ground + Heightened Curse. Frost Bomb: Potent Exposure + Prolonged Duration II."
+       "d": "Purity of Fire (Vitality I, Clarity I). Elemental Weakness z Cursed Ground (Heightened Curse ma w 1.0 tier 5, więc dołożysz go w Akcie 5). Frost Bomb: Potent Exposure + Prolonged Duration II."
       }
      ],
      "gems": [
@@ -674,7 +698,7 @@
       {
        "lvl": "~45",
        "t": "Więcej minionów",
-       "d": "Skeletal Storm Mage (gem lvl 16: Last Gasp, Shock, Overcharge) i Skeletal Cleric (Last Gasp, Rapid Casting II, Meat Shield II)."
+       "d": "Skeletal Storm Mage (gem lvl 16: Last Gasp, Shock, Lightning Exposure (zamiast Overcharge, usuniętego w 1.0)) i Skeletal Cleric (Last Gasp, Rapid Casting II, Meat Shield II)."
       }
      ]
     },
@@ -715,7 +739,7 @@
       {
        "lvl": "~48",
        "t": "Supporty Aktu 4",
-       "d": "Supporting Fire: Bidding III + Minion Mastery. Skeletal Sniper: Bidding II + Fire Attunement. Elemental Weakness + Prolonged Duration II. Purity of Fire: Upwelling II, Vitality II, Clarity II."
+       "d": "Supporting Fire: Bidding II (Bidding III usunięty w 1.0) + Minion Mastery. Skeletal Sniper: Bidding II + Fire Attunement. Elemental Weakness + Prolonged Duration II. Purity of Fire: Vitality II, Clarity II."
       }
      ]
     },
@@ -807,157 +831,191 @@
    ]
   },
   {
-   "name": "Curse of Holten",
-   "lvl": "54-65",
+   "name": "Akt 5",
+   "lvl": "54-60",
    "steps": [
-    {
-     "loc": "The Refuge",
-     "type": "M",
-     "do": "Interludia w dowolnej kolejności."
-    },
-    {
-     "loc": "Scorched Farmlands",
-     "type": "F",
-     "do": "Zabij Isolde i Heldrę."
-    },
-    {
-     "loc": "Stones of Serle",
-     "type": "F",
-     "do": "6 megalithów, Siora. W ciemności biegnij do świecącego kamienia.",
-     "hint": "6 megalithów na krawędzi mapy, Siora w kamiennym kręgu w środku."
-    },
-    {
-     "loc": "The Blackwood",
-     "type": "F",
-     "do": "Znajdź wejście do Holten."
-    },
-    {
-     "loc": "Holten",
-     "type": "F",
-     "do": "Wejścia do Wolvenhold i Estate. Sigberta i Godwina pomiń."
-    },
-    {
-     "loc": "Wolvenhold",
-     "type": "B",
-     "do": "Zabij Oswina, Warden's Ledger.",
-     "reward": "+2 skill pointy"
-    },
-    {
-     "loc": "Holten Estate",
-     "type": "F",
-     "do": "Zabij Wulfrica i Elswyth."
-    }
-   ]
-  },
-  {
-   "name": "Stolen Barya",
-   "lvl": "54-65",
-   "steps": [
-    {
-     "loc": "The Khari Bazaar",
-     "type": "M",
-     "do": "Hooded One i Asala."
-    },
-    {
-     "loc": "The Khari Crossing",
-     "type": "F",
-     "do": "Zabij Akthi i Anundra, zgłoś się do Risu. Zbierz waypointy.",
-     "reward": "+2 skill pointy",
-     "hint": "Arena bossów jest otwarta, z checkpointem obok. Wejścia z bazaru są ze wszystkich 4 stron."
-    },
-    {
-     "loc": "Skullmaw Stairway",
-     "type": "B",
-     "do": "Przy Molten Shrine. Molten One's Gift.",
-     "reward": "+5% Life",
-     "hint": "Wejście w zewnętrznej ścianie Khari Crossing, na północ od bazaru."
-    },
-    {
-     "loc": "Pools of Khatal",
-     "type": "F",
-     "do": "Tylko przejście."
-    },
-    {
-     "loc": "Sel Khari Sanctuary",
-     "type": "F",
-     "do": "Zabij Elzarah."
-    },
-    {
-     "loc": "The Galai Gates",
-     "type": "F",
-     "do": "Zabij Vornasa."
-    },
-    {
-     "loc": "Qimah",
-     "type": "B",
-     "do": "Orbala's Pillar: wybierz boon. Jado.",
-     "reward": "Boon",
-     "hint": "Jeden z filarów jest schowany w niszy przy krawędzi mapy."
-    },
-    {
-     "loc": "Qimah Reservoir",
-     "type": "F",
-     "do": "Zabij Azmadiego, Grand Barya."
-    }
-   ]
-  },
-  {
-   "name": "Doryani's Contingency",
-   "lvl": "54-65",
-   "steps": [
-    {
-     "loc": "The Glade",
-     "type": "M",
-     "do": "Pogadaj z NPC."
-    },
-    {
-     "loc": "Ashen Forest",
-     "type": "F",
-     "do": "Wejście do Kriar Village."
-    },
-    {
-     "loc": "Kriar Village",
-     "type": "F",
-     "do": "Zabij Lytharę szybko, Gemcrust Skull.",
-     "reward": "+40 Spirit"
-    },
-    {
-     "loc": "Glacial Tarn",
-     "type": "F",
-     "do": "Zabij Rakkara."
-    },
-    {
-     "loc": "Howling Caves",
-     "type": "B",
-     "do": "Zabij Yeti, Icy Tusks dla Hildy.",
-     "reward": "+2 skill pointy"
-    },
-    {
-     "loc": "Kriar Peaks",
-     "type": "F",
-     "do": "Darmowy unique od Madoxa.",
-     "hint": "Wejdź na szczyt, platforma w dół prowadzi do Etched Ravine."
-    },
-    {
-     "loc": "Etched Ravine",
-     "type": "F",
-     "do": "Zabij Stormgore."
-    },
-    {
-     "loc": "The Cuachic Vault",
-     "type": "F",
-     "do": "Zabij Zelinę i Zolina."
-    },
     {
      "loc": "Kingsmarch",
+     "type": "M",
+     "do": "Po zabiciu Tavakaia porozmawiaj z Hooded One i popłyń do Oriath. Interludiów w 1.0 już nie ma, od razu zaczynasz Akt 5."
+    },
+    {
+     "loc": "Oriath Harbour",
      "type": "F",
-     "do": "Po 3 interludiach: Hooded One, Oriath, endgame.",
-     "reward": "+2 skill pointy",
+     "do": "Idź w głąb lądu do murów miasta i uwolnij Cedrusa. Idź za nim i zabij Odyga, zanim zdąży donieść straży.",
+     "hint": "Na dwóch pustych statkach (The Admiral i The Fair Marylene) są klucz i zamknięta skrzynia. To opcjonalne, ale szybkie."
+    },
+    {
+     "loc": "The Hideaway",
+     "type": "M",
+     "do": "Miasto tego aktu. Porozmawiaj z Cedrusem i Hooded One, a potem z Elwynian: da Ci zadanie Restoring the Supply. Varric prowadzi misje Conquerors of Wraeclast, możesz je pominąć.",
+     "build": [
+      {
+       "lvl": "~58",
+       "t": "Ascendancy 3",
+       "d": "3. punkt ascendancy (punkty 5 i 6) robisz w Trial of the Sekhemas z Djinn Barya poziomu 60 lub wyżej. Taka Barya może wypaść już pod koniec Aktu 5 albo w Akcie 6, inaczej zrobisz to na początku endgame'u. Tu: Polish That Gear."
+      }
+     ]
+    },
+    {
+     "loc": "Slums of Theopolis",
+     "type": "F",
+     "do": "Znajdź wejście do The Cisterns. Bossa Ursea możesz pominąć.",
+     "hint": "Tu nie ma waypointa, więc przejdź tę lokację za jednym razem."
+    },
+    {
+     "loc": "The Cisterns",
+     "type": "F",
+     "do": "Zniszcz gniazda karaluchów (Roach Nests), które blokują koło wodne. Zabij Vermin Lorda i idź dalej do Plaza of Patrons. Gdy będziesz w mieście, oddaj zadanie Elwynian: dostaniesz Mysterious Vial, wypij go.",
+     "reward": "+5% max Life",
+     "hint": "Bez zniszczenia gniazd nie dostaniesz nagrody, więc zrób to po drodze."
+    },
+    {
+     "loc": "Plaza of Patrons",
+     "type": "F",
+     "do": "Przywołaj Cedrusa (zaczyna się zadanie Dear Veronica). Znajdź dwa wejścia: do The Grand Arena i do Eternal Pantheon. Profane Colossusa możesz pominąć."
+    },
+    {
+     "loc": "The Grand Arena",
+     "type": "B",
+     "do": "Zabij Thraxa, podnieś Veronicę i zanieś ją Cedrusowi do The Hideaway. Dostaniesz Book of Specialisation: kliknij ją prawym przyciskiem, bo dopiero wtedy liczy się nagroda.",
+     "reward": "+2 punkty Weapon Set",
+     "hint": "Boczna lokacja z Plaza of Patrons. Krótka i warta tych punktów."
+    },
+    {
+     "loc": "Eternal Pantheon",
+     "type": "F",
+     "do": "Znajdź Temple of Innocence, przywołaj tam Cedrusa i Hooded One i porozmawiaj z Innocence. Phanosa możesz pominąć.",
+     "hint": "Krąg ośmiu posągów wokół zamkniętej skrzyni jest opcjonalny. Poradniki różnie opisują, jak działa, więc jeśli Ci się nie chce, omiń go."
+    },
+    {
+     "loc": "The Hallowed Tombs",
+     "type": "F",
+     "do": "Przejdź do Gardens of Cecilia. Po drodze jest boczne wejście do Blighted Crypt, wejdź tam (następny krok). Caelusa możesz pominąć."
+    },
+    {
+     "loc": "Blighted Crypt",
+     "type": "B",
+     "do": "Przywołaj Elwynian, znajdź źródło zarazy i zniszcz Heart of the Blight. Rozbij Gemcrust Skull, który z niego wypadnie, i wróć do Elwynian do miasta.",
+     "reward": "+40 Spirit",
+     "hint": "Ta czaszka była wcześniej w Interludiach. Teraz to jedyne +40 Spirit w Aktach 5–6, więc nie pomijaj.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 14 · Blighted Crypt (nagroda od Elwynian)",
+       "kind": "skill",
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Supporting Fire do poziomu 14.",
+       "raw": ""
+      }
+     ]
+    },
+    {
+     "loc": "Gardens of Cecilia",
+     "type": "F",
+     "do": "Tylko przejście do Fallen Estates. Labirynt z żywopłotu i szklarnia są opcjonalne."
+    },
+    {
+     "loc": "Fallen Estates",
+     "type": "F",
+     "do": "Dojdź do bramy, przywołaj Cedrusa i Elwynian i wejdź do Estate of the High Templar.",
+     "hint": "Tu jest jedno z dwóch wejść do Den of Pleasure. Drugie jest w The Undercroft, więc możesz tam wejść później."
+    },
+    {
+     "loc": "Estate of the High Templar",
+     "type": "F",
+     "do": "Znajdź w posiadłości cztery popiersia (Busts) i połóż je na postumentach w Dining Hall. Potem zabij Siro.",
+     "hint": "Popiersia są porozrzucane po pokojach. Sprawdzaj boczne pomieszczenia, zanim pójdziesz do jadalni."
+    },
+    {
+     "loc": "Den of Pleasure",
+     "type": "B",
+     "do": "Zabij Armando w Theater of Flesh. Dostaniesz Book of Specialisation: kliknij ją prawym przyciskiem.",
+     "reward": "+2 punkty Weapon Set"
+    },
+    {
+     "loc": "The Undercroft",
+     "type": "F",
+     "do": "Znajdź wyjście do Cradle of the Nine. Rozmowa z Rafe w Makeshift Prison jest opcjonalna."
+    },
+    {
+     "loc": "Cradle of the Nine",
+     "type": "F",
+     "do": "Obejrzyj ceremonię, dojdź do sarkofagu, porozmawiaj z Essie i zabij Paulusa. Potem porozmawiaj z Innocence."
+    },
+    {
+     "loc": "The Procession Hall",
+     "type": "F",
+     "do": "Zabij Nero i idź do Noble Terraces."
+    },
+    {
+     "loc": "Noble Terraces",
+     "type": "F",
+     "do": "Znajdź Sea Gate, zabij Magnusa i otwórz bramę dźwignią."
+    },
+    {
+     "loc": "Square of the Saviour",
+     "type": "F",
+     "do": "Porozmawiaj z Hooded One i zabij Lumeriusa. Koniec aktu.",
+     "hint": "Przed walką stoją skrzynie z zapasami (Twilight Bureaus). Otwórz je, zanim zaczniesz."
+    }
+   ]
+  },
+  {
+   "name": "Akt 6",
+   "lvl": "61-65",
+   "steps": [
+    {
+     "loc": "All That Remains",
+     "type": "M",
+     "do": "Miasto tego aktu. Porozmawiaj z Hooded One i wejdź do Corrupted Expanse."
+    },
+    {
+     "loc": "Corrupted Expanse",
+     "type": "F",
+     "do": "To centrum aktu: stąd wchodzisz do czterech snów i tu wracasz po każdym z nich. Porozmawiaj z Hooded One.",
+     "hint": "Trzy pierwsze sny możesz zrobić w dowolnej kolejności."
+    },
+    {
+     "loc": "Asala's Dream",
+     "type": "F",
+     "do": "Uwolnij Asalę: pokonaj Asala, the Divine Sekhema, a potem otwórz kokon."
+    },
+    {
+     "loc": "Doryani's Dream",
+     "type": "F",
+     "do": "To samo co wyżej: pokonaj Doryani, the Prodigium i otwórz kokon."
+    },
+    {
+     "loc": "Tavakai's Dream",
+     "type": "F",
+     "do": "To samo co wyżej: pokonaj Tavakai, the Ngakuramakoi i otwórz kokon."
+    },
+    {
+     "loc": "Oriana's Dream",
+     "type": "F",
+     "do": "Wróć do Hooded One w Corrupted Expanse i wejdź do snu Oriany. Pokonaj ją w Church of the Fractured. Dostaniesz Book of Specialisation: kliknij ją prawym przyciskiem.",
+     "reward": "+2 punkty Weapon Set"
+    },
+    {
+     "loc": "Domain of the Beast",
+     "type": "F",
+     "do": "Dojdź do wejścia do Nexus of Nightmare. Kryształy z Essence po drodze są opcjonalne.",
+     "hint": "Przed Bestią sprawdź resy: najlepiej 75% na ogień, zimno i błyskawice."
+    },
+    {
+     "loc": "Nexus of Nightmare",
+     "type": "F",
+     "do": "Pokonaj Bestię, ostatniego bossa kampanii, i porozmawiaj z Doryanim. Z bossa wypada Book of Specialisation: kliknij ją prawym przyciskiem.",
+     "reward": "+2 punkty Weapon Set"
+    },
+    {
+     "loc": "The Ziggurat Refuge",
+     "type": "M",
+     "do": "Koniec kampanii. To miasto endgame'u, stąd zaczynasz mapy.",
      "build": [
       {
        "lvl": "~65",
        "t": "Po kampanii (Early)",
-       "d": "Ascendancy 3: Polish That Gear. Malice zamiast Purity of Fire, Skeletal Arsonist i Brute. Gear: Enfolding Dawn, Meginord's Girdle, Omen Sceptre."
+       "d": "Malice zamiast Purity of Fire, Skeletal Arsonist i Brute. Gear: Enfolding Dawn, Meginord's Girdle, Omen Sceptre."
       }
      ]
     }
@@ -1111,7 +1169,7 @@
       {
        "lvl": "11",
        "t": "Elemental Weakness",
-       "d": "Cursed Ground, Heightened Curse"
+       "d": "Cursed Ground, Heightened Curse (od Aktu 5, w 1.0 tier 5)"
       },
       {
        "lvl": "11",
@@ -1126,14 +1184,14 @@
       {
        "lvl": "10",
        "t": "Purity of Fire",
-       "d": "Upwelling I, Vitality I, Clarity I"
+       "d": "Vitality I, Clarity I"
       }
      ]
     }
    ]
   },
   {
-   "name": "Akt 4 i Interludia",
+   "name": "Akty 4–6",
    "groups": [
     {
      "t": "Setup z PoB (poziom gemu, supporty)",
@@ -1141,7 +1199,7 @@
       {
        "lvl": "11",
        "t": "Supporting Fire",
-       "d": "Bidding III, Muster, Fire Attunement, Minion Mastery"
+       "d": "Bidding II (Bidding III usunięty w 1.0), Muster, Fire Attunement, Minion Mastery"
       },
       {
        "lvl": "11",
@@ -1156,7 +1214,7 @@
       {
        "lvl": "11",
        "t": "Elemental Weakness",
-       "d": "Cursed Ground, Heightened Curse, Prolonged Duration II"
+       "d": "Cursed Ground, Heightened Curse (od Aktu 5, w 1.0 tier 5), Prolonged Duration II"
       },
       {
        "lvl": "11",
@@ -1171,7 +1229,7 @@
       {
        "lvl": "16",
        "t": "Skeletal Storm Mage",
-       "d": "Last Gasp, Shock, Overcharge"
+       "d": "Last Gasp, Shock, Lightning Exposure (zamiast Overcharge, usuniętego w 1.0)"
       },
       {
        "lvl": "16",
@@ -1181,7 +1239,7 @@
       {
        "lvl": "10",
        "t": "Purity of Fire",
-       "d": "Upwelling II, Vitality II, Clarity II"
+       "d": "Vitality II, Clarity II"
       }
      ]
     }
@@ -1196,7 +1254,7 @@
       {
        "lvl": "17",
        "t": "Supporting Fire",
-       "d": "Bidding III, Muster, Fire Attunement, Minion Mastery"
+       "d": "Bidding II (Bidding III usunięty w 1.0), Muster, Fire Attunement, Minion Mastery"
       },
       {
        "lvl": "17",
@@ -1221,12 +1279,12 @@
       {
        "lvl": "17",
        "t": "Skeletal Arsonist",
-       "d": "Bidding III, Last Gasp, Efficiency II"
+       "d": "Bidding II (Bidding III usunięty w 1.0), Last Gasp, Efficiency II"
       },
       {
        "lvl": "17",
        "t": "Skeletal Brute",
-       "d": "Last Gasp, Armour Break III, Armour Demolisher II"
+       "d": "Last Gasp, Armour Explosion, Armour Demolisher II (Armour Break usunięty w 1.0)"
       },
       {
        "lvl": "17",
@@ -1236,7 +1294,7 @@
       {
        "lvl": "17",
        "t": "Skeletal Storm Mage",
-       "d": "Last Gasp, Shock, Overcharge"
+       "d": "Last Gasp, Shock, Lightning Exposure (zamiast Overcharge, usuniętego w 1.0)"
       },
       {
        "lvl": "17",
@@ -1246,7 +1304,7 @@
       {
        "lvl": "17",
        "t": "Malice",
-       "d": "Upwelling II, Clarity II, Vitality II"
+       "d": "Clarity II, Vitality II"
       }
      ]
     }
@@ -1261,12 +1319,12 @@
       {
        "lvl": "20",
        "t": "Supporting Fire",
-       "d": "Muster, Bidding III, Minion Mastery, Heft"
+       "d": "Muster, Bidding II (Bidding III usunięty w 1.0), Minion Mastery, Heft"
       },
       {
        "lvl": "16",
        "t": "Malice",
-       "d": "Prolonged Duration II, Upwelling II, Clarity II, Vitality II"
+       "d": "Prolonged Duration II, Clarity II, Vitality II"
       },
       {
        "lvl": "19",
@@ -1276,7 +1334,7 @@
       {
        "lvl": "19",
        "t": "Pounce",
-       "d": "Cold Exposure, Pinpoint Critical, Inexorable Critical II, Prolonged Duration II"
+       "d": "Cold Exposure, Pinpoint Critical (usunięty w 1.0), Inexorable Critical II (usunięty w 1.0), Prolonged Duration II"
       },
       {
        "lvl": "19",
@@ -1286,22 +1344,22 @@
       {
        "lvl": "19",
        "t": "Skeletal Arsonist",
-       "d": "Last Gasp, Efficiency II, Bidding III, Mobility"
+       "d": "Last Gasp, Efficiency II, Bidding II (Bidding III usunięty w 1.0), Mobility"
       },
       {
        "lvl": "19",
        "t": "Wolf Pack",
-       "d": "Romira's Requital, Infernal Legion I, Essence Harvest, Blind II"
+       "d": "Romira's Requital, Infernal Legion I, Essence Harvest, Blinding Potency (Blind I i II usunięte w 1.0)"
       },
       {
        "lvl": "19",
        "t": "Skeletal Brute",
-       "d": "Last Gasp, Armour Break III, Uruk's Smelting, Muster"
+       "d": "Last Gasp, Armour Demolisher II (Armour Break usunięty w 1.0), Uruk's Smelting, Muster"
       },
       {
        "lvl": "19",
        "t": "Skeletal Storm Mage",
-       "d": "Overcharge, Shock, Last Gasp, Lightning Penetration"
+       "d": "Lightning Exposure (zamiast Overcharge, usuniętego w 1.0), Shock, Last Gasp, Elemental Penetration (zamiast Lightning Penetration, usuniętego w 1.0)"
       },
       {
        "lvl": "19",
@@ -1326,17 +1384,17 @@
       {
        "lvl": "20",
        "t": "Supporting Fire",
-       "d": "Muster, Bidding III, Kurgal's Leash, Vorana's Siege, Uul-Netol's Embrace"
+       "d": "Muster, Bidding II (Bidding III usunięty w 1.0), Kurgal's Leash, Vorana's Siege, Uul-Netol's Embrace"
       },
       {
        "lvl": "20",
        "t": "Malice",
-       "d": "Prolonged Duration II, Upwelling II, Clarity II, Her Declaration, Cool Headed"
+       "d": "Prolonged Duration II, Clarity II, Her Declaration, Cool Headed"
       },
       {
        "lvl": "20",
        "t": "Pounce",
-       "d": "Cold Exposure, Prolonged Duration II, Pinpoint Critical, Inexorable Critical II, Potent Exposure"
+       "d": "Cold Exposure, Prolonged Duration II, Pinpoint Critical (usunięty w 1.0), Inexorable Critical II (usunięty w 1.0), Potent Exposure"
       },
       {
        "lvl": "20",
@@ -1351,22 +1409,22 @@
       {
        "lvl": "20",
        "t": "Wolf Pack",
-       "d": "Romira's Requital, Amanamu's Tithe, Essence Harvest, Infernal Legion I, Blind II"
+       "d": "Romira's Requital, Amanamu's Tithe, Essence Harvest, Infernal Legion I, Blinding Potency (Blind I i II usunięte w 1.0)"
       },
       {
        "lvl": "5",
        "t": "Skeletal Arsonist",
-       "d": "Efficiency II, Bidding III, Mobility, Brutus' Brain"
+       "d": "Efficiency II, Bidding II (Bidding III usunięty w 1.0), Mobility, Brutus' Brain"
       },
       {
        "lvl": "20",
        "t": "Skeletal Storm Mage",
-       "d": "Overcharge, Shock, Muster, Lightning Penetration, Tecrod's Revenge"
+       "d": "Lightning Exposure (zamiast Overcharge, usuniętego w 1.0), Shock, Muster, Elemental Penetration (zamiast Lightning Penetration, usuniętego w 1.0), Tecrod's Revenge"
       },
       {
        "lvl": "20",
        "t": "Skeletal Reaver",
-       "d": "Uruk's Smelting, Armour Break III, Muster, Rage III, Last Gasp"
+       "d": "Uruk's Smelting, Armour Demolisher II (Armour Break usunięty w 1.0), Muster, Rage III, Last Gasp"
       },
       {
        "lvl": "20",
@@ -1396,12 +1454,12 @@
       {
        "lvl": "20",
        "t": "Malice",
-       "d": "Prolonged Duration II, Upwelling II, Clarity II, Her Declaration, Cool Headed"
+       "d": "Prolonged Duration II, Clarity II, Her Declaration, Cool Headed"
       },
       {
        "lvl": "20",
        "t": "Pounce",
-       "d": "Cold Exposure, Prolonged Duration II, Pinpoint Critical, Inexorable Critical II, Potent Exposure"
+       "d": "Cold Exposure, Prolonged Duration II, Pinpoint Critical (usunięty w 1.0), Inexorable Critical II (usunięty w 1.0), Potent Exposure"
       },
       {
        "lvl": "20",
@@ -1416,22 +1474,22 @@
       {
        "lvl": "20",
        "t": "Wolf Pack",
-       "d": "Romira's Requital, Amanamu's Tithe, Essence Harvest, Infernal Legion I, Blind II"
+       "d": "Romira's Requital, Amanamu's Tithe, Essence Harvest, Infernal Legion I, Blinding Potency (Blind I i II usunięte w 1.0)"
       },
       {
        "lvl": "5",
        "t": "Skeletal Arsonist",
-       "d": "Efficiency II, Bidding III, Mobility, Brutus' Brain"
+       "d": "Efficiency II, Bidding II (Bidding III usunięty w 1.0), Mobility, Brutus' Brain"
       },
       {
        "lvl": "20",
        "t": "Skeletal Storm Mage",
-       "d": "Overcharge, Shock, Muster, Lightning Penetration, Tecrod's Revenge"
+       "d": "Lightning Exposure (zamiast Overcharge, usuniętego w 1.0), Shock, Muster, Elemental Penetration (zamiast Lightning Penetration, usuniętego w 1.0), Tecrod's Revenge"
       },
       {
        "lvl": "20",
        "t": "Skeletal Reaver",
-       "d": "Uruk's Smelting, Armour Break III, Muster, Rage III, Last Gasp"
+       "d": "Uruk's Smelting, Armour Demolisher II (Armour Break usunięty w 1.0), Muster, Rage III, Last Gasp"
       },
       {
        "lvl": "20",
@@ -1672,12 +1730,11 @@
     "url": "https://www.pathofexile.com/passive-skill-tree/AAAABgkBO48VF71EPHHqrnOLPSIheQNXO50IIxezkSn2Yx69qPGSAF86xO_-WB59wgfEegakB4roOmHuYsdsHxjT2KInHikgpZLapW5vKumD0J2AT9p9wM0FmVhYb14_KN5OZUe1FgL6au0Fp5fIxPdXea69w7hBVYHYmDwAAA=="
    },
    {
-    "t": "Akt 4 i Interludia",
+    "t": "Akty 4–6",
     "acts": [
      3,
      4,
-     5,
-     6
+     5
     ],
     "nodes": [
      64804,
@@ -2615,7 +2672,8 @@
     },
     "url": "https://www.pathofexile.com/passive-skill-tree/AAAABgkBl--VF3bGIEXLiz34JieTVeAHH0bw5aXeDAfE1PlbVrqPfl1pymZU7-vGlTrEeACyhlj_ECzDuKpxuEDj-z3BLHDn4lOLc6uDurR12gnKHdNTy53R10t2lNnpgwA0nDairsvnDLPcHebVe8yhsp_h1Ap8tRe9aqBpQQsf4d3eBoYU9NXTb7toZbI4bmINfto-DQL6sRUfGMFoFzB1x6oltuNXp24P8wJd4yGoN7IPNtXNnXlU-_GK6JLWbHHq2oKOet5OrdKQ5GhlfzCFlzkGCbshLfaKrQuK6OFupzWfT_vXsz3v23nHDXYUwqvLoyjpgbXaBLClbnFRhIIoB8KMM_u7O_Qi15YzQ29eIv1pLumJG8AbJr37rVMt3clpcTZu0h3MEPnSI5jb0xR8Fe_-AAA="
    }
-  ]
+  ],
+  "warn": "Drzewko jest jeszcze z wersji 0.5 (kod PoB autora). W 1.0 drzewko mocno się zmieniło: doszły setki nowych węzłów, ścieżki biegną inaczej, a kryt, ładunki, Bleed, Blind i Armour Break straciły większość węzłów. Nazwy notable dalej pomagają, ale kolejność i ścieżki traktuj orientacyjnie. Gdy autor wyda kod PoB na 1.0, wklej mi go, to podmienię drzewko."
  },
  "gear": [
   {
@@ -4759,47 +4817,6 @@
    ]
   },
   "5": {
-   "src": "pob",
-   "items": [
-    [
-     "Supporting Fire",
-     11
-    ],
-    [
-     "Skeletal Sniper",
-     11
-    ],
-    [
-     "Wolf Pack",
-     11
-    ],
-    [
-     "Elemental Weakness",
-     11
-    ],
-    [
-     "Frost Bomb",
-     11
-    ],
-    [
-     "Skeletal Reaver",
-     11
-    ],
-    [
-     "Skeletal Storm Mage",
-     16
-    ],
-    [
-     "Skeletal Cleric",
-     16
-    ],
-    [
-     "Purity of Fire",
-     10
-    ]
-   ]
-  },
-  "6": {
    "src": "pob",
    "items": [
     [

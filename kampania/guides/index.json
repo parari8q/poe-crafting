@@ -14,55 +14,55 @@
   "id": "poe2-iceshot-deadeye-05",
   "game": "Path of Exile 2",
   "build": "Ice Shot Deadeye",
-  "patch": "0.5.x (Akty 1-4 + Interludia)",
-  "updated": "2026-12-06",
-  "acts": 7,
-  "steps": 95,
-  "note": "Deadeye na Ice Shot. Trasa 0.5, gemy, gear i drzewko z kodu PoB (etapy kampanii ułożone z drzewka docelowego).",
-  "counted": 91
+  "patch": "1.0 (Akty 1-6)",
+  "updated": "2026-12-13",
+  "acts": 6,
+  "steps": 99,
+  "note": "Deadeye na Ice Shot. Trasa Akty 1-6 pod 1.0, gemy poprawione pod 1.0. Drzewko jeszcze z kodu PoB na 0.4/0.5.",
+  "counted": 95
  },
  {
   "id": "poe2-stormwave-martialartist-05",
   "game": "Path of Exile 2",
   "build": "Hollow Focus Storm Wave (Martial Artist)",
-  "patch": "0.5.x (Akty 1-4 + Interludia)",
-  "updated": "2026-12-06",
-  "acts": 7,
-  "steps": 95,
-  "counted": 92,
-  "note": "Monk Martial Artist: Storm Wave + dzwony z Hollow Focus. Trasa 0.5, gemy, gear i drzewko z kodu PoB (etapy kampanii ułożone z drzewka docelowego)."
+  "patch": "1.0 (Akty 1-6)",
+  "updated": "2026-12-13",
+  "acts": 6,
+  "steps": 99,
+  "counted": 96,
+  "note": "Monk Martial Artist: Storm Wave + dzwony z Hollow Focus. Trasa Akty 1-6 pod 1.0, gemy poprawione pod 1.0. Drzewko jeszcze z kodu PoB na 0.5."
  },
  {
   "id": "poe2-supportingfire-tactician-05",
   "game": "Path of Exile 2",
   "build": "Supporting Fire Tactician (Mercenary)",
-  "patch": "0.5.x (Akty 1-4 + Interludia)",
-  "updated": "2026-12-07",
-  "acts": 7,
-  "steps": 95,
-  "counted": 92,
-  "note": "Mercenary Tactician: kusza w Aktach 1-2, potem miniony z Supporting Fire. Drzewko, gemy i gear z kodu PoB, etapy od autora."
+  "patch": "1.0 (Akty 1-6)",
+  "updated": "2026-12-13",
+  "acts": 6,
+  "steps": 99,
+  "counted": 96,
+  "note": "Mercenary Tactician: kusza w Aktach 1-2, potem miniony z Supporting Fire. Trasa Akty 1-6 pod 1.0, gemy poprawione pod 1.0. Drzewko jeszcze z kodu PoB na 0.5."
  },
  {
   "id": "poe2-shieldwall-warbringer-05",
   "game": "Path of Exile 2",
   "build": "Shield Wall Warbringer (Warrior)",
-  "patch": "0.5.x (Akty 1-4 + Interludia)",
-  "updated": "2026-12-07",
-  "acts": 7,
-  "steps": 95,
-  "counted": 92,
-  "note": "Warrior Warbringer: buława w Akcie 1, od Aktu 2 tarcza, Shield Wall i warcry. Złożony z kilku poradników (bez kodu PoB)."
+  "patch": "1.0 (Akty 1-6)",
+  "updated": "2026-12-13",
+  "acts": 6,
+  "steps": 99,
+  "counted": 96,
+  "note": "Warrior Warbringer: buława w Akcie 1, od Aktu 2 tarcza, Shield Wall i warcry. Trasa Akty 1-6 pod 1.0 (bez kodu PoB)."
  },
  {
   "id": "poe2-infernallegion-chayula-05",
   "game": "Path of Exile 2",
   "build": "Infernal Legion Acolyte of Chayula (Monk)",
-  "patch": "0.5.x (Akty 1-4 + Interludia)",
-  "updated": "2026-12-10",
-  "acts": 7,
-  "steps": 95,
-  "counted": 92,
-  "note": "Monk Acolyte of Chayula: bez broni na chłodzie w Aktach 1-4, od Interludiów towarzysze z Infernal Legion. Drzewko (12 etapów), gemy i gear z kodu PoB."
+  "patch": "1.0 (Akty 1-6)",
+  "updated": "2026-12-13",
+  "acts": 6,
+  "steps": 99,
+  "counted": 96,
+  "note": "Monk Acolyte of Chayula: bez broni na chłodzie w Aktach 1-4, od Aktu 5 towarzysze z Infernal Legion. Trasa Akty 1-6 pod 1.0. Drzewko jeszcze z kodu PoB na 0.5."
  }
 ]

@@ -1,11 +1,15 @@
 {
  "id": "poe2-stormwave-martialartist-05",
  "game": "Path of Exile 2",
- "patch": "0.5.x (Akty 1-4 + Interludia)",
+ "patch": "1.0 (Akty 1-6)",
  "build": "Hollow Focus Storm Wave (Martial Artist)",
- "updated": "2026-12-06",
- "note": "Monk → Martial Artist na kosturze: Storm Wave czyści, dzwony z Hollow Focus i Tempest Bell biją bossy. Kod PoB ma tylko build docelowy, więc etapy kampanii ułożyłam sama. 11.12.2026 wchodzi PoE 2 1.0 (Akty 5-6), wtedy do aktualizacji.",
+ "updated": "2026-12-13",
+ "note": "Monk → Martial Artist na kosturze, trasa Akty 1-6 pod 1.0. Storm Wave czyści, dzwony z Hollow Focus i Tempest Bell biją bossy. Etapy kampanii ułożone z kodu PoB (wersja 0.5).",
  "buildGlobal": [
+  {
+   "t": "Zmiany w 1.0",
+   "d": "Supporty: Armour Break III, Blind I, Blind II i Pin II zniknęły (zamienniki są wpisane przy gemach), Pin I nazywa się teraz Pin, a Mark of Siphoning to Mark of Siphoning I. Z drzewka 1.0 zniknęła większość węzłów na kryt (m.in. Careful Assassin, Heartstopping, Heartbreaking), a dzwony z Hollow Focus opierają się na krycie. Endgame z PoB trzeba więc będzie przeliczyć, gdy autor wyda wersję na 1.0."
+  },
   {
    "t": "Plan",
    "d": "Kampania: chłód (Glacial Cascade, Frozen Locus, Ice Strike), od ok. 22 lvl Storm Wave jako główny skill. Na bossy Tempest Bell + dzwony z Hollow Focus (uderzenie w dzwon to zawsze kryt). Herald of Ice czyści pakiety po zamrożeniu."
@@ -59,6 +63,26 @@
   [
    "Akt 3 i 4 (poe2db)",
    "https://poe2db.tw/us/Act_3"
+  ],
+  [
+   "Patch notes 1.0 (zestawienie)",
+   "https://exilesbase.com/poe2/patch-notes/1.0.0"
+  ],
+  [
+   "Akt 5 (1.0)",
+   "https://pathofexile.gg/path-of-exile-2-act-5-walkthrough/"
+  ],
+  [
+   "Akt 6 (1.0)",
+   "https://pathofexile.gg/path-of-exile-2-act-6-walkthrough/"
+  ],
+  [
+   "Akty 5–6, lokacje (poe2db)",
+   "https://poe2db.tw/us/Act_5"
+  ],
+  [
+   "Gemy i drzewko 1.0: dane PathOfBuilding-PoE2",
+   "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
   ]
  ],
  "acts": [
@@ -565,7 +589,7 @@
       {
        "lvl": "~36",
        "t": "Spirit → Wind Dancer",
-       "d": "Uncut Spirit Gem → Wind Dancer (z Pin I, Maim, Blind, Magnified Area w endgame)."
+       "d": "Uncut Spirit Gem → Wind Dancer (z Pin, Maim, Blind, Magnified Area w endgame)."
       }
      ],
      "gems": [
@@ -720,7 +744,7 @@
       {
        "lvl": "~48",
        "t": "Ghost Dance",
-       "d": "Ghost Dance (Cooldown Recovery II, Precision II, Cool Headed), jeśli masz Spirit. Herald of Ice: Armour Break III + Armour Explosion."
+       "d": "Ghost Dance (Cooldown Recovery II, Precision II, Cool Headed), jeśli masz Spirit. Herald of Ice: Armour Demolisher II + Armour Explosion (Armour Break usunięty w 1.0)."
       }
      ]
     },
@@ -805,159 +829,186 @@
    ]
   },
   {
-   "name": "Curse of Holten",
-   "lvl": "54-65",
+   "name": "Akt 5",
+   "lvl": "54-60",
    "steps": [
     {
-     "loc": "The Refuge",
+     "loc": "Kingsmarch",
      "type": "M",
-     "do": "Interludia w dowolnej kolejności."
+     "do": "Po zabiciu Tavakaia porozmawiaj z Hooded One i popłyń do Oriath. Interludiów w 1.0 już nie ma, od razu zaczynasz Akt 5."
     },
     {
-     "loc": "Scorched Farmlands",
+     "loc": "Oriath Harbour",
      "type": "F",
-     "do": "Zabij Isolde i Heldrę."
+     "do": "Idź w głąb lądu do murów miasta i uwolnij Cedrusa. Idź za nim i zabij Odyga, zanim zdąży donieść straży.",
+     "hint": "Na dwóch pustych statkach (The Admiral i The Fair Marylene) są klucz i zamknięta skrzynia. To opcjonalne, ale szybkie."
     },
     {
-     "loc": "Stones of Serle",
-     "type": "F",
-     "do": "6 megalithów, Siora. W ciemności biegnij do świecącego kamienia.",
-     "hint": "6 megalithów na krawędzi mapy, Siora w kamiennym kręgu w środku."
-    },
-    {
-     "loc": "The Blackwood",
-     "type": "F",
-     "do": "Znajdź wejście do Holten."
-    },
-    {
-     "loc": "Holten",
-     "type": "F",
-     "do": "Wejścia do Wolvenhold i Estate. Sigberta i Godwina pomiń."
-    },
-    {
-     "loc": "Wolvenhold",
-     "type": "B",
-     "do": "Zabij Oswina, Warden's Ledger.",
-     "reward": "+2 skill pointy",
+     "loc": "The Hideaway",
+     "type": "M",
+     "do": "Miasto tego aktu. Porozmawiaj z Cedrusem i Hooded One, a potem z Elwynian: da Ci zadanie Restoring the Supply. Varric prowadzi misje Conquerors of Wraeclast, możesz je pominąć.",
      "build": [
       {
        "lvl": "~58",
        "t": "Ascendancy 3",
-       "d": "Martial Artist: Runic Meridians (runy na ciele: dodatkowe gniazda na runy w hełmie i zbroi)."
+       "d": "3. punkt ascendancy (punkty 5 i 6) robisz w Trial of the Sekhemas z Djinn Barya poziomu 60 lub wyżej. Taka Barya może wypaść już pod koniec Aktu 5 albo w Akcie 6, inaczej zrobisz to na początku endgame'u. Tu: Runic Meridians (dodatkowe gniazda na runy w hełmie i zbroi)."
       }
      ]
     },
     {
-     "loc": "Holten Estate",
+     "loc": "Slums of Theopolis",
      "type": "F",
-     "do": "Zabij Wulfrica i Elswyth."
+     "do": "Znajdź wejście do The Cisterns. Bossa Ursea możesz pominąć.",
+     "hint": "Tu nie ma waypointa, więc przejdź tę lokację za jednym razem."
+    },
+    {
+     "loc": "The Cisterns",
+     "type": "F",
+     "do": "Zniszcz gniazda karaluchów (Roach Nests), które blokują koło wodne. Zabij Vermin Lorda i idź dalej do Plaza of Patrons. Gdy będziesz w mieście, oddaj zadanie Elwynian: dostaniesz Mysterious Vial, wypij go.",
+     "reward": "+5% max Life",
+     "hint": "Bez zniszczenia gniazd nie dostaniesz nagrody, więc zrób to po drodze."
+    },
+    {
+     "loc": "Plaza of Patrons",
+     "type": "F",
+     "do": "Przywołaj Cedrusa (zaczyna się zadanie Dear Veronica). Znajdź dwa wejścia: do The Grand Arena i do Eternal Pantheon. Profane Colossusa możesz pominąć."
+    },
+    {
+     "loc": "The Grand Arena",
+     "type": "B",
+     "do": "Zabij Thraxa, podnieś Veronicę i zanieś ją Cedrusowi do The Hideaway. Dostaniesz Book of Specialisation: kliknij ją prawym przyciskiem, bo dopiero wtedy liczy się nagroda.",
+     "reward": "+2 punkty Weapon Set",
+     "hint": "Boczna lokacja z Plaza of Patrons. Krótka i warta tych punktów."
+    },
+    {
+     "loc": "Eternal Pantheon",
+     "type": "F",
+     "do": "Znajdź Temple of Innocence, przywołaj tam Cedrusa i Hooded One i porozmawiaj z Innocence. Phanosa możesz pominąć.",
+     "hint": "Krąg ośmiu posągów wokół zamkniętej skrzyni jest opcjonalny. Poradniki różnie opisują, jak działa, więc jeśli Ci się nie chce, omiń go."
+    },
+    {
+     "loc": "The Hallowed Tombs",
+     "type": "F",
+     "do": "Przejdź do Gardens of Cecilia. Po drodze jest boczne wejście do Blighted Crypt, wejdź tam (następny krok). Caelusa możesz pominąć."
+    },
+    {
+     "loc": "Blighted Crypt",
+     "type": "B",
+     "do": "Przywołaj Elwynian, znajdź źródło zarazy i zniszcz Heart of the Blight. Rozbij Gemcrust Skull, który z niego wypadnie, i wróć do Elwynian do miasta.",
+     "reward": "+40 Spirit",
+     "hint": "Ta czaszka była wcześniej w Interludiach. Teraz to jedyne +40 Spirit w Aktach 5–6, więc nie pomijaj.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 14 · Blighted Crypt (nagroda od Elwynian)",
+       "kind": "skill",
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Storm Wave do poziomu 14.",
+       "raw": ""
+      }
+     ]
+    },
+    {
+     "loc": "Gardens of Cecilia",
+     "type": "F",
+     "do": "Tylko przejście do Fallen Estates. Labirynt z żywopłotu i szklarnia są opcjonalne."
+    },
+    {
+     "loc": "Fallen Estates",
+     "type": "F",
+     "do": "Dojdź do bramy, przywołaj Cedrusa i Elwynian i wejdź do Estate of the High Templar.",
+     "hint": "Tu jest jedno z dwóch wejść do Den of Pleasure. Drugie jest w The Undercroft, więc możesz tam wejść później."
+    },
+    {
+     "loc": "Estate of the High Templar",
+     "type": "F",
+     "do": "Znajdź w posiadłości cztery popiersia (Busts) i połóż je na postumentach w Dining Hall. Potem zabij Siro.",
+     "hint": "Popiersia są porozrzucane po pokojach. Sprawdzaj boczne pomieszczenia, zanim pójdziesz do jadalni."
+    },
+    {
+     "loc": "Den of Pleasure",
+     "type": "B",
+     "do": "Zabij Armando w Theater of Flesh. Dostaniesz Book of Specialisation: kliknij ją prawym przyciskiem.",
+     "reward": "+2 punkty Weapon Set"
+    },
+    {
+     "loc": "The Undercroft",
+     "type": "F",
+     "do": "Znajdź wyjście do Cradle of the Nine. Rozmowa z Rafe w Makeshift Prison jest opcjonalna."
+    },
+    {
+     "loc": "Cradle of the Nine",
+     "type": "F",
+     "do": "Obejrzyj ceremonię, dojdź do sarkofagu, porozmawiaj z Essie i zabij Paulusa. Potem porozmawiaj z Innocence."
+    },
+    {
+     "loc": "The Procession Hall",
+     "type": "F",
+     "do": "Zabij Nero i idź do Noble Terraces."
+    },
+    {
+     "loc": "Noble Terraces",
+     "type": "F",
+     "do": "Znajdź Sea Gate, zabij Magnusa i otwórz bramę dźwignią."
+    },
+    {
+     "loc": "Square of the Saviour",
+     "type": "F",
+     "do": "Porozmawiaj z Hooded One i zabij Lumeriusa. Koniec aktu.",
+     "hint": "Przed walką stoją skrzynie z zapasami (Twilight Bureaus). Otwórz je, zanim zaczniesz."
     }
    ]
   },
   {
-   "name": "Stolen Barya",
-   "lvl": "54-65",
+   "name": "Akt 6",
+   "lvl": "61-65",
    "steps": [
     {
-     "loc": "The Khari Bazaar",
+     "loc": "All That Remains",
      "type": "M",
-     "do": "Hooded One i Asala."
+     "do": "Miasto tego aktu. Porozmawiaj z Hooded One i wejdź do Corrupted Expanse."
     },
     {
-     "loc": "The Khari Crossing",
+     "loc": "Corrupted Expanse",
      "type": "F",
-     "do": "Zabij Akthi i Anundra, zgłoś się do Risu. Zbierz waypointy.",
-     "reward": "+2 skill pointy",
-     "hint": "Arena bossów jest otwarta, z checkpointem obok. Wejścia z bazaru są ze wszystkich 4 stron."
+     "do": "To centrum aktu: stąd wchodzisz do czterech snów i tu wracasz po każdym z nich. Porozmawiaj z Hooded One.",
+     "hint": "Trzy pierwsze sny możesz zrobić w dowolnej kolejności."
     },
     {
-     "loc": "Skullmaw Stairway",
-     "type": "B",
-     "do": "Przy Molten Shrine. Molten One's Gift.",
-     "reward": "+5% Life",
-     "hint": "Wejście w zewnętrznej ścianie Khari Crossing, na północ od bazaru."
-    },
-    {
-     "loc": "Pools of Khatal",
+     "loc": "Asala's Dream",
      "type": "F",
-     "do": "Tylko przejście."
+     "do": "Uwolnij Asalę: pokonaj Asala, the Divine Sekhema, a potem otwórz kokon."
     },
     {
-     "loc": "Sel Khari Sanctuary",
+     "loc": "Doryani's Dream",
      "type": "F",
-     "do": "Zabij Elzarah."
+     "do": "To samo co wyżej: pokonaj Doryani, the Prodigium i otwórz kokon."
     },
     {
-     "loc": "The Galai Gates",
+     "loc": "Tavakai's Dream",
      "type": "F",
-     "do": "Zabij Vornasa."
+     "do": "To samo co wyżej: pokonaj Tavakai, the Ngakuramakoi i otwórz kokon."
     },
     {
-     "loc": "Qimah",
-     "type": "B",
-     "do": "Orbala's Pillar: wybierz boon. Jado.",
-     "reward": "Boon",
-     "hint": "Jeden z filarów jest schowany w niszy przy krawędzi mapy."
-    },
-    {
-     "loc": "Qimah Reservoir",
+     "loc": "Oriana's Dream",
      "type": "F",
-     "do": "Zabij Azmadiego, Grand Barya."
-    }
-   ]
-  },
-  {
-   "name": "Doryani's Contingency",
-   "lvl": "54-65",
-   "steps": [
+     "do": "Wróć do Hooded One w Corrupted Expanse i wejdź do snu Oriany. Pokonaj ją w Church of the Fractured. Dostaniesz Book of Specialisation: kliknij ją prawym przyciskiem.",
+     "reward": "+2 punkty Weapon Set"
+    },
     {
-     "loc": "The Glade",
+     "loc": "Domain of the Beast",
+     "type": "F",
+     "do": "Dojdź do wejścia do Nexus of Nightmare. Kryształy z Essence po drodze są opcjonalne.",
+     "hint": "Przed Bestią sprawdź resy: najlepiej 75% na ogień, zimno i błyskawice."
+    },
+    {
+     "loc": "Nexus of Nightmare",
+     "type": "F",
+     "do": "Pokonaj Bestię, ostatniego bossa kampanii, i porozmawiaj z Doryanim. Z bossa wypada Book of Specialisation: kliknij ją prawym przyciskiem.",
+     "reward": "+2 punkty Weapon Set"
+    },
+    {
+     "loc": "The Ziggurat Refuge",
      "type": "M",
-     "do": "Pogadaj z NPC."
-    },
-    {
-     "loc": "Ashen Forest",
-     "type": "F",
-     "do": "Wejście do Kriar Village."
-    },
-    {
-     "loc": "Kriar Village",
-     "type": "F",
-     "do": "Zabij Lytharę szybko, Gemcrust Skull.",
-     "reward": "+40 Spirit"
-    },
-    {
-     "loc": "Glacial Tarn",
-     "type": "F",
-     "do": "Zabij Rakkara."
-    },
-    {
-     "loc": "Howling Caves",
-     "type": "B",
-     "do": "Zabij Yeti, Icy Tusks dla Hildy.",
-     "reward": "+2 skill pointy"
-    },
-    {
-     "loc": "Kriar Peaks",
-     "type": "F",
-     "do": "Darmowy unique od Madoxa.",
-     "hint": "Wejdź na szczyt, platforma w dół prowadzi do Etched Ravine."
-    },
-    {
-     "loc": "Etched Ravine",
-     "type": "F",
-     "do": "Zabij Stormgore."
-    },
-    {
-     "loc": "The Cuachic Vault",
-     "type": "F",
-     "do": "Zabij Zelinę i Zolina."
-    },
-    {
-     "loc": "Kingsmarch",
-     "type": "F",
-     "do": "Po 3 interludiach: Hooded One, Oriath, endgame.",
-     "reward": "+2 skill pointy",
+     "do": "Koniec kampanii. To miasto endgame'u, stąd zaczynasz mapy.",
      "build": [
       {
        "lvl": "~65",
@@ -1143,7 +1194,7 @@
    ]
   },
   {
-   "name": "Akt 4",
+   "name": "Akty 4–6",
    "groups": [
     {
      "t": "Skille",
@@ -1165,7 +1216,7 @@
      "items": [
       {
        "lvl": "~48",
-       "t": "Armour Break III + Armour Explosion",
+       "t": "Armour Demolisher II + Armour Explosion (Armour Break usunięty w 1.0)",
        "d": "Na Herald of Ice."
       }
      ]
@@ -1181,7 +1232,7 @@
       {
        "lvl": "",
        "t": "Wind Dancer",
-       "d": "Pin I, Maim, Blind II, Magnified Area II"
+       "d": "Pin, Maim, Blinding Potency (Blind I i II usunięte w 1.0), Magnified Area II"
       },
       {
        "lvl": "",
@@ -1206,7 +1257,7 @@
       {
        "lvl": "",
        "t": "Charged Staff",
-       "d": "Culling Strike II, Innervate, Blind I, Blazing Critical, Ice Bite II"
+       "d": "Culling Strike II, Innervate, Blinding Potency (Blind I i II usunięte w 1.0), Blazing Critical, Ice Bite II"
       },
       {
        "lvl": "",
@@ -1216,7 +1267,7 @@
       {
        "lvl": "",
        "t": "Herald of Ice",
-       "d": "Armour Break III, Armour Explosion, Uruk's Smelting, Magnified Area II, Elemental Armament II"
+       "d": "Armour Demolisher II, Armour Explosion (Armour Break usunięty w 1.0), Uruk's Smelting, Magnified Area II, Elemental Armament II"
       }
      ]
     }
@@ -1526,11 +1577,10 @@
     "auto": true
    },
    {
-    "t": "Interludia",
+    "t": "Akty 5–6",
     "acts": [
      4,
-     5,
-     6
+     5
     ],
     "nodes": [
      44683,
@@ -1842,7 +1892,8 @@
     "url": "https://www.pathofexile.com/passive-skill-tree/AAAABgoBldOI75VnzFNYVeCb5-_bQs3vPslap2ke0NrtYFCHPSW0WLmAh8xHq2VjEgIXS6rwoSv07wwMiVDF68qqq38hsobchUU8OYXPnbR1yh3ARNeZNGtCwH-rll0tVK7owMxn5toVJL2ESpXGuZpgR-WbvoWagESMglbeBjvvKHyvWxrru2hlsmHuOG5NCpOUC3gv3cn70rV_-ze2YxGTO_rVf73pSKc1AtKWifoy9XnHYD5noDnxipaNeFg9xjjLvEakXuHdIsA3uxuOBzFRrQFHNF8qwJLk28mFuRNfAJBaAFW5MgDWx_EWcSOpvR2YWgY9n1G0hhSFIU_Vpv6aq8lCtr5nvFTymclBQdlF6QncrdHC5UTokg4460_2CAWMl0g6btobMUN1B3wVUpYAAA=="
    }
   ],
-  "note": "Etapy Akt 1 – Interludia ułożyłam sama z drzewka docelowego (kod PoB ma tylko build końcowy): najkrótsza droga do najbliższego notable, liczba punktów szacunkowa na koniec aktu."
+  "note": "Etapy Akt 1 – Akt 6 ułożyłam sama z drzewka docelowego (kod PoB ma tylko build końcowy): najkrótsza droga do najbliższego notable, liczba punktów szacunkowa na koniec aktu.",
+  "warn": "Drzewko jest jeszcze z wersji 0.5 (kod PoB autora). W 1.0 drzewko mocno się zmieniło: doszły setki nowych węzłów, ścieżki biegną inaczej, a kryt, ładunki, Bleed, Blind i Armour Break straciły większość węzłów. Nazwy notable dalej pomagają, ale kolejność i ścieżki traktuj orientacyjnie. Gdy autor wyda kod PoB na 1.0, wklej mi go, to podmienię drzewko."
  },
  "gear": [
   {
@@ -2286,60 +2337,31 @@
    "items": [
     [
      "Storm Wave",
-     16
+     14
     ],
     [
      "Tempest Bell",
-     16
+     14
     ],
     [
      "Shattering Palm",
-     16
+     14
     ],
     [
      "Herald of Ice",
-     16
+     14
     ],
     [
      "Wind Dancer",
-     16
+     14
     ],
     [
      "Ghost Dance",
-     16
+     14
     ]
    ]
   },
   "5": {
-   "src": "est",
-   "items": [
-    [
-     "Storm Wave",
-     16
-    ],
-    [
-     "Tempest Bell",
-     16
-    ],
-    [
-     "Shattering Palm",
-     16
-    ],
-    [
-     "Herald of Ice",
-     16
-    ],
-    [
-     "Wind Dancer",
-     16
-    ],
-    [
-     "Ghost Dance",
-     16
-    ]
-   ]
-  },
-  "6": {
    "src": "est",
    "items": [
     [

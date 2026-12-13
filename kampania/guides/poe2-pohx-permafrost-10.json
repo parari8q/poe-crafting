@@ -1867,26 +1867,54 @@
   }
  },
  "regex": {
-  "r": "\\d+% i.+mov|ojectile skills$|ds.*att|ossb",
+  "r": "\"y: \\+|ts: S|y: r|\\d+% i.+mov|^\\+.*ile skills$|spiri|ck spe|\\d.+life|s: cr|o att\" !block",
   "parts": [
+   [
+    "y: \\+",
+    "przedmioty z quality (salvage na Whetstones i Scrapy)"
+   ],
+   [
+    "ts: S",
+    "przedmioty z gniazdami (salvage na Artificer's Orby)"
+   ],
+   [
+    "y: r",
+    "każdy rare (Rarity: Rare)"
+   ],
    [
     "\\d+% i.+mov",
     "Movement Speed (buty)"
    ],
    [
-    "ojectile skills$",
+    "^\\+.*ile skills$",
     "+# to Level of all Projectile Skills (kusza, amulet)"
    ],
    [
-    "ds.*att",
+    "spiri",
+    "Spirit"
+   ],
+   [
+    "ck spe",
+    "Attack Speed"
+   ],
+   [
+    "\\d.+life",
+    "Life"
+   ],
+   [
+    "s: cr",
+    "każda kusza (Item Class: Crossbows)"
+   ],
+   [
+    "o att",
     "Adds # to # Damage to Attacks (pierścienie, rękawice)"
    ],
    [
-    "ossb",
-    "każda kusza (Crossbow)"
+    "!block",
+    "bez przedmiotów z Block (np. tarcz)"
    ]
   ],
-  "note": "Pohx nie podaje regexu, więc to mój (41 znaków), przetestowany na przykładowych itemach. Nie łapie samego Life/resów ani Spell."
+  "note": "Regex od Oli, wklejony 1:1 razem z cudzysłowem i !block."
  },
  "filter": {
   "name": "NeverSink's filter (FilterBlade)",

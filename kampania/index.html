@@ -218,17 +218,18 @@ function dialog(kind,g){
     else if(/maxroll\.gg|pobb\.in/i.test(v)){h.hidden=false;h.textContent='Maxrolla i pobb.in Claude nie otworzy. Wklej niżej kod PoB (Export → Path of Building) albo daj link do tego buildu na Mobalytics.'}
     else h.hidden=true});
 }
-const linkTxt=l=>/mobalytics\.gg/i.test(l||'')?`\nTo build z Mobalytics: otwórz stronę (i podlinkowany poradnik levelingu, jeśli jest) i weź z niej wersję patcha, klasę i kolejność ascendancy, gemy z supportami dla każdego etapu, ekwipunek z priorytetami, regex i notatki autora. Mobalytics nie pokazuje drzewka w tekście: jeśli jest kod PoB, drzewko weź z kodu, a jeśli nie, ułóż etapy z notable wymienionych w poradniku i zaznacz, że to przybliżenie.`:'';
+const linkTxt=l=>/mobalytics\.gg/i.test(l||'')?`\nTo build z Mobalytics: otwórz stronę (i podlinkowany poradnik levelingu, jeśli jest) i weź z niej wersję patcha, klasę i kolejność ascendancy, gemy z supportami dla każdego etapu, ekwipunek z priorytetami, regex (jeśli autor podaje regex do vendora, wpisz go do prowadnika dokładnie tak jak u autora, razem z cudzysłowami i wykluczeniami typu !block, i opisz jego części) i notatki autora. Mobalytics nie pokazuje drzewka w tekście: jeśli jest kod PoB, drzewko weź z kodu, a jeśli nie, ułóż etapy z notable wymienionych w poradniku i zaznacz, że to przybliżenie.`:'';
+const RX='\nJeśli poradnik albo kod PoB ma regex do vendora, użyj go 1:1 w prowadniku (z cudzysłowami i wykluczeniami), zamiast układać własny.';
 const treeTxt=()=>{const t=($('fTree')&&$('fTree').value.trim())||'';return t?`\nKod Path of Building: ${t}\nRozkoduj kod i weź z niego wszystko o buildzie: drzewko (wszystkie etapy, zakładka Drzewko przypięta do aktów), zestawy gemów i linki, przedmioty, klasę/ascendancy i notatki autora. Trasę kampanii weź z danych o aktach.`:''};
 async function send(where){
   const {kind,g}=current;let text='';
   if(kind==='add'){
     let link=$('fLink').value.trim();if(!link&&!$('fTree').value.trim()){$('fTree').focus();return}
     const um=!link?[]:(link.match(/https?:\/\/\S+/g)||[]).map(u=>u.replace(/[.,;)"']+$/,'')).filter(u=>!u.includes('parari8q.github.io'));if(um.length&&link.length>um[0].length+5)link=um[0];
-    text=`Dodaj nowy prowadnik kampanii na moją stronę. Gra: ${$('fGame').value}. Build: ${link||'z kodu PoB'}.${$('fNote').value.trim()?' Komentarz: '+$('fNote').value.trim():''}${treeTxt()}${linkTxt(link)}\n${REPO} Zapisz dane w kampania/guides/, dopisz wpis w kampania/guides/index.json, przetestuj i wypchnij na main.`;
+    text=`Dodaj nowy prowadnik kampanii na moją stronę. Gra: ${$('fGame').value}. Build: ${link||'z kodu PoB'}.${$('fNote').value.trim()?' Komentarz: '+$('fNote').value.trim():''}${treeTxt()}${linkTxt(link)}${RX}\n${REPO} Zapisz dane w kampania/guides/, dopisz wpis w kampania/guides/index.json, przetestuj i wypchnij na main.`;
   }else if(kind==='edit'){
     const note=$('fNote').value.trim(),elink=$('fLink').value.trim();if(!note&&!elink&&!$('fTree').value.trim()){$('fNote').focus();return}
-    text=`Zmień prowadnik kampanii "${g.build}" (${g.game}, id: ${g.id}, plik kampania/guides/${g.id}.json). Co zmienić: ${note||(elink?'zaktualizuj build według linku':'dodaj dane z kodu PoB')}${elink?'. Link do buildu: '+elink:''}${treeTxt()}${linkTxt(elink)}\n${REPO} Nadpisz ten sam plik (to samo id, żeby postęp został), zaktualizuj wpis w kampania/guides/index.json, przetestuj i wypchnij na main.`;
+    text=`Zmień prowadnik kampanii "${g.build}" (${g.game}, id: ${g.id}, plik kampania/guides/${g.id}.json). Co zmienić: ${note||(elink?'zaktualizuj build według linku':'dodaj dane z kodu PoB')}${elink?'. Link do buildu: '+elink:''}${treeTxt()}${linkTxt(elink)}${RX}\n${REPO} Nadpisz ten sam plik (to samo id, żeby postęp został), zaktualizuj wpis w kampania/guides/index.json, przetestuj i wypchnij na main.`;
   }else{
     text=`Usuń całkowicie prowadnik kampanii "${g.build}" (${g.game}, id: ${g.id}) z mojej strony: skasuj plik kampania/guides/${g.id}.json i jego wpis w kampania/guides/index.json.\n${REPO} Sprawdź, że lista na stronie dalej działa, i wypchnij na main.`;
     if(!hidden.includes(g.id))hidden.push(g.id);save();render();

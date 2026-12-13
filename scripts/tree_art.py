@@ -2,11 +2,12 @@
 import sys, os, json, math, subprocess
 sys.path.insert(0, os.path.dirname(__file__)); import tree_dds as dds
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
-V, TREE = sys.argv[1], sys.argv[2]           # 0_5 /home/claude/treedl/tree.json
+V, TREE = sys.argv[1], sys.argv[2]
+WEBP = V >= '1_0'           # 0_5 /home/claude/treedl/tree.json
 SRC = f'/home/claude/treeart/v{V.replace("_","")}'; os.makedirs(SRC, exist_ok=True)
 REPO = '/home/claude/poe-crafting/kampania/trees'; OUT = f'{REPO}/img/{V}'; os.makedirs(OUT + '/asc', exist_ok=True)
 B = f'https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/TreeData/{V}/'
-t = json.load(open(TREE)); C = json.load(open(f'{REPO}/poe2-{V}.json')); DC = t['ddsCoords']
+t = json.load(open(TREE)); C = json.load(open(f'{REPO}/poe2-{V}.json')); DC = t['spriteCoords'] if WEBP else t['ddsCoords']
 def where(name, pref=()):
     fs = [f for f in DC if name in DC[f]]
     for p in pref:
@@ -19,12 +20,13 @@ def sheet(f):
         p = f'{SRC}/{f}'
         if not os.path.exists(p):
             subprocess.run(['curl', '-sf', '-o', p, B + f], check=True)
-        cache[f] = dds.load(p)
+        cache[f] = Image.open(p).convert('RGBA') if WEBP else dds.load(p)
     return cache[f]
 def sprite(name, pref=()):
     f = where(name, pref)
     if not f: return None
     v = DC[f][name]; d = sheet(f)
+    if WEBP: return d.crop((v['x'], v['y'], v['x'] + v['w'], v['y'] + v['h']))
     if isinstance(v, list):
         x, y, w, h, l = v; return d['layer'](l - 1).crop((x, y, x + w, y + h))
     return d['layer'](v - 1)
@@ -37,7 +39,7 @@ for nid, n in C['nodes'].items():
     tn = t['nodes'][nid]; ic = tn.get('icon')
     if n[2] in ('S', 'J') or not ic: n[6:] = [-1]; continue
     if ic not in iconIdx:
-        im = sprite(ic, ('skills_128', 'skills_172', 'skills_176', 'skills_64'))
+        im = sprite(ic, ('skills.webp', 'skills_128', 'skills_172', 'skills_176', 'skills_64'))
         if im is None: n[6:] = [-1]; continue
         iconIdx[ic] = len(icons); icons.append(im.convert('RGBA').resize((CELL, CELL), Image.LANCZOS))
     n[6:] = [iconIdx[ic]]
@@ -50,12 +52,13 @@ for i, im in enumerate(icons):
     d = ImageEnhance.Brightness(ImageEnhance.Color(a).enhance(0.35)).enhance(0.55); Ad.paste(d, (x, y))
 A.save(f'{OUT}/icons.webp', quality=82, method=6); Ad.save(f'{OUT}/icons-dim.webp', quality=78, method=6)
 # --- ramki ---
-FS = 0.6; frames, fidx, sprites, simg = [], {}, [], []
+FS = 0.5 if WEBP else 0.6; frames, fidx, sprites, simg = [], {}, [], []
 def spr(name):
     if name in fidx: return fidx[name]
-    im = sprite(name, ('group-background',))
+    im = sprite(name, ('frame.webp', 'group-background',))
     if im is None: fidx[name] = -1; return -1
-    im = im.convert('RGBA'); im = im.resize((max(1, round(im.width * FS)), max(1, round(im.height * FS))), Image.LANCZOS)
+    im = im.convert('RGBA')
+    if not WEBP: im = im.resize((max(1, round(im.width * FS)), max(1, round(im.height * FS))), Image.LANCZOS)
     fidx[name] = len(simg); simg.append(im); return fidx[name]
 fset = {}
 for nid, n in C['nodes'].items():
@@ -82,7 +85,7 @@ asc_used = {n[5] for n in C['nodes'].values() if n[5]}
 for cl in t['classes']:
     for a in cl['ascendancies']:
         if a['id'] not in asc_used: continue
-        bg = a['background']; im = sprite(bg['image'], ('ascendancy-background_1500',))
+        bg = a['background']; im = sprite(bg['image'], ('background-', 'ascendancy-background_1500',))
         if im is None: continue
         im.convert('RGBA').resize((640, 640), Image.LANCZOS).save(f'{OUT}/asc/{a["id"].replace(" ", "_")}.webp', quality=78, method=6)
         ascBg[a['id']] = [round(bg['x']), round(bg['y']), bg['width']]

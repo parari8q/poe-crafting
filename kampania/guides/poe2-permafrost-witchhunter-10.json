@@ -1,0 +1,1904 @@
+{
+ "id": "poe2-permafrost-witchhunter-10",
+ "game": "Path of Exile 2",
+ "patch": "1.0 (Akty 1-6)",
+ "build": "Permafrost Bolt Witchhunter (Mercenary)",
+ "updated": "2026-12-13",
+ "note": "Mercenary → Witchhunter na kuszy: Permafrost Bolts zamraża, Fragmentation Rounds rozbija zamrożone paczki, Explosive Grenade na bossy. Drzewko w 4 etapach z Twojego kodu PoB (patch 1.0), gemy i ascendancy z poradników 1.0. Pierwszy prowadnik na pełną kampanię 1.0.",
+ "tree": {
+  "file": "poe2-1_0",
+  "class": "Mercenary",
+  "asc": "Witchhunter",
+  "stages": [
+   {
+    "t": "Akt 1",
+    "acts": [
+     0
+    ],
+    "nodes": [
+     50986,
+     59915,
+     2455,
+     48588,
+     13081,
+     44605,
+     8092,
+     59028,
+     41210,
+     43578,
+     49657,
+     63526,
+     60191,
+     14602,
+     48635,
+     21755,
+     62051,
+     17340,
+     40341,
+     7120
+    ],
+    "attr": {
+     "21755": "S",
+     "48635": "S",
+     "63526": "S",
+     "49657": "I"
+    },
+    "url": "",
+    "auto": true
+   },
+   {
+    "t": "Akt 2",
+    "acts": [
+     1
+    ],
+    "nodes": [
+     50986,
+     59915,
+     2455,
+     48588,
+     13081,
+     44605,
+     8092,
+     59028,
+     41210,
+     43578,
+     49657,
+     63526,
+     60191,
+     14602,
+     48635,
+     21755,
+     62051,
+     17340,
+     40341,
+     56978,
+     21274,
+     3995,
+     12311,
+     64119,
+     39298,
+     38814,
+     17118,
+     62510,
+     56818,
+     43423,
+     51336,
+     7120,
+     43131,
+     61973
+    ],
+    "attr": {
+     "17118": "S",
+     "21274": "S",
+     "21755": "S",
+     "38814": "S",
+     "39298": "S",
+     "48635": "S",
+     "56978": "S",
+     "63526": "S",
+     "49657": "I"
+    },
+    "url": "",
+    "auto": true
+   },
+   {
+    "t": "Early (PoB)",
+    "acts": [
+     2
+    ],
+    "nodes": [
+     2455,
+     3985,
+     3995,
+     8092,
+     9164,
+     12311,
+     13081,
+     13708,
+     14602,
+     14997,
+     17118,
+     17340,
+     21274,
+     21755,
+     25513,
+     28370,
+     32561,
+     38814,
+     39298,
+     40341,
+     41210,
+     43423,
+     43578,
+     44605,
+     47363,
+     47856,
+     48588,
+     48635,
+     49657,
+     50986,
+     51336,
+     51825,
+     54985,
+     56818,
+     56978,
+     59028,
+     59915,
+     60191,
+     62051,
+     62510,
+     63526,
+     64119,
+     64140,
+     7120,
+     43131,
+     61973,
+     40719,
+     17646
+    ],
+    "attr": {
+     "17118": "S",
+     "21274": "S",
+     "21755": "S",
+     "28370": "S",
+     "38814": "S",
+     "39298": "S",
+     "48635": "S",
+     "56978": "S",
+     "63526": "S",
+     "49657": "I"
+    },
+    "url": "https://www.pathofexile.com/passive-skill-tree/AAAABgkAKgmXD5EPmx-cI8wwFzMZNYw5CjqVQt5DvFMaVPtjqW7SfzGXnpmCnZWg-qmfqjquPbkDuvC9zL37wfnIiMpx1snd8t6S5pTqC-sf8mP0Lvgm-nf6jAAA"
+   },
+   {
+    "t": "Mid (PoB)",
+    "acts": [
+     3
+    ],
+    "nodes": [
+     2455,
+     3717,
+     3985,
+     3995,
+     4364,
+     7062,
+     8092,
+     8697,
+     9164,
+     12311,
+     13081,
+     14602,
+     14997,
+     16680,
+     17077,
+     17118,
+     17340,
+     17702,
+     19998,
+     20952,
+     21274,
+     21755,
+     23736,
+     24922,
+     25513,
+     28370,
+     30082,
+     30905,
+     32561,
+     33887,
+     34201,
+     38814,
+     38895,
+     39298,
+     40341,
+     41210,
+     43423,
+     43578,
+     44430,
+     44605,
+     47856,
+     48137,
+     48588,
+     48635,
+     49657,
+     50986,
+     51048,
+     51463,
+     51825,
+     53683,
+     54127,
+     54985,
+     55802,
+     56818,
+     56978,
+     58814,
+     59028,
+     59915,
+     60191,
+     62051,
+     62510,
+     63526,
+     64119,
+     64140,
+     7120,
+     43131,
+     61973,
+     40719,
+     17646
+    ],
+    "attr": {
+     "17118": "S",
+     "17702": "S",
+     "20952": "S",
+     "21274": "S",
+     "21755": "S",
+     "24922": "S",
+     "28370": "S",
+     "34201": "S",
+     "38814": "S",
+     "39298": "S",
+     "48635": "S",
+     "51048": "S",
+     "55802": "S",
+     "56978": "S",
+     "58814": "S",
+     "63526": "S",
+     "49657": "I"
+    },
+    "url": "https://www.pathofexile.com/passive-skill-tree/AAAABgkAPwmXDoUPkQ-bEQwblh-cIfkjzDAXMxk5CjqVQShCtULeQ7xFJk4eUdhTGlT7XLhhWmOpbtJ1gni5fzGEX4WZl56X75mCnZWg-qmfqjqtjq49uvC8Cb3MvfvB-cdoyQfKcdGz02_Wydn63fLekuW-5pTqC-sf8mP0Lvgm-nf6jAAA"
+   },
+   {
+    "t": "Respec (PoB)",
+    "acts": [
+     4,
+     5
+    ],
+    "nodes": [
+     2455,
+     3365,
+     3717,
+     3985,
+     4364,
+     7062,
+     8092,
+     8697,
+     9164,
+     9472,
+     13081,
+     14045,
+     14340,
+     14602,
+     14997,
+     16484,
+     16680,
+     17077,
+     17702,
+     18923,
+     19442,
+     19998,
+     20952,
+     22532,
+     23736,
+     24922,
+     25170,
+     25513,
+     26786,
+     27853,
+     28370,
+     30082,
+     30820,
+     30905,
+     32561,
+     33848,
+     33887,
+     34201,
+     38895,
+     41210,
+     42250,
+     43423,
+     43578,
+     44430,
+     44605,
+     47677,
+     47856,
+     48137,
+     48588,
+     49657,
+     50986,
+     51048,
+     51463,
+     51825,
+     52576,
+     53683,
+     54127,
+     54985,
+     55802,
+     56818,
+     58109,
+     58814,
+     59028,
+     59289,
+     59915,
+     60191,
+     62510,
+     63526,
+     64140,
+     64550,
+     65176,
+     7120,
+     43131,
+     61973,
+     40719,
+     17646,
+     61897,
+     38601
+    ],
+    "attr": {
+     "14340": "S",
+     "16484": "S",
+     "17702": "S",
+     "18923": "S",
+     "20952": "S",
+     "24922": "S",
+     "26786": "S",
+     "28370": "S",
+     "34201": "S",
+     "42250": "S",
+     "51048": "S",
+     "55802": "S",
+     "58109": "S",
+     "58814": "S",
+     "63526": "S",
+     "49657": "I"
+    },
+    "url": "https://www.pathofexile.com/passive-skill-tree/AAAABgkARgmXDSUOhQ-REQwblh-cIfkjzCUAMxk23TgEOQo6lUBkQShCtUUmSetL8k4eUdhYBFy4YVpiUmOpaKJszW7SdYJ4ZHi5fzGEOIRfhZmX76D6pQqpn6o6rY6uPbo9uvC8Cb3MwfnHaMkHynHNYNGz02_Wydn63fLi_eW-5pTnmeoL6x_0Lvgm-oz8Jv6YAAA="
+   },
+   {
+    "t": "Endgame 85 (PoB)",
+    "acts": [],
+    "nodes": [
+     244,
+     1221,
+     2455,
+     2847,
+     3365,
+     3652,
+     3717,
+     3985,
+     4364,
+     5227,
+     5332,
+     5704,
+     5802,
+     6660,
+     7062,
+     7218,
+     7526,
+     8092,
+     8697,
+     9020,
+     9164,
+     9275,
+     9472,
+     11825,
+     13081,
+     14045,
+     14340,
+     14602,
+     14997,
+     16484,
+     16680,
+     17077,
+     17417,
+     17702,
+     17854,
+     17955,
+     18049,
+     18923,
+     19337,
+     19442,
+     19998,
+     20952,
+     21495,
+     21572,
+     22532,
+     23736,
+     24922,
+     25055,
+     25170,
+     25513,
+     26068,
+     26786,
+     27500,
+     27853,
+     28061,
+     28370,
+     30082,
+     30820,
+     30905,
+     31433,
+     32561,
+     33848,
+     33887,
+     34201,
+     34813,
+     35743,
+     35878,
+     35901,
+     36576,
+     37220,
+     37389,
+     37767,
+     38779,
+     38895,
+     39050,
+     41210,
+     41580,
+     42250,
+     42794,
+     43044,
+     43423,
+     43578,
+     43843,
+     44430,
+     44605,
+     44836,
+     46402,
+     47150,
+     47374,
+     47677,
+     47856,
+     48137,
+     48588,
+     49657,
+     50342,
+     50884,
+     50986,
+     51048,
+     51336,
+     51463,
+     51825,
+     52354,
+     52576,
+     53683,
+     54127,
+     54984,
+     54985,
+     55802,
+     56714,
+     56818,
+     56910,
+     58109,
+     58814,
+     59028,
+     59281,
+     59289,
+     59915,
+     60191,
+     60203,
+     61976,
+     62166,
+     62237,
+     62464,
+     62510,
+     63526,
+     63731,
+     63888,
+     64140,
+     64550,
+     65176,
+     7120,
+     43131,
+     61973,
+     40719,
+     17646,
+     61897,
+     38601,
+     34501,
+     6935
+    ],
+    "attr": {
+     "2847": "S",
+     "7526": "S",
+     "11825": "S",
+     "14340": "S",
+     "16484": "S",
+     "17702": "S",
+     "18923": "S",
+     "20952": "S",
+     "24922": "S",
+     "26786": "S",
+     "27500": "S",
+     "28370": "S",
+     "34201": "S",
+     "35901": "S",
+     "42250": "S",
+     "43044": "S",
+     "51048": "S",
+     "54984": "S",
+     "55802": "S",
+     "58109": "S",
+     "58814": "S",
+     "61976": "S",
+     "63526": "S",
+     "63888": "S",
+     "49657": "I"
+    },
+    "url": "https://www.pathofexile.com/passive-skill-tree/AAAABgkAgQD0BMUJlwsfDSUORA6FD5ERDBRrFNQWSBaqGgQblhwyHWYfnCH5IzwjzCQ7JQAuMTMZNt04BDkKOpVAZEEoQrVECUUmRb5GI0aBSetLiUvyTh5R2FP3VERYBFy4YVph32JSY6ll1Giia2xszW2dbtJ1gnhkeLl6yX8xhDiEX4WZh_2Ln4wmjD2O4JFkkg2Th5d7l--YiqD6omylCqcqqCSpn6o6q0Otjq49ryS1QrguuQ66PbrwvAm9zMH5xKbGxMdoyIjJB8pxzILNYNGz02_WyNbJ2frdit3y3k7i_eW-5pTnkeeZ6gvrH-sr8hjy1vMd9AD0Lvgm-PP5kPqM_Cb-mAAA"
+   }
+  ]
+ },
+ "buildGlobal": [
+  {
+   "t": "Plan",
+   "d": "Od 1 lvl do końca te same skille. Permafrost Bolts zamraża paczkę, Fragmentation Rounds rozbija zamrożone potwory i paczka wybucha. Na bossy Freezing Mark, Explosive Grenade (jeden granat, bez Multishot) i Frost Bomb. Herald of Ice wysadza zamrożone potwory."
+  },
+  {
+   "t": "Dwa zestawy broni",
+   "d": "Ta sama kusza w obu zestawach (prawy klik na wskaźnik Weapon Set I, żeby je zablokować). Weapon Set 1: Permafrost Bolts i Herald of Ice. Weapon Set 2: Fragmentation Rounds i Shard Scavenger. Każdy skill na osobnym klawiszu: zmiana zestawu sama przeładowuje kuszę. W 1.0 bełty przeładowują się też w tle, gdy strzelasz drugim rodzajem amunicji."
+  },
+  {
+   "t": "Ascendancy (Witchhunter)",
+   "d": "1. Pitiless Killer (Akt 2, Culling Strike), 2. Judge, Jury, and Executioner (Akt 3, Decimating Strike), 3. Obsessive Rituals (Sorcery Ward), 4. Ceremonial Ablution (Sorcery Ward łapie też Physical i Chaos). Kolejność z poradnika ConquestCapped, który opiera się na planerze aer0 z Maxroll. Kod PoB nie ma ascendancy."
+  },
+  {
+   "t": "Drzewko z kodu PoB",
+   "d": "Etapy autora: Early (Akt 3), Mid (Akt 4), Respec (Akty 5-6), 85 (endgame). Akt 1 i Akt 2 ułożyłam sama z etapu Early: najkrótsza droga do najbliższego notable. Przypisanie etapów do aktów jest moje. Na 85 lvl Weapon Set 1: Catapult, Precision Salvo, Fearful Paralysis, Full Salvo, Emboldened Avatar, Efficient Loading, Swift Flight. Weapon Set 2: Stand and Deliver, Giantslayer, Prolonged Assault, Overwhelm."
+  },
+  {
+   "t": "Boss",
+   "d": "Explosive Grenade kładziesz, zanim boss się pojawi. Potem Freezing Mark, Permafrost Bolts aż do zamrożenia, Fragmentation Rounds. W 1.0 zamrożenie zużywasz raz na zwykłych potworach, dwa razy na rare i trzy razy na unique bossie, więc wal do trzech serii Fragmentation Rounds. Boss przez chwilę po wejściu słabiej się zamraża: wtedy granaty."
+  },
+  {
+   "t": "Gear",
+   "d": "Kusza z wysokim Physical i +Level of all Projectile Skills, w kampanii też flat Cold. Lesser Glacial Rune w gniazdach. Rękawice i pierścienie: Adds Damage to Attacks. Buty z Movement Speed, Life i resy. W mapach Evasion, ale Sorcery Ward w 1.0 daje max 5000, więc ponad 16 667 Armour+Evasion idź w Deflection. Bez wymaganych unique."
+  },
+  {
+   "t": "Sorcery Ward w 1.0",
+   "d": "Mocno osłabiony: bariera bierze elemental równe 30% Armour+Evasion, max 5000 (wcześniej 32 000). ConquestCapped uważa Witchhuntera w 1.0 za słabszego od Tacticiana i Gemlinga na start ligi."
+  }
+ ],
+ "sources": [
+  [
+   "Build: Permafrost Bolt Witchhunter (Maxroll, strona niedostępna dla Claude)",
+   "https://maxroll.gg/poe2/build-guides/permafrost-bolt-witchhunter-build-guide"
+  ],
+  [
+   "Drzewko: Twój kod PoB (4 etapy, patch 1.0)",
+   ""
+  ],
+  [
+   "Permafrost Witch Hunter 1.0 (ConquestCapped)",
+   "https://conquestcapped.com/guides/path-of-exile-2/permafrost-witch-hunter-build/"
+  ],
+  [
+   "[1.0] Mercenary Permafrost Bolts League Starter (lundburgerr, Mobalytics)",
+   "https://mobalytics.gg/poe-2/builds/lundburgerr-merc-permafrost-league-starter"
+  ],
+  [
+   "Mercenary leveling 1.0 (ConquestCapped)",
+   "https://conquestcapped.com/guides/path-of-exile-2/mercenary-leveling/"
+  ],
+  [
+   "Trasa Akty 1-6 w 1.0 (metabot.gg)",
+   "https://metabot.gg/en/path-of-exile-2/leveling"
+  ],
+  [
+   "Akt 5 krok po kroku (pathofexile.gg)",
+   "https://pathofexile.gg/path-of-exile-2-act-5-walkthrough/"
+  ],
+  [
+   "Akty 5-6: lokacje i nagrody (outputlag)",
+   "https://outputlag.com/guides/path-of-exile-2-1-0-campaign-acts-zones-bosses/"
+  ],
+  [
+   "Akt 6: quest The Edge of Oblivion (wikily.gg)",
+   "https://wikily.gg/path-of-exile-2/quests/the-edge-of-oblivion"
+  ],
+  [
+   "Drzewko i grafika: dane PathOfBuilding-PoE2 (TreeData 1_0)",
+   "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+  ],
+  [
+   "Trasa: GuyThatDies Akt 1 (Mobalytics)",
+   "https://mobalytics.gg/poe-2/guides/act-1-guide-guythatdies"
+  ],
+  [
+   "Trasa: GuyThatDies Akt 2 (Mobalytics)",
+   "https://mobalytics.gg/poe-2/guides/guythatdies-how-to-complete-act-2"
+  ],
+  [
+   "Akt 3 i 4 (poe2db)",
+   "https://poe2db.tw/us/Act_3"
+  ]
+ ],
+ "acts": [
+  {
+   "name": "Akt 1",
+   "lvl": "1-15",
+   "steps": [
+    {
+     "loc": "The Riverbank",
+     "type": "F",
+     "do": "Biegnij prosto do The Bloated Miller, resztę omijaj.",
+     "build": [
+      {
+       "lvl": "1",
+       "t": "Start",
+       "d": "Mercenary z kuszą. Pierwsze gemy: Permafrost Bolts (Weapon Set 1) i Fragmentation Rounds (Weapon Set 2). Permafrost zamraża, Fragmentation rozbija."
+      }
+     ]
+    },
+    {
+     "loc": "Clearfell Encampment",
+     "type": "M",
+     "do": "Gem od Renly."
+    },
+    {
+     "loc": "Clearfell",
+     "type": "F",
+     "do": "Gem z ogniska. Zabij Beirę (Frostblood Ritual).",
+     "reward": "+10% Cold Res",
+     "hint": "Boss jest na północ od startu. Mud Burrow i obóz z gemem są po lewej i prawej od startu (strony się zamieniają).",
+     "build": [
+      {
+       "lvl": "~3",
+       "t": "Frost Bomb",
+       "d": "Gem lvl 1 ze skrzyni w obozowisku → Frost Bomb na bossy. Zostaw go na lvl 1 do końca Aktu 1 (rada lundburgerra)."
+      }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 1 · Mysterious Campsite (skrzynia w obozowisku)",
+       "kind": "skill",
+       "do": "Wybierz z listy skill: Frost Bomb. (bossy; zostaw na lvl 1 do Aktu 2)",
+       "raw": "Wytnij Frost Bomb (bossy; zostaw na lvl 1 do Aktu 2)."
+      }
+     ]
+    },
+    {
+     "loc": "The Mud Burrow",
+     "type": "F",
+     "do": "W tym buildzie zrób: zabij The Devourer i zgłoś się w obozie po nagrodę (skill gem i support gem).",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 2 · The Devourer, nagroda po zgłoszeniu w obozie",
+       "kind": "skill",
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Permafrost Bolts albo Fragmentation Rounds do poziomu 2.",
+       "raw": "Podnieś Permafrost Bolts albo Fragmentation Rounds do lvl 2."
+      },
+      {
+       "src": "Uncut Support Gem lvl 1 · nagroda za The Devourer",
+       "kind": "support",
+       "do": "Wybierz z listy support: Cold Attunement i włóż go w wolne gniazdo pod skillem Permafrost Bolts.",
+       "raw": "Cold Attunement → do Permafrost Bolts."
+      }
+     ]
+    },
+    {
+     "loc": "The Grelwood",
+     "type": "F",
+     "do": "Chata Areagne: kocioł, flaski, zabij Areagne. Brambleghasta pomiń.",
+     "hint": "4 miejsca w układzie rombu. Rzeka prowadzi do Red Vale, świecące korzenie do Tree of Souls, pomarańczowe grzyby do Grim Tangle. Wejście do Red Vale zwykle w tej samej ćwiartce co arena Brambleghasta.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · Areagne's Hut (zabij rare przy chacie)",
+       "kind": "support",
+       "do": "Wybierz z listy support: Elemental Armament I i włóż go w wolne gniazdo pod skillem Permafrost Bolts.",
+       "raw": "Elemental Armament I → do Permafrost Bolts."
+      }
+     ]
+    },
+    {
+     "loc": "The Red Vale",
+     "type": "F",
+     "do": "3 obeliski, trzeci przyzywa Rust Kinga. Portal, Runed Spikes od Renly.",
+     "hint": "Mapa mniej więcej okrągła, obeliski rozrzucone, idź pętlą. Jeden bywa w środku przy krwawej rzece.",
+     "build": [
+      {
+       "lvl": "~5",
+       "t": "Kusza",
+       "d": "Tense Crossbow wymaga 5 lvl. Jeśli brakuje obrażeń przed Rust Kingiem, dobij tu 5 lvl i ją załóż."
+      }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 3 · The Rust King (boss)",
+       "kind": "skill",
+       "do": "Wybierz z listy skill: Explosive Grenade. (bossy, jeden granat)",
+       "raw": "Wytnij Explosive Grenade (bossy, jeden granat)."
+      }
+     ]
+    },
+    {
+     "loc": "The Grelwood (Tree of Souls)",
+     "type": "F",
+     "do": "Wbij Runed Spikes, uwolnij Hooded One. W mieście pogadaj z Uną."
+    },
+    {
+     "loc": "The Grim Tangle",
+     "type": "F",
+     "do": "Idź z Uną przez korzenie. Druida pomiń.",
+     "hint": "Start na jednym końcu, wyjście na drugim. Idź w stronę, w którą mapa się otwiera, albo przeciwnie do wejścia.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · The Rotten Druid (opcjonalny boss)",
+       "kind": "support",
+       "do": "Wybierz z listy support: Elemental Armament I (druga kopia) i włóż go w wolne gniazdo pod skillem Explosive Grenade.",
+       "raw": "Elemental Armament I (druga kopia) → do Explosive Grenade."
+      }
+     ]
+    },
+    {
+     "loc": "Cemetery of the Eternals",
+     "type": "F",
+     "do": "Zbierz 2 klucze z grobowców, zabij Lachlanna. Pierścień zostaw na ziemi (bez cutscenki).",
+     "hint": "Grobowce są przy bocznych ścianach. Często jeden jest przy tej samej ścianie co arena Lachlanna, więc zacznij od niej.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 3 · Lachlann (boss)",
+       "kind": "skill",
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Permafrost Bolts albo Fragmentation Rounds do poziomu 3.",
+       "raw": "Podnieś Permafrost Bolts albo Fragmentation Rounds do lvl 3."
+      }
+     ]
+    },
+    {
+     "loc": "Tomb of the Consort",
+     "type": "F",
+     "do": "Zabij Asinię, klucz 1.",
+     "hint": "Asinia zwykle przy górnej krawędzi, czasem w środku. Idź korytarzami do środka, potem w górę.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · Haunted Treasure (zabij rare)",
+       "kind": "support",
+       "do": "Wybierz z listy support: Elemental Armament I (trzecia kopia) i włóż go w wolne gniazdo pod skillem Fragmentation Rounds.",
+       "raw": "Elemental Armament I (trzecia kopia) → do Fragmentation Rounds."
+      }
+     ]
+    },
+    {
+     "loc": "Mausoleum of the Praetor",
+     "type": "F",
+     "do": "Zabij Dravena, klucz 2.",
+     "hint": "Wchodzisz przy rogu. Poprowadź linię od wejścia przez środkowy kafel z kołem do drugiego końca: tam zwykle jest Draven. Arena ma charakterystyczną żebrowaną krawędź."
+    },
+    {
+     "loc": "The Hunting Grounds",
+     "type": "F",
+     "do": "Zabij The Crowbell.",
+     "reward": "+2 skill pointy",
+     "hint": "Ważne miejsca są przy rogach, trzymaj się krawędzi. Do Crowbella prowadzą krwawe ślady i wąski przesmyk. Drogowskaz wskazuje Ogham Farmlands.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · Dryadic Ritual (zabij dryady)",
+       "kind": "support",
+       "do": "Wybierz z listy support: Magnified Area I i włóż go w wolne gniazdo pod skillem Fragmentation Rounds.",
+       "raw": "Magnified Area I → do Fragmentation Rounds."
+      }
+     ]
+    },
+    {
+     "loc": "Freythorn",
+     "type": "B",
+     "do": "3 rytuały, ostatni przyzywa King in the Mists. W mieście Sapphire Charm od Finna.",
+     "reward": "+30 Spirit",
+     "hint": "Po rytuale szarańcza leci do najbliższego następnego. Arena bossa często naprzeciw wejścia.",
+     "build": [
+      {
+       "lvl": "~11",
+       "t": "Spirit → Herald of Ice",
+       "d": "Herald of Ice + Magnified Area I: zamrożone potwory wybuchają. ConquestCapped bierze tu Herald of Ash, obie opcje działają."
+      }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Spirit Gem · The King in the Mists (razem z +30 Spirit)",
+       "kind": "spirit",
+       "do": "Wybierz z listy: Herald of Ice. To skill działający cały czas, zużywa Spirit.",
+       "raw": "Wytnij Herald of Ice."
+      }
+     ]
+    },
+    {
+     "loc": "Ogham Farmlands",
+     "type": "F",
+     "do": "Una's Lute z domu Uny, oddaj jej w mieście.",
+     "reward": "+2 skill pointy",
+     "hint": "Wyjście zawsze na ścianie naprzeciw wejścia. Dom Uny jest za długą chatą i wozem blokującym drogę.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 4 · zasadzka przy Crop Circle",
+       "kind": "skill",
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Permafrost Bolts albo Fragmentation Rounds do poziomu 4.",
+       "raw": "Podnieś Permafrost Bolts albo Fragmentation Rounds do lvl 4."
+      }
+     ]
+    },
+    {
+     "loc": "Ogham Village",
+     "type": "F",
+     "do": "Renly's Tools. Przed Executionerem portal: runa, broń, socket. Uwolnij Leitis.",
+     "reward": "Salvage Bench",
+     "hint": "Arena Executionera zawsze na północy: trzymaj się prawej ściany od wejścia. Renly's Tools w pokoju przy checkpoincie, zwykle przy północnej ścianie.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · The Executioner (boss)",
+       "kind": "support",
+       "do": "Wybierz z listy support: Magnified Area I (druga kopia) i włóż go w wolne gniazdo pod skillem Herald of Ice.",
+       "raw": "Magnified Area I (druga kopia) → do Herald of Ice."
+      },
+      {
+       "src": "Uncut Skill Gem lvl 5 · uratowanie Leitis (quest)",
+       "kind": "skill",
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Fragmentation Rounds albo Permafrost Bolts do poziomu 5.",
+       "raw": "Podnieś Fragmentation Rounds albo Permafrost Bolts do lvl 5."
+      }
+     ]
+    },
+    {
+     "loc": "The Manor Ramparts",
+     "type": "F",
+     "do": "Support gem z szubienicy.",
+     "hint": "Ścieżka w kształcie U. Gdy mapa otwiera się na południowy zachód, wejście do Manor jest na północy lub północnym wschodzie.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 1 · The Gallows (wisielec)",
+       "kind": "support",
+       "do": "Wybierz z listy support: Potent Exposure i włóż go w wolne gniazdo pod skillem Frost Bomb.",
+       "raw": "Potent Exposure → do Frost Bomb."
+      }
+     ]
+    },
+    {
+     "loc": "Ogham Manor",
+     "type": "F",
+     "do": "Zabij Candlemassa, potem Geonora (Sapphire Charm na zimne promienie). Hooded One, Akt 2.",
+     "reward": "+20 Life",
+     "hint": "Piętro 1: na północny wschód, przez most, Candlemass przy NE lub NW ścianie, schody na SE od niego. Piętra 2-3: idź przeciwnie do wejścia przez most. Count krzyczy, zjedź windą.",
+     "build": [
+      {
+       "lvl": "~15",
+       "t": "Drzewko po Akcie 1",
+       "d": "Zakładka Drzewko → Akt 1: Remorseless, Ricochet, Specialised Shots, Adrenaline Rush."
+      }
+     ]
+    }
+   ],
+   "hintNote": "Akty 1-4 w 1.0 są prawie takie same jak w 0.5. Doszły nowe opcjonalne lokacje z bossami: Ogham Prison (Akt 1, Moricar, the Fell Warden), Arid Reservoir (Akt 2) i Foreboding Village (Akt 3). Źródła nie mówią jeszcze pewnie, skąd się do nich wchodzi, więc nie ma ich na trasie. Quest z kuźnią zaczyna się już w Akcie 1, a Beetlebite przeniesiono z King in the Mists do Aktu 2."
+  },
+  {
+   "name": "Akt 2",
+   "lvl": "16-29",
+   "steps": [
+    {
+     "loc": "Vastiri Outskirts",
+     "type": "F",
+     "do": "Gem z Raided Camp, idź za włóczniami do Rathbreakera. Zarka: gem lvl 5.",
+     "hint": "Sprawdź, w którą stronę przechyla się obóz, i trzymaj się tej ściany aż do wąskiego kanionu z areną.",
+     "build": [
+      {
+       "lvl": "~16",
+       "t": "Ice Bite",
+       "d": "Jeśli Permafrost Bolts ma Elemental Armament I, wymień go na Ice Bite I (lundburgerr). Elemental Armament przełóż do Explosive Grenade."
+      }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 2 · Devastated Camp (obóz)",
+       "kind": "support",
+       "do": "Wybierz z listy support: Ice Bite I i włóż go w wolne gniazdo pod skillem Permafrost Bolts.",
+       "raw": "Ice Bite I → do Permafrost Bolts."
+      }
+     ]
+    },
+    {
+     "loc": "The Ardura Caravan",
+     "type": "M",
+     "do": "Sprzedaj, mapa pustyni, jedź do Mawdun Quarry."
+    },
+    {
+     "loc": "Mawdun Quarry",
+     "type": "F",
+     "do": "Tylko przejście.",
+     "hint": "Kształt S lub Z z góry na dół. Idź przeciwnie do wejścia i za mostami. Ostatni most z checkpointem prowadzi do kopalni."
+    },
+    {
+     "loc": "Mawdun Mine",
+     "type": "F",
+     "do": "Zabij Rudję, uwolnij Risu.",
+     "hint": "Układ rombu: startujesz na dole, boss na górze. Cały czas na północ."
+    },
+    {
+     "loc": "Traitor's Passage",
+     "type": "F",
+     "do": "Za papierami do Balbali, weź Balbala's Barya.",
+     "hint": "Idź za żółtymi papierowymi pieczęciami na ścianach. W połowie skrzyżowanie z filarem: jedna droga do Balbali, druga do Halani Gates.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 6 · Bellchest (skrzynia z dzwonem)",
+       "kind": "skill",
+       "do": "Wybierz z listy skill: Freezing Mark (bossy). Jeśli już go masz: użyj gemu, żeby podnieść Frost Bomb do poziomu 6.",
+       "raw": "Wytnij Freezing Mark (bossy), jeśli jest dostępny na liście. Jeśli masz: podnieś Frost Bomb do lvl 6."
+      }
+     ]
+    },
+    {
+     "loc": "Trial of the Sekhemas",
+     "type": "B",
+     "do": "Przejdź trial z Balbala's Barya.",
+     "reward": "Ascendancy 1",
+     "build": [
+      {
+       "lvl": "~22",
+       "t": "Ascendancy 1",
+       "d": "Witchhunter: Pitiless Killer (Culling Strike)."
+      }
+     ]
+    },
+    {
+     "loc": "The Halani Gates",
+     "type": "F",
+     "do": "Asala przy bramie, walka z Jamanrą, portal przy burzy.",
+     "hint": "Stały, wąski układ. Przeciwnie do wejścia, za mostami. Jamanra bije prądem: miej ponad 50% Lightning Res."
+    },
+    {
+     "loc": "Mastodon Badlands",
+     "type": "F",
+     "do": "Wzdłuż ściany do The Bone Pits.",
+     "hint": "Brak wzoru, trzymaj się ściany. Ściana naprzeciw waypointa częściej szybciej prowadzi do Bone Pits."
+    },
+    {
+     "loc": "The Bone Pits",
+     "type": "F",
+     "do": "Hieny do Sun Clan Relic, Iktab przed Ekbabem, Mastodon Tusks.",
+     "hint": "Boss mniej więcej w linii z wejściem: za łukiem z kości idź do przeciwległej ściany i szukaj przejścia.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 2 · quest A Theft of Ivory (nagroda w karawanie)",
+       "kind": "support",
+       "do": "Wybierz z listy support: Martial Tempo i włóż go w wolne gniazdo pod skillem Fragmentation Rounds (moja propozycja).",
+       "raw": "Martial Tempo → do Fragmentation Rounds (moja propozycja)."
+      }
+     ]
+    },
+    {
+     "loc": "Keth",
+     "type": "F",
+     "do": "Węże do Kabala Clan Relic, zabij Kabalę.",
+     "reward": "+2 skill pointy",
+     "hint": "Kabala w Venom Pit, punkty pojawiania się na rogach kwadratu w środku mapy. Wyjście zwykle w przeciwnym rogu. Biegnij jedną krawędzią, potem drugą."
+    },
+    {
+     "loc": "The Lost City",
+     "type": "F",
+     "do": "Przejście. Spirit Gem z rare sarkofagu, jeśli widzisz.",
+     "hint": "Dwa prostokąty połączone mostem w kształcie V. Za mostem szukaj wyjścia przy dalekiej ścianie drugiego prostokąta, często w rogu (kafel w kształcie skrzydła)."
+    },
+    {
+     "loc": "Buried Shrines",
+     "type": "F",
+     "do": "Zabij Azariana, Essence of Water dla Zarki.",
+     "hint": "Dwa prostokąty i para mostów. Kafel bossa wygląda jak korona, zwykle skierowany na północny wschód.",
+     "gems": [
+      {
+       "src": "Uncut Support Gem lvl 2 · quest The City of Seven Waters (nagroda w karawanie)",
+       "kind": "support",
+       "do": "Wybierz z listy support: Magnified Area II i wymień nim Magnified Area I w Fragmentation Rounds (moja propozycja).",
+       "raw": "Wybierz z listy support: Magnified Area II i wymień nim Magnified Area I w Fragmentation Rounds (moja propozycja)."
+      }
+     ]
+    },
+    {
+     "loc": "Valley of the Titans",
+     "type": "B",
+     "do": "3 pieczęcie, oba relikty na Relic Altar.",
+     "reward": "+1 Charm slot",
+     "hint": "Pieczęcie przy zewnętrznych krawędziach obok checkpointów. Wejście do Grotto zwykle w linii prostej od wejścia (kamera lekko się oddala)."
+    },
+    {
+     "loc": "The Titan Grotto",
+     "type": "F",
+     "do": "Zabij Zalmaratha, Flame Ruby dla Zarki, róg, Deshar.",
+     "hint": "Startujesz na jednym końcu, Zalmarath na drugim. Długie schody na moście do niego są przy dalekiej ścianie."
+    },
+    {
+     "loc": "Deshar",
+     "type": "F",
+     "do": "Final Letter z ciała, oddaj Shambrinowi.",
+     "reward": "+2 skill pointy",
+     "hint": "Dwie części: pusta i z dużymi budynkami. Ciało przy podstawie jednego z budynków. Wyjście na dalekim końcu części z budynkami."
+    },
+    {
+     "loc": "Path of Mourning",
+     "type": "F",
+     "do": "Tylko przejście.",
+     "hint": "Okrągłe budynki i wąskie mosty. Wyjście zwykle po przeciwnej stronie."
+    },
+    {
+     "loc": "Spires of Deshar",
+     "type": "F",
+     "do": "NAJPIERW Sisters of Garukhan, potem Torgul.",
+     "reward": "+10% Lightning Res",
+     "hint": "Torgul w linii prostej naprzeciw wejścia. Kafel Sisters of Garukhan ma kształt litery G."
+    },
+    {
+     "loc": "The Dreadnought",
+     "type": "F",
+     "do": "Wejdź z ok. 28-29 lvl. Zabij Jamanrę.",
+     "hint": "Liniowa karawana. Cały czas przeciwnie do wejścia.",
+     "build": [
+      {
+       "lvl": "~30",
+       "t": "Drzewko po Akcie 2",
+       "d": "Zakładka Drzewko → Akt 2. Do tego Freezing Mark na bossy."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akt 3",
+   "lvl": "30-45",
+   "steps": [
+    {
+     "loc": "Sandswept Marsh",
+     "type": "F",
+     "do": "Przez bagno do miasta. Rootdredge opcjonalnie (gem lvl 9).",
+     "hint": "Liniowa. Miasto po przeciwnej stronie od wejścia: idź do dalekiej ściany i wzdłuż niej. Rootdredge zwykle w pierwszej 1/3.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 9 · Rootridge (rare przy rytuale)",
+       "kind": "skill",
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Permafrost Bolts albo Fragmentation Rounds do poziomu 9.",
+       "raw": "Podnieś Permafrost Bolts albo Fragmentation Rounds do lvl 9."
+      },
+      {
+       "src": "Lesser Jeweller's Orb · Orok Campfire",
+       "kind": "jew",
+       "do": "Użyj orba na skillu Fragmentation Rounds: dostaje 4. gniazdo na support.",
+       "raw": "Czwarte gniazdo w Fragmentation Rounds."
+      }
+     ]
+    },
+    {
+     "loc": "Ziggurat Encampment",
+     "type": "M",
+     "do": "Alva, Oswald, Hooded One."
+    },
+    {
+     "loc": "Jungle Ruins",
+     "type": "F",
+     "do": "Zabij Mighty Silverfista.",
+     "reward": "+2 skill pointy",
+     "hint": "Wejście do Infested Barrens na ścianie naprzeciw. Silverfist zwykle w górnej 1/3. Jad do Venom Crypts nie ma wzoru."
+    },
+    {
+     "loc": "The Venom Crypts",
+     "type": "B",
+     "do": "Corpse-snake Venom dla Servi. Wybór na stałe.",
+     "reward": "Stały wybór"
+    },
+    {
+     "loc": "Infested Barrens",
+     "type": "F",
+     "do": "Waypoint, przywołaj Alvę. Hub dla kolejnych lokacji.",
+     "hint": "Wszystkie ważne checkpointy na zewnętrznej krawędzi, biegaj bocznymi ścianami. Azak Bog na końcu długiego mostu, Matlan Waterways obok waypointa."
+    },
+    {
+     "loc": "The Azak Bog",
+     "type": "B",
+     "do": "Zabij Ignagduk, Gembloom Skull.",
+     "reward": "+30 Spirit",
+     "hint": "Podziel mapę na 4 części: Ignagduk zwykle w prawej górnej.",
+     "build": [
+      {
+       "lvl": "~40",
+       "t": "Spirit → Shard Scavenger",
+       "d": "Shard Scavenger na Weapon Set 2 razem z Fragmentation Rounds: zabójstwa przeładowują kuszę. Herald of Ice zostaje na Weapon Set 1."
+      }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Spirit Gem · Ignagduk (razem z +30 Spirit)",
+       "kind": "spirit",
+       "do": "Wybierz z listy: Shard Scavenger. To skill działający cały czas, zużywa Spirit. (Weapon Set 2, z Fragmentation Rounds)",
+       "raw": "Wytnij Shard Scavenger (Weapon Set 2, z Fragmentation Rounds)."
+      }
+     ]
+    },
+    {
+     "loc": "Chimeral Wetlands",
+     "type": "F",
+     "do": "Zabij Xycluciana, weź Ultimatum.",
+     "hint": "Arena Xycluciana i wejście do Machinarium są zawsze skierowane na zachód (w lewo). Temple of Chaos zawsze na górze mapy."
+    },
+    {
+     "loc": "Temple of Chaos",
+     "type": "B",
+     "do": "Trial z Inscribed Ultimatum.",
+     "reward": "Ascendancy 2",
+     "hint": "Zawsze na górze Chimeral Wetlands, skierowany na północ.",
+     "build": [
+      {
+       "lvl": "~38",
+       "t": "Ascendancy 2",
+       "d": "Witchhunter: Judge, Jury, and Executioner (Decimating Strike: duży cios w potwory z pełnym życiem)."
+      }
+     ]
+    },
+    {
+     "loc": "Jiquani's Machinarium",
+     "type": "F",
+     "do": "Small Soul Cores. Zabij Blackjawa.",
+     "reward": "+10% Fire Res",
+     "hint": "Pierwszy Small Soul Core w lewym lub prawym pokoju bocznym. Do Sanctum: linia prosta od początku drugiej części. Blackjaw daleko po lewej lub prawej."
+    },
+    {
+     "loc": "Jiquani's Sanctum",
+     "type": "F",
+     "do": "2 Medium Soul Cores, zabij Zicoatla. Large Soul Core na ołtarz w Barrens.",
+     "hint": "Dwie lustrzane połowy, każda z generatorem z tyłu. Nie respawnuj się z Soul Core w ekwipunku, bo go stracisz."
+    },
+    {
+     "loc": "The Matlan Waterways",
+     "type": "F",
+     "do": "Przełączniki kanałów i duża dźwignia. Wróć do Alvy."
+    },
+    {
+     "loc": "The Drowned City",
+     "type": "F",
+     "do": "Unikaj kul, idź do Apex of Filth.",
+     "hint": "Dwa duże bloki połączone małą zasadzką. Za zasadzką wejście do Apex po lewej lub prawej. Molten Vault w dalekim dolnym rogu pierwszego bloku albo z prawej w drugim."
+    },
+    {
+     "loc": "The Molten Vault",
+     "type": "O",
+     "do": "Mektul w 4 minuty, Reforging Bench. Można pominąć."
+    },
+    {
+     "loc": "Apex of Filth",
+     "type": "F",
+     "do": "Zabij Queen of Filth, Temple Door Idol.",
+     "hint": "Od wejścia do środkowej platformy z Lore Book, dalej w jego kierunku pod łukiem do checkpointu. Boss przy górnej ścianie, daleko z lewej lub prawej."
+    },
+    {
+     "loc": "Temple of Kopec",
+     "type": "F",
+     "do": "Na szczyt, zabij Ketzuli.",
+     "hint": "Trójkąt, wejście na wyższe piętro w jednym z rogów. Na 2. piętrze: gdy przejdziesz przez szczelinę, boss jest w tamtą stronę."
+    },
+    {
+     "loc": "Utzaal",
+     "type": "F",
+     "do": "Zabij Napuatzi. Sacrificial Heart z Vaal Goliatha.",
+     "hint": "To samo miejsce co Drowned City, w przeszłości. Do Napuatzi prowadzą płaskie kamienne bloki. Wejście do Aggorat zaraz za checkpointem.",
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 10 · quest Treasures of Utzaal",
+       "kind": "skill",
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Fragmentation Rounds albo Permafrost Bolts do poziomu 10.",
+       "raw": "Podnieś Fragmentation Rounds albo Permafrost Bolts do lvl 10."
+      }
+     ]
+    },
+    {
+     "loc": "Aggorat",
+     "type": "F",
+     "do": "Serce na ołtarz, sztylet.",
+     "reward": "+2 skill pointy",
+     "hint": "Idź w górę na platformę kultu (słychać śpiewy), wzdłuż niej do łuku z checkpointem. Jedna strona to ślepy zaułek."
+    },
+    {
+     "loc": "The Black Chambers",
+     "type": "F",
+     "do": "Zabij Doryaniego. Akt 4.",
+     "hint": "Trzy części oddzielone mostami. Doryani naprzeciw wejścia, trzymaj się środka.",
+     "build": [
+      {
+       "lvl": "~45",
+       "t": "Etap Early (PoB)",
+       "d": "Drzewko → Early: Forces of Nature, Curved Weapon, Specialised Shots, Adrenaline Rush, Overwhelm, Ricochet, Emboldened Avatar, Remorseless, Colossal Weapon, Rapid Reload."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akt 4",
+   "lvl": "45-53",
+   "steps": [
+    {
+     "loc": "Kingsmarch",
+     "type": "M",
+     "do": "Boat Charter od Roga. Wyspy w dowolnej kolejności.",
+     "build": [
+      {
+       "lvl": "~46",
+       "t": "Kusza z dodatkowym bełtem",
+       "d": "Szukaj kuszy z implicitem „Loads an additional bolt” (w 1.0 mają go nowe bazy, Stout Crossbow usunięto). Tense/Dyad z wysokim DPS też są OK."
+      }
+     ]
+    },
+    {
+     "loc": "Isle of Kin",
+     "type": "F",
+     "do": "Przejście. Blind Beast pomiń.",
+     "hint": "Zejdź z doku i idź w przeciwną stronę. Wejście do Volcanic Warrens na ścianie najdalszej od startu.",
+     "gems": [
+      {
+       "src": "Lesser Jeweller's Orb · interakcja przy zewnętrznym murze",
+       "kind": "jew",
+       "do": "Użyj orba na skillu Permafrost Bolts: dostaje 4. gniazdo na support.",
+       "raw": "Czwarte gniazdo w Permafrost Bolts."
+      }
+     ]
+    },
+    {
+     "loc": "Volcanic Warrens",
+     "type": "F",
+     "do": "Zabij Krutoga, odblokuj Eye of Hinekora.",
+     "hint": "Boss po przeciwnej stronie od wejścia. Łatwo się zgubić."
+    },
+    {
+     "loc": "Eye of Hinekora",
+     "type": "B",
+     "do": "Silent Hall.",
+     "reward": "+5% Mana",
+     "hint": "Wąski korytarz, trudno się zgubić. Za 3 pokojami rozgałęzienie: Silent Hall albo Halls of the Dead."
+    },
+    {
+     "loc": "Halls of the Dead",
+     "type": "F",
+     "do": "3 testy po tatuaże, zabij Yamę.",
+     "reward": "+2 skill pointy",
+     "hint": "Pionowy prostokąt, 3 totemy w rogach. Wejdź przy lewej ścianie i idź nią dookoła, Yama dalej na obwodzie."
+    },
+    {
+     "loc": "Trial of the Ancestors",
+     "type": "O",
+     "do": "Opcjonalny trial."
+    },
+    {
+     "loc": "Kedge Bay",
+     "type": "F",
+     "do": "Przejście do Journey's End.",
+     "hint": "Idź ścieżką na drugą stronę, boki opcjonalne."
+    },
+    {
+     "loc": "Journey's End",
+     "type": "F",
+     "do": "Zabij Hartlina i Omniphobię.",
+     "reward": "+2 skill pointy",
+     "hint": "Cel po stronie najdalszej od wejścia. Długo, ale mapa sama prowadzi."
+    },
+    {
+     "loc": "Whakapanu Island",
+     "type": "B",
+     "do": "Zabij rekina, Shark Fin dla Kaimany w Ngakanu.",
+     "reward": "Stały wybór",
+     "hint": "Skomplikowane wyjście, zależy od kilku wskazówek w layoucie. Traktuj jako miejsce do nadrobienia expa."
+    },
+    {
+     "loc": "Singing Caverns",
+     "type": "F",
+     "do": "Zabij Diamorę.",
+     "hint": "Kształt rombu, boss po przeciwnej stronie. Małż zwykle naprzeciw Egg Cave."
+    },
+    {
+     "loc": "Abandoned Prison",
+     "type": "B",
+     "do": "Goddess of Justice: bonus do flasek.",
+     "reward": "Flaski"
+    },
+    {
+     "loc": "Solitary Confinement",
+     "type": "F",
+     "do": "Prisoner: balista na regenerację.",
+     "hint": "Trzymaj się ściany, w którą biją fale."
+    },
+    {
+     "loc": "Shrike Island",
+     "type": "F",
+     "do": "Zabij Scourge of the Skies.",
+     "hint": "Bardzo liniowa, boss na końcu długiej drogi."
+    },
+    {
+     "loc": "Arastas",
+     "type": "F",
+     "do": "Zabij Torviana.",
+     "hint": "Od miasta grzbietem wybrzeża do Downtown. Torvian w dół główną ścieżką. Dzwony: jeden przy górnej ścianie za miastem, drugi naprzeciw przez grzbiet."
+    },
+    {
+     "loc": "The Excavation",
+     "type": "F",
+     "do": "Zabij Benedictusa.",
+     "hint": "Dwa bloki połączone małym placem z checkpointem. Przejdź pierwszy blok i plac, potem sprawdź dalekie krawędzie drugiego."
+    },
+    {
+     "loc": "Ngakanu",
+     "type": "F",
+     "do": "Shark Fin dla Kaimany.",
+     "hint": "Po łodzi przez duży budynek i drzwi w płocie. Trzymaj się zewnętrznej krawędzi na północ do Heart of the Tribe."
+    },
+    {
+     "loc": "Heart of the Tribe",
+     "type": "F",
+     "do": "Zabij Tavakaia. W Kingsmarch pogadaj z Hooded One: płyniesz do Oriath (Akt 5). Interludiów w 1.0 już nie ma.",
+     "hint": "Ogólnie na północ. Gdy widzisz checkpoint, idź w przeciwną stronę.",
+     "build": [
+      {
+       "lvl": "~53",
+       "t": "Etap Mid (PoB)",
+       "d": "Drzewko → Mid. Pierwsze punkty na Weapon Set: WS1 Full Salvo, Emboldened Avatar, Efficient Loading, WS2 Overwhelm."
+      }
+     ]
+    },
+    {
+     "loc": "Plunder's Point",
+     "type": "P",
+     "do": "Expedition za mapy, pomiń."
+    }
+   ]
+  },
+  {
+   "name": "Akt 5",
+   "lvl": "54-60",
+   "hintNote": "Akt 5 jest nowy w 1.0. Układy lokacji są losowe, a poradniki z mapkami dopiero powstają, więc wskazówki są ogólne.",
+   "steps": [
+    {
+     "loc": "Oriath Harbour",
+     "type": "F",
+     "do": "Pogadaj z Hooded One, dojdź do murów miasta i uwolnij Cedrusa. Idź za nim do kryjówki i zabij Odyga, the Watch Sergeant. Skrzynia na statkach (klucz też na statkach) opcjonalnie."
+    },
+    {
+     "loc": "The Hideaway",
+     "type": "M",
+     "do": "Miasto Aktu 5. Pogadaj z Cedrusem, Hooded One i Elwynian: Elwynian daje quest Restoring the Supply (+5% Life).",
+     "build": [
+      {
+       "lvl": "~54",
+       "t": "Etap Respec (PoB)",
+       "d": "Drzewko → Respec (autor przebudowuje tu drzewko, odłóż złoto). WS1: Catapult, Fearful Paralysis, Full Salvo, Emboldened Avatar, Efficient Loading. WS2: Prolonged Assault, Overwhelm."
+      }
+     ]
+    },
+    {
+     "loc": "Slums of Theopolis",
+     "type": "F",
+     "do": "Znajdź wejście do The Cisterns i zabij Urseę, Matron of the Slumborn. Nie ma waypointu, zrób wszystko za jednym podejściem."
+    },
+    {
+     "loc": "The Cisterns",
+     "type": "F",
+     "reward": "+5% Life",
+     "do": "Zabij The Vermin Lord. Znajdź blokadę: zniszcz gniazda karaluchów (Roach Nests), żeby ruszyło koło wodne. Wróć do Elwynian po Mysterious Vial (+5% Maximum Life). Wyjście do Plaza of Patrons."
+    },
+    {
+     "loc": "Plaza of Patrons",
+     "type": "F",
+     "do": "Zabij The Profane Colossus i przywołaj Cedrusa (quest Dear Veronica). Tu są wejścia do The Grand Arena i Eternal Pantheon.",
+     "hint": "Boss jest słaby na Fire."
+    },
+    {
+     "loc": "The Grand Arena",
+     "type": "B",
+     "reward": "+2 skill pointy",
+     "do": "Zabij Thraxa, Cyclops of Trarthus, podnieś Veronicę i zanieś ją Cedrusowi i Elwynian w The Hideaway: Book of Specialisation.",
+     "hint": "Jedyne wyjście prowadzi z powrotem na Plaza of Patrons."
+    },
+    {
+     "loc": "Eternal Pantheon",
+     "type": "F",
+     "do": "Znajdź Temple of Innocence, przywołaj Cedrusa i Hooded One, pogadaj z Innocence. Phanos, Last Disciple of Auria, czeka w zaniedbanej świątyni.",
+     "hint": "Jest tu zagadka z posągami. Nie znalazłam pewnego opisu rozwiązania."
+    },
+    {
+     "loc": "The Hallowed Tombs",
+     "type": "F",
+     "do": "Zabij Caelusa, Blighted Knight. Tu jest wejście do Blighted Crypt i droga do Gardens of Cecilia."
+    },
+    {
+     "loc": "Blighted Crypt",
+     "type": "B",
+     "reward": "+40 Spirit",
+     "do": "Przywołaj Elwynian, znajdź Source of the Blight i zabij Heart of the Blight. Rozbij Gemcrust Skull (+40 Spirit). Wróć do Elwynian w The Hideaway po Uncut Skill Gem lvl 14.",
+     "build": [
+      {
+       "lvl": "~58",
+       "t": "Spirit +40",
+       "d": "Z 100 Spirit masz Herald of Ice i Shard Scavenger (po 30). Resztę na Wind Dancer (Evasion i odrzut), jeśli go masz."
+      }
+     ],
+     "gems": [
+      {
+       "src": "Uncut Skill Gem lvl 14 · Elwynian w The Hideaway po zabiciu Heart of the Blight (Akt 5, 1.0)",
+       "kind": "skill",
+       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Permafrost Bolts albo Fragmentation Rounds do poziomu 14.",
+       "raw": "Podnieś Permafrost Bolts albo Fragmentation Rounds do lvl 14."
+      }
+     ]
+    },
+    {
+     "loc": "Gardens of Cecilia",
+     "type": "F",
+     "do": "Przejście do Fallen Estates. Anatolia, Hedge Maze i Overgrown Greenhouse są opcjonalne."
+    },
+    {
+     "loc": "Fallen Estates",
+     "type": "F",
+     "do": "Dojdź do bramy, przywołaj Cedrusa i Elwynian i wejdź do Estate of the High Templar. Tu są pierwsze drzwi do Den of Pleasure."
+    },
+    {
+     "loc": "Estate of the High Templar",
+     "type": "F",
+     "do": "Pogadaj z Elwynian i znajdź w posiadłości 4 popiersia. Postaw je na cokołach w Dining Hall. Zabij Siro, the Tortured Beast: otwiera się The Undercroft.",
+     "hint": "Według metabot.gg jest tu też +5% Chaos Res z książki w bibliotece. Inne źródła tego nie podają."
+    },
+    {
+     "loc": "Den of Pleasure",
+     "type": "B",
+     "reward": "+2 skill pointy",
+     "do": "Zabij Armando, the Showman w Theater of Flesh: +2 skill pointy i 5 Rogue's Markers. Wejście z Fallen Estates albo z The Undercroft.",
+     "hint": "Armando bije głównie ogniem i jest słaby na Cold, czyli dobry dla tego buildu."
+    },
+    {
+     "loc": "The Undercroft",
+     "type": "F",
+     "do": "Znajdź wyjście do Cradle of the Nine. Rafe w Makeshift Prison daje opcjonalny quest The Rat Eater."
+    },
+    {
+     "loc": "Cradle of the Nine",
+     "type": "F",
+     "do": "Obejrzyj Choosing Ceremony, dojdź do sarkofagu i pogadaj z Essie. Zabij Pauliusa, Protector of the Nine, pogadaj z Innocence."
+    },
+    {
+     "loc": "The Procession Hall",
+     "type": "F",
+     "do": "Zabij Nero, Pontifex of Utopia, wejdź na Noble Terraces."
+    },
+    {
+     "loc": "Noble Terraces",
+     "type": "F",
+     "do": "Znajdź Sea Gate i wysłuchaj przemowy Lumeriusa. Zabij Magnusa, Gavel of the Saviour: otwiera bramę."
+    },
+    {
+     "loc": "Square of the Saviour",
+     "type": "F",
+     "do": "Pogadaj z Hooded One, dojdź do Bestii i zabij Lumeriusa, the Saviour. Koniec aktu, Akt 6 zaczyna się w All That Remains."
+    }
+   ]
+  },
+  {
+   "name": "Akt 6",
+   "lvl": "61-64",
+   "hintNote": "Akt 6 jest krótki (7 lokacji) i nowy w 1.0. Źródła nie opisują jeszcze dokładnie, jak wejść do snów Asali, Doryaniego i Tavakaia, więc ich kolejność jest niepewna.",
+   "steps": [
+    {
+     "loc": "All That Remains",
+     "type": "M",
+     "do": "Miasto Aktu 6. Pogadaj z Hooded One."
+    },
+    {
+     "loc": "Corrupted Expanse",
+     "type": "F",
+     "do": "Zbadaj Corrupted Expanse i szukaj drogi do snu Oriany. Stąd prowadzą sny pozostałych bohaterów."
+    },
+    {
+     "loc": "Asala's Dream",
+     "type": "F",
+     "do": "Zabij Asalę, the Divine Sekhema (quest Saving the Sekhema).",
+     "hint": "Słaba na Fire."
+    },
+    {
+     "loc": "Doryani's Dream",
+     "type": "F",
+     "do": "Zabij Doryaniego, the Prodigium (quest Saving the Thaumaturge).",
+     "hint": "Słaby na Fire."
+    },
+    {
+     "loc": "Tavakai's Dream",
+     "type": "F",
+     "do": "Zabij Tavakaia, the Ngakuramakoi (quest Saving the Chieftain)."
+    },
+    {
+     "loc": "Oriana's Dream",
+     "type": "F",
+     "reward": "+2 skill pointy",
+     "do": "Wróć do Hooded One, wejdź do snu Oriany, znajdź ją i zabij Orianę, the Fractured: Book of Specialisation."
+    },
+    {
+     "loc": "Domain of the Beast",
+     "type": "F",
+     "do": "Znajdź Bestię i wejdź do Nexus of Nightmare."
+    },
+    {
+     "loc": "Nexus of Nightmare",
+     "type": "F",
+     "reward": "+2 skill pointy",
+     "do": "Zabij Bestię: Book of Specialisation. Potem Doryani zabiera cię do Ziggurat Refuge, czyli endgame.",
+     "build": [
+      {
+       "lvl": "~64",
+       "t": "Endgame",
+       "d": "Ascendancy 3 i 4 (Obsessive Rituals, Ceremonial Ablution) z kolejnych prób. Sorcery Ward ma sens dopiero przy dużym Evasion. Drzewko → Endgame 85."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "gemRules": [
+  {
+   "t": "Uncut Skill Gem",
+   "d": "Gem lvl X: albo wycinasz nowy skill (tier do X), albo podnosisz istniejący skill do lvl X. Tiery skilli: 1, 3, 5, 7, 9, 11, 13."
+  },
+  {
+   "t": "Kiedy podnosić",
+   "d": "Najpierw główny skill do czyszczenia, potem skill na bossa, potem herald. Nie podnoś skilla, który i tak wymienisz."
+  },
+  {
+   "t": "Odkładaj wysokie gemy",
+   "d": "Gem wyższego poziomu nie musi iść od razu. Zostaw go na skill, który dopiero dojdzie (tu: lvl 7 na Freezing Mark, lvl 9 na Ice Shot)."
+  },
+  {
+   "t": "Support gemy",
+   "d": "Nie mają leveli. Wyższy tier to osobny, mocniejszy gem (np. Elemental Armament I i II). Uncut Support tier N daje dostęp do supportów do N."
+  },
+  {
+   "t": "Kiedy dodawać supporty",
+   "d": "Od razu, gdy masz uncut. Pusty slot to stracone obrażenia. Kolejność: główny skill, skill na bossa, herald."
+  },
+  {
+   "t": "Sloty",
+   "d": "Każdy skill ma 2 sloty. Lesser / Greater / Perfect Jeweller's Orb ustawia 3 / 4 / 5. Dawaj na główne skille."
+  },
+  {
+   "t": "Atrybuty",
+   "d": "Każdy support dodaje +5 do wymagań atrybutu skilla w swoim kolorze. Brakuje Dex/Int? Weź atrybuty w drzewku albo support innego koloru."
+  },
+  {
+   "t": "Duplikaty",
+   "d": "Ten sam support możesz dać na kilka skilli naraz."
+  },
+  {
+   "t": "Spirit gemy",
+   "d": "Też się levelują (Uncut Spirit Gem). Supporty na nich mogą zwiększać rezerwację Spirit."
+  },
+  {
+   "t": "Kalguuran skille",
+   "d": "Grim Pillars i inne Kalguuran skille nie są z uncut gemów: craftujesz je z Remnants po queście Farrowa w Akcie 4, z trzech run."
+  },
+  {
+   "t": "Kod PoB bez gemów",
+   "d": "Twój kod ma tylko drzewko, więc gemy i supporty są z poradników 1.0 (lundburgerr, ConquestCapped, Pohx). Tam, gdzie piszę „moja propozycja”, to mój wybór."
+  }
+ ],
+ "gemMain": "Permafrost Bolts (Weapon Set 1) i Fragmentation Rounds (Weapon Set 2)",
+ "gems": [
+  {
+   "name": "Akt 1",
+   "groups": [
+    {
+     "t": "Skille",
+     "items": [
+      {
+       "lvl": "1",
+       "t": "Permafrost Bolts",
+       "d": "Cold Attunement, Elemental Armament I (Weapon Set 1)"
+      },
+      {
+       "lvl": "1",
+       "t": "Fragmentation Rounds",
+       "d": "Elemental Armament I, Magnified Area I (Weapon Set 2)"
+      },
+      {
+       "lvl": "1",
+       "t": "Frost Bomb",
+       "d": "Potent Exposure, na bossy; zostaje na lvl 1 do Aktu 2"
+      },
+      {
+       "lvl": "3",
+       "t": "Explosive Grenade",
+       "d": "Elemental Armament I; jeden granat, bez Multishot"
+      },
+      {
+       "lvl": "",
+       "t": "Herald of Ice",
+       "d": "Magnified Area I (Spirit z Freythorn)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akt 2",
+   "groups": [
+    {
+     "t": "Zmiany",
+     "items": [
+      {
+       "lvl": "6",
+       "t": "Freezing Mark",
+       "d": "szybsze zamrażanie bossów, więcej obrażeń"
+      },
+      {
+       "lvl": "",
+       "t": "Permafrost Bolts",
+       "d": "Ice Bite I zamiast Elemental Armament I"
+      },
+      {
+       "lvl": "5",
+       "t": "Frost Bomb",
+       "d": "podnieś gemem lvl 5 (lundburgerr)"
+      },
+      {
+       "lvl": "",
+       "t": "Fragmentation Rounds",
+       "d": "Martial Tempo albo Magnified Area II, gdy wypadną (moja propozycja)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akt 3-4",
+   "groups": [
+    {
+     "t": "Zmiany",
+     "items": [
+      {
+       "lvl": "",
+       "t": "Shard Scavenger",
+       "d": "Spirit z The Azak Bog, Weapon Set 2"
+      },
+      {
+       "lvl": "",
+       "t": "Fragmentation Rounds",
+       "d": "4. gniazdo z Lesser Jeweller's Orb (Akt 3)"
+      },
+      {
+       "lvl": "",
+       "t": "Permafrost Bolts",
+       "d": "4. gniazdo z Lesser Jeweller's Orb (Akt 4)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akty 5-6",
+   "groups": [
+    {
+     "t": "Zmiany",
+     "items": [
+      {
+       "lvl": "",
+       "t": "Wind Dancer",
+       "d": "po +40 Spirit z Blighted Crypt, jeśli masz gem (Evasion + odrzut)"
+      },
+      {
+       "lvl": "14",
+       "t": "Permafrost Bolts albo Fragmentation Rounds",
+       "d": "gem lvl 14 od Elwynian po Blighted Crypt"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "goals": {
+  "0": {
+   "src": "est",
+   "items": [
+    [
+     "Permafrost Bolts",
+     5
+    ],
+    [
+     "Fragmentation Rounds",
+     5
+    ],
+    [
+     "Explosive Grenade",
+     5
+    ],
+    [
+     "Frost Bomb",
+     5
+    ]
+   ]
+  },
+  "1": {
+   "src": "est",
+   "items": [
+    [
+     "Permafrost Bolts",
+     8
+    ],
+    [
+     "Fragmentation Rounds",
+     8
+    ],
+    [
+     "Explosive Grenade",
+     8
+    ],
+    [
+     "Frost Bomb",
+     8
+    ],
+    [
+     "Freezing Mark",
+     8
+    ]
+   ]
+  },
+  "2": {
+   "src": "est",
+   "items": [
+    [
+     "Permafrost Bolts",
+     11
+    ],
+    [
+     "Fragmentation Rounds",
+     11
+    ],
+    [
+     "Explosive Grenade",
+     11
+    ],
+    [
+     "Freezing Mark",
+     11
+    ],
+    [
+     "Frost Bomb",
+     11
+    ]
+   ]
+  },
+  "3": {
+   "src": "est",
+   "items": [
+    [
+     "Permafrost Bolts",
+     14
+    ],
+    [
+     "Fragmentation Rounds",
+     14
+    ],
+    [
+     "Explosive Grenade",
+     14
+    ],
+    [
+     "Freezing Mark",
+     14
+    ],
+    [
+     "Frost Bomb",
+     14
+    ]
+   ]
+  },
+  "4": {
+   "src": "est",
+   "items": [
+    [
+     "Permafrost Bolts",
+     15
+    ],
+    [
+     "Fragmentation Rounds",
+     15
+    ],
+    [
+     "Explosive Grenade",
+     15
+    ],
+    [
+     "Freezing Mark",
+     15
+    ],
+    [
+     "Frost Bomb",
+     15
+    ]
+   ]
+  },
+  "5": {
+   "src": "est",
+   "items": [
+    [
+     "Permafrost Bolts",
+     16
+    ],
+    [
+     "Fragmentation Rounds",
+     16
+    ],
+    [
+     "Explosive Grenade",
+     16
+    ],
+    [
+     "Freezing Mark",
+     16
+    ],
+    [
+     "Frost Bomb",
+     16
+    ]
+   ]
+  }
+ },
+ "regex": {
+  "r": "\\d+% i.+mov|ojectile skills$|ds.*att|ossb",
+  "parts": [
+   [
+    "\\d+% i.+mov",
+    "Movement Speed (buty)"
+   ],
+   [
+    "ojectile skills$",
+    "+# to Level of all Projectile Skills (kusza, amulet)"
+   ],
+   [
+    "ds.*att",
+    "Adds # to # Damage to Attacks (pierścienie, rękawice)"
+   ],
+   [
+    "ossb",
+    "każda kusza (Crossbow)"
+   ]
+  ],
+  "note": "Własny regex pod ten build (39 znaków), przetestowany na przykładowych itemach. ConquestCapped podaje dłuższy: ts: S|\\d+% i.+mov|d Ph|ds .+Da|ll P|k Sp (łapie też sockety i Attack Speed), ale go nie sprawdzałam."
+ },
+ "filter": {
+  "name": "NeverSink's filter (FilterBlade)",
+  "url": "https://www.filterblade.xyz/",
+  "strict": "Regular albo Semi-Strict na kampanię",
+  "steps": [
+   "Wejdź na filterblade.xyz i wybierz Path of Exile 2 (zaloguj się kontem PoE).",
+   "Ustaw strictness: Regular albo Semi-Strict na kampanię (Strict dopiero w mapach).",
+   "Kliknij „Auto-Adjust for build”: wybierz swoją postać, filtr sam dopasuje klasy broni i pancerzy.",
+   "Popraw ręcznie według listy niżej (Pokaż / Ukryj).",
+   "Export → nadaj nazwę → wyślij na konto, potem w grze: Opcje → Gra → Item Filter."
+  ],
+  "show": [
+   "kusze (cała kampania, sprawdzaj implicit „Loads an additional bolt”)",
+   "Evasion i Armour/Evasion",
+   "buty (Movement Speed)",
+   "pierścienie i rękawice (Adds Damage to Attacks), amulety (+Projectile Skills)"
+  ],
+  "hide": [
+   "łuki, różdżki, kostury, sceptre, quarterstaffy, talizmany, bronie do walki wręcz, tarcze",
+   "czyste Energy Shield"
+  ],
+  "alt": "Bez zmian: na pathofexile.com → konto → Item Filter Ladder → Path of Exile 2 → NeverSink (Semi-Strict) → Follow. Aktualizuje się sam, ale nie da się go dopasować do buildu.",
+  "note": "Maxroll blokuje mi odczyt poradnika, więc nie wiem, czy ma filtr pod ten build. Polecam standard: filtr NeverSinka przez FilterBlade."
+ }
+}

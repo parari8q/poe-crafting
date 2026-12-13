@@ -1,14 +1,14 @@
 {
- "id": "poe2-permafrost-witchhunter-10",
+ "id": "poe2-pohx-permafrost-10",
  "game": "Path of Exile 2",
  "patch": "1.0 (Akty 1-6)",
- "build": "Permafrost Bolt Witchhunter (Mercenary)",
+ "build": "Pohx Permafrost Shatter (Mercenary)",
  "updated": "2026-12-13",
- "note": "Mercenary → Witchhunter na kuszy: Permafrost Bolts zamraża, Fragmentation Rounds rozbija zamrożone paczki, Explosive Grenade na bossy. Drzewko w 4 etapach z Twojego kodu PoB (patch 1.0), gemy i ascendancy z poradników 1.0. Pierwszy prowadnik na pełną kampanię 1.0.",
+ "note": "Build Pohxa z Mobalytics: Mercenary na kuszy, kampania jako Tactician (Supporting Fire), Pohx potem przechodzi na Witchhuntera. Permafrost Bolts zamraża, Fragmentation Rounds rozbija. Drzewko w 4 etapach z kodu PoB (1.0). Strona Pohxa jest z patcha 0.4, więc gemy dopasowałam do 1.0.",
  "tree": {
   "file": "poe2-1_0",
   "class": "Mercenary",
-  "asc": "Witchhunter",
+  "asc": "Tactician",
   "stages": [
    {
     "t": "Akt 1",
@@ -35,7 +35,7 @@
      62051,
      17340,
      40341,
-     7120
+     36252
     ],
     "attr": {
      "21755": "S",
@@ -83,9 +83,9 @@
      56818,
      43423,
      51336,
-     7120,
-     43131,
-     61973
+     36252,
+     762,
+     1988
     ],
     "attr": {
      "17118": "S",
@@ -150,11 +150,11 @@
      63526,
      64119,
      64140,
-     7120,
-     43131,
-     61973,
-     40719,
-     17646
+     36252,
+     762,
+     1988,
+     46522,
+     44746
     ],
     "attr": {
      "17118": "S",
@@ -240,11 +240,11 @@
      63526,
      64119,
      64140,
-     7120,
-     43131,
-     61973,
-     40719,
-     17646
+     36252,
+     762,
+     1988,
+     46522,
+     44746
     ],
     "attr": {
      "17118": "S",
@@ -345,13 +345,13 @@
      64140,
      64550,
      65176,
-     7120,
-     43131,
-     61973,
-     40719,
-     17646,
-     61897,
-     38601
+     36252,
+     762,
+     1988,
+     46522,
+     44746,
+     29162,
+     15044
     ],
     "attr": {
      "14340": "S",
@@ -507,15 +507,15 @@
      64140,
      64550,
      65176,
-     7120,
-     43131,
-     61973,
-     40719,
-     17646,
-     61897,
-     38601,
-     34501,
-     6935
+     36252,
+     762,
+     1988,
+     46522,
+     44746,
+     29162,
+     15044,
+     54892,
+     44371
     ],
     "attr": {
      "2847": "S",
@@ -551,40 +551,44 @@
  "buildGlobal": [
   {
    "t": "Plan",
-   "d": "Od 1 lvl do końca te same skille. Permafrost Bolts zamraża paczkę, Fragmentation Rounds rozbija zamrożone potwory i paczka wybucha. Na bossy Freezing Mark, Explosive Grenade (jeden granat, bez Multishot) i Frost Bomb. Herald of Ice wysadza zamrożone potwory."
+   "d": "Permafrost Bolts zamraża paczkę, Fragmentation Rounds rozbija zamrożone potwory i paczka wybucha. Herald of Ice wysadza resztę. W kampanii Tactician: Supporting Fire (wieżyczki z Unleash Hell!) czyści ekrany. Na bossy Flash Grenade, później Freezing Mark i Thunderstorm."
   },
   {
    "t": "Dwa zestawy broni",
-   "d": "Ta sama kusza w obu zestawach (prawy klik na wskaźnik Weapon Set I, żeby je zablokować). Weapon Set 1: Permafrost Bolts i Herald of Ice. Weapon Set 2: Fragmentation Rounds i Shard Scavenger. Każdy skill na osobnym klawiszu: zmiana zestawu sama przeładowuje kuszę. W 1.0 bełty przeładowują się też w tle, gdy strzelasz drugim rodzajem amunicji."
+   "d": "Ta sama kusza w obu zestawach (prawy klik na wskaźnik Weapon Set I, żeby je zablokować). Weapon Set 1: Permafrost Bolts. Weapon Set 2: Fragmentation Rounds razem z Berserk i Shard Scavenger. Każdy skill na osobnym klawiszu: zmiana zestawu sama przeładowuje kuszę. W 1.0 bełty przeładowują się też w tle."
   },
   {
-   "t": "Ascendancy (Witchhunter)",
-   "d": "1. Pitiless Killer (Akt 2, Culling Strike), 2. Judge, Jury, and Executioner (Akt 3, Decimating Strike), 3. Obsessive Rituals (Sorcery Ward), 4. Ceremonial Ablution (Sorcery Ward łapie też Physical i Chaos). Kolejność z poradnika ConquestCapped, który opiera się na planerze aer0 z Maxroll. Kod PoB nie ma ascendancy."
+   "t": "Ascendancy",
+   "d": "Kampania: Tactician. 1. Unleash Hell! (Akt 2, daje Supporting Fire), 2. Suppressing Fire (Akt 3, szybsze unieruchamianie i zamrażanie). Dalej moja propozycja: A Solid Plan (tańsze buffy) i Polish That Gear. Pohx później przechodzi na Witchhuntera (Zealous Inquisition, Sorcery Ward), ale Sorcery Ward radzi brać dopiero przy ok. 80-90 lvl i 13 tys. Evasion. W 1.0 Sorcery Ward osłabiono (max 5000), więc ta zmiana jest mniej warta."
   },
   {
    "t": "Drzewko z kodu PoB",
-   "d": "Etapy autora: Early (Akt 3), Mid (Akt 4), Respec (Akty 5-6), 85 (endgame). Akt 1 i Akt 2 ułożyłam sama z etapu Early: najkrótsza droga do najbliższego notable. Przypisanie etapów do aktów jest moje. Na 85 lvl Weapon Set 1: Catapult, Precision Salvo, Fearful Paralysis, Full Salvo, Emboldened Avatar, Efficient Loading, Swift Flight. Weapon Set 2: Stand and Deliver, Giantslayer, Prolonged Assault, Overwhelm."
+   "d": "Etapy autora: Early (Akt 3), Mid (Akt 4), Respec (Akty 5-6), 85 (endgame). Akt 1 i Akt 2 ułożyłam sama z etapu Early: najkrótsza droga do najbliższego notable. Przypisanie etapów do aktów jest moje. Na 85 lvl Weapon Set 1: Catapult, Precision Salvo, Fearful Paralysis, Full Salvo, Emboldened Avatar, Efficient Loading, Swift Flight. Weapon Set 2: Stand and Deliver, Giantslayer, Prolonged Assault, Overwhelm. Po przejściu na Sorcery Ward Pohx bierze węzły Evasion."
   },
   {
    "t": "Boss",
-   "d": "Explosive Grenade kładziesz, zanim boss się pojawi. Potem Freezing Mark, Permafrost Bolts aż do zamrożenia, Fragmentation Rounds. W 1.0 zamrożenie zużywasz raz na zwykłych potworach, dwa razy na rare i trzy razy na unique bossie, więc wal do trzech serii Fragmentation Rounds. Boss przez chwilę po wejściu słabiej się zamraża: wtedy granaty."
+   "d": "Flash Grenade i Freezing Mark, potem Permafrost Bolts aż do zamrożenia i Fragmentation Rounds. W 1.0 zamrożenie zużywasz do trzech razy na unique bossie, więc wal do trzech serii Fragmentation Rounds."
   },
   {
-   "t": "Gear",
-   "d": "Kusza z wysokim Physical i +Level of all Projectile Skills, w kampanii też flat Cold. Lesser Glacial Rune w gniazdach. Rękawice i pierścienie: Adds Damage to Attacks. Buty z Movement Speed, Life i resy. W mapach Evasion, ale Sorcery Ward w 1.0 daje max 5000, więc ponad 16 667 Armour+Evasion idź w Deflection. Bez wymaganych unique."
+   "t": "Kusza",
+   "d": "W kampanii wysoki Physical albo Cold. Ok. 20 lvl Dyad Crossbow. Idealna (Pohx): % increased Physical Damage, flat Physical (Essence of Abrasion), flat Cold albo Physical as Cold, +Level of all Projectile Skills, Attack Speed, Onslaught on kill. Gdy kusza ma kilka żywiołów, rozważ wyjęcie Cold Attunement."
   },
   {
-   "t": "Sorcery Ward w 1.0",
-   "d": "Mocno osłabiony: bariera bierze elemental równe 30% Armour+Evasion, max 5000 (wcześniej 32 000). ConquestCapped uważa Witchhuntera w 1.0 za słabszego od Tacticiana i Gemlinga na start ligi."
+   "t": "Nagrody kampanii (Pohx)",
+   "d": "Akt 2 (Valley of the Titans): Life Flask recovery. Akt 3 (Venom Draught): Stun. Akt 4 (tatuaże): resy. Interludiów w 1.0 już nie ma."
+  },
+  {
+   "t": "Endgame (Pohx)",
+   "d": "Unique, jeśli trafisz: Sine Aequo, Heatshiver, Constricting Command, Hyrri's Ire, The Pandemonius, Yoke of Suffering, Headhunter. Anoint: Climate Change. Jewel: Heart of the Well z 15% Cold Damage. Atlas pod SSF: abyss i esencje."
   }
  ],
  "sources": [
   [
-   "Build: Permafrost Bolt Witchhunter (Maxroll, strona niedostępna dla Claude)",
-   "https://maxroll.gg/poe2/build-guides/permafrost-bolt-witchhunter-build-guide"
+   "Build: Pohx's Permafrost SSF (Mobalytics, strona z patcha 0.4)",
+   "https://mobalytics.gg/poe-2/builds/pohx-shatter-tactician"
   ],
   [
-   "Drzewko: Twój kod PoB (4 etapy, patch 1.0)",
+   "Drzewko: kod PoB z Mobalytics (4 etapy, patch 1.0)",
    ""
   ],
   [
@@ -645,7 +649,7 @@
       {
        "lvl": "1",
        "t": "Start",
-       "d": "Mercenary z kuszą. Pierwsze gemy: Permafrost Bolts (Weapon Set 1) i Fragmentation Rounds (Weapon Set 2). Permafrost zamraża, Fragmentation rozbija."
+       "d": "Mercenary z kuszą. Pierwsze gemy: Permafrost Bolts (Weapon Set 1) i Fragmentation Rounds (Weapon Set 2). Na początku Permafrost zamraża, Fragmentation dobija (Pohx)."
       }
      ]
     },
@@ -663,16 +667,16 @@
      "build": [
       {
        "lvl": "~3",
-       "t": "Frost Bomb",
-       "d": "Gem lvl 1 ze skrzyni w obozowisku → Frost Bomb na bossy. Zostaw go na lvl 1 do końca Aktu 1 (rada lundburgerra)."
+       "t": "Explosive Grenade",
+       "d": "Gem lvl 1 ze skrzyni w obozowisku → Explosive Grenade na bossy, do czasu Flash Grenade (moja propozycja)."
       }
      ],
      "gems": [
       {
        "src": "Uncut Skill Gem lvl 1 · Mysterious Campsite (skrzynia w obozowisku)",
        "kind": "skill",
-       "do": "Wybierz z listy skill: Frost Bomb. (bossy; zostaw na lvl 1 do Aktu 2)",
-       "raw": "Wytnij Frost Bomb (bossy; zostaw na lvl 1 do Aktu 2)."
+       "do": "Wybierz z listy skill: Explosive Grenade. (bossy, do czasu Flash Grenade)",
+       "raw": "Wytnij Explosive Grenade (bossy, do czasu Flash Grenade)."
       }
      ]
     },
@@ -690,8 +694,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · nagroda za The Devourer",
        "kind": "support",
-       "do": "Wybierz z listy support: Cold Attunement i włóż go w wolne gniazdo pod skillem Permafrost Bolts.",
-       "raw": "Cold Attunement → do Permafrost Bolts."
+       "do": "Wybierz z listy support: Elemental Armament I i włóż go w wolne gniazdo pod skillem Permafrost Bolts.",
+       "raw": "Elemental Armament I → do Permafrost Bolts."
       }
      ]
     },
@@ -704,8 +708,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · Areagne's Hut (zabij rare przy chacie)",
        "kind": "support",
-       "do": "Wybierz z listy support: Elemental Armament I i włóż go w wolne gniazdo pod skillem Permafrost Bolts.",
-       "raw": "Elemental Armament I → do Permafrost Bolts."
+       "do": "Wybierz z listy support: Ice Bite I i włóż go w wolne gniazdo pod skillem Permafrost Bolts.",
+       "raw": "Ice Bite I → do Permafrost Bolts."
       }
      ]
     },
@@ -725,8 +729,8 @@
       {
        "src": "Uncut Skill Gem lvl 3 · The Rust King (boss)",
        "kind": "skill",
-       "do": "Wybierz z listy skill: Explosive Grenade. (bossy, jeden granat)",
-       "raw": "Wytnij Explosive Grenade (bossy, jeden granat)."
+       "do": "Wybierz z listy skill: Flash Grenade. (bossy, jak u Pohxa)",
+       "raw": "Wytnij Flash Grenade (bossy, jak u Pohxa)."
       }
      ]
     },
@@ -744,8 +748,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · The Rotten Druid (opcjonalny boss)",
        "kind": "support",
-       "do": "Wybierz z listy support: Elemental Armament I (druga kopia) i włóż go w wolne gniazdo pod skillem Explosive Grenade.",
-       "raw": "Elemental Armament I (druga kopia) → do Explosive Grenade."
+       "do": "Wybierz z listy support: Elemental Armament I (druga kopia) i włóż go w wolne gniazdo pod skillem Fragmentation Rounds.",
+       "raw": "Elemental Armament I (druga kopia) → do Fragmentation Rounds."
       }
      ]
     },
@@ -772,8 +776,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · Haunted Treasure (zabij rare)",
        "kind": "support",
-       "do": "Wybierz z listy support: Elemental Armament I (trzecia kopia) i włóż go w wolne gniazdo pod skillem Fragmentation Rounds.",
-       "raw": "Elemental Armament I (trzecia kopia) → do Fragmentation Rounds."
+       "do": "Wybierz z listy support: Concentrated Area i włóż go w wolne gniazdo pod skillem Fragmentation Rounds.",
+       "raw": "Concentrated Area → do Fragmentation Rounds."
       }
      ]
     },
@@ -793,8 +797,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · Dryadic Ritual (zabij dryady)",
        "kind": "support",
-       "do": "Wybierz z listy support: Magnified Area I i włóż go w wolne gniazdo pod skillem Fragmentation Rounds.",
-       "raw": "Magnified Area I → do Fragmentation Rounds."
+       "do": "Wybierz z listy support: Magnified Area I. Na razie go odłóż: włożysz go pod Herald of Ice (Freythorn).",
+       "raw": "Magnified Area I → zachowaj do Herald of Ice (Freythorn)."
       }
      ]
     },
@@ -808,7 +812,7 @@
       {
        "lvl": "~11",
        "t": "Spirit → Herald of Ice",
-       "d": "Herald of Ice + Magnified Area I: zamrożone potwory wybuchają. ConquestCapped bierze tu Herald of Ash, obie opcje działają."
+       "d": "Herald of Ice + Magnified Area I + Elemental Armament I (Pohx): zamrożone potwory wybuchają."
       }
      ],
      "gems": [
@@ -845,8 +849,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · The Executioner (boss)",
        "kind": "support",
-       "do": "Wybierz z listy support: Magnified Area I (druga kopia) i włóż go w wolne gniazdo pod skillem Herald of Ice.",
-       "raw": "Magnified Area I (druga kopia) → do Herald of Ice."
+       "do": "Wybierz z listy support: Elemental Armament I (trzecia kopia) i włóż go w wolne gniazdo pod skillem Herald of Ice.",
+       "raw": "Elemental Armament I (trzecia kopia) → do Herald of Ice."
       },
       {
        "src": "Uncut Skill Gem lvl 5 · uratowanie Leitis (quest)",
@@ -865,8 +869,8 @@
       {
        "src": "Uncut Support Gem lvl 1 · The Gallows (wisielec)",
        "kind": "support",
-       "do": "Wybierz z listy support: Potent Exposure i włóż go w wolne gniazdo pod skillem Frost Bomb.",
-       "raw": "Potent Exposure → do Frost Bomb."
+       "do": "Wybierz z listy support: Overpower i włóż go w wolne gniazdo pod skillem Flash Grenade (moja propozycja).",
+       "raw": "Overpower → do Flash Grenade (moja propozycja)."
       }
      ]
     },
@@ -896,19 +900,12 @@
      "type": "F",
      "do": "Gem z Raided Camp, idź za włóczniami do Rathbreakera. Zarka: gem lvl 5.",
      "hint": "Sprawdź, w którą stronę przechyla się obóz, i trzymaj się tej ściany aż do wąskiego kanionu z areną.",
-     "build": [
-      {
-       "lvl": "~16",
-       "t": "Ice Bite",
-       "d": "Jeśli Permafrost Bolts ma Elemental Armament I, wymień go na Ice Bite I (lundburgerr). Elemental Armament przełóż do Explosive Grenade."
-      }
-     ],
      "gems": [
       {
        "src": "Uncut Support Gem lvl 2 · Devastated Camp (obóz)",
        "kind": "support",
-       "do": "Wybierz z listy support: Ice Bite I i włóż go w wolne gniazdo pod skillem Permafrost Bolts.",
-       "raw": "Ice Bite I → do Permafrost Bolts."
+       "do": "Wybierz z listy support: Cold Attunement i włóż go w wolne gniazdo pod skillem Permafrost Bolts (Pohx radzi go wyjąć, jeśli kusza ma kilka żywiołów).",
+       "raw": "Cold Attunement → do Permafrost Bolts (Pohx radzi go wyjąć, jeśli kusza ma kilka żywiołów)."
       }
      ]
     },
@@ -938,8 +935,8 @@
       {
        "src": "Uncut Skill Gem lvl 6 · Bellchest (skrzynia z dzwonem)",
        "kind": "skill",
-       "do": "Wybierz z listy skill: Freezing Mark (bossy). Jeśli już go masz: użyj gemu, żeby podnieść Frost Bomb do poziomu 6.",
-       "raw": "Wytnij Freezing Mark (bossy), jeśli jest dostępny na liście. Jeśli masz: podnieś Frost Bomb do lvl 6."
+       "do": "Wybierz z listy skill: Freezing Mark (bossy). Jeśli już go masz: użyj gemu, żeby podnieść Fragmentation Rounds do poziomu 6.",
+       "raw": "Wytnij Freezing Mark (bossy), jeśli jest dostępny na liście. Jeśli masz: podnieś Fragmentation Rounds do lvl 6."
       }
      ]
     },
@@ -952,7 +949,7 @@
       {
        "lvl": "~22",
        "t": "Ascendancy 1",
-       "d": "Witchhunter: Pitiless Killer (Culling Strike)."
+       "d": "Tactician: Unleash Hell! (Supporting Fire). Według Pohxa Supporting Fire „kasuje ekrany potworów”."
       }
      ]
     },
@@ -966,7 +963,14 @@
      "loc": "Mastodon Badlands",
      "type": "F",
      "do": "Wzdłuż ściany do The Bone Pits.",
-     "hint": "Brak wzoru, trzymaj się ściany. Ściana naprzeciw waypointa częściej szybciej prowadzi do Bone Pits."
+     "hint": "Brak wzoru, trzymaj się ściany. Ściana naprzeciw waypointa częściej szybciej prowadzi do Bone Pits.",
+     "build": [
+      {
+       "lvl": "~21",
+       "t": "Dyad Crossbow",
+       "d": "Ok. 20 lvl szukaj Dyad Crossbow (Pohx). Potem Twin albo Gemini Crossbow dla dodatkowego bełtu."
+      }
+     ]
     },
     {
      "loc": "The Bone Pits",
@@ -1004,8 +1008,8 @@
       {
        "src": "Uncut Support Gem lvl 2 · quest The City of Seven Waters (nagroda w karawanie)",
        "kind": "support",
-       "do": "Wybierz z listy support: Magnified Area II i wymień nim Magnified Area I w Fragmentation Rounds (moja propozycja).",
-       "raw": "Wybierz z listy support: Magnified Area II i wymień nim Magnified Area I w Fragmentation Rounds (moja propozycja)."
+       "do": "Wybierz z listy support: Magnified Area II. Na razie go odłóż: włożysz go pod Thunderstorm albo Supporting Fire (moja propozycja).",
+       "raw": "Magnified Area II → zachowaj do Thunderstorm albo Supporting Fire (moja propozycja)."
       }
      ]
     },
@@ -1070,8 +1074,8 @@
       {
        "src": "Uncut Skill Gem lvl 9 · Rootridge (rare przy rytuale)",
        "kind": "skill",
-       "do": "Nie wybieraj nowego skilla. Użyj tego gemu, żeby podnieść Permafrost Bolts albo Fragmentation Rounds do poziomu 9.",
-       "raw": "Podnieś Permafrost Bolts albo Fragmentation Rounds do lvl 9."
+       "do": "Wybierz z listy skill: Thunderstorm. Jeśli już go masz: użyj gemu, żeby podnieść Permafrost Bolts do poziomu 9.",
+       "raw": "Wytnij Thunderstorm, jeśli jest dostępny na liście. Jeśli masz: podnieś Permafrost Bolts do lvl 9."
       },
       {
        "src": "Lesser Jeweller's Orb · Orok Campfire",
@@ -1115,7 +1119,7 @@
       {
        "lvl": "~40",
        "t": "Spirit → Shard Scavenger",
-       "d": "Shard Scavenger na Weapon Set 2 razem z Fragmentation Rounds: zabójstwa przeładowują kuszę. Herald of Ice zostaje na Weapon Set 1."
+       "d": "Shard Scavenger na Weapon Set 2 razem z Fragmentation Rounds: zabójstwa przeładowują kuszę. Berserk też na Weapon Set 2, gdy wypadnie drugi Spirit Gem."
       }
      ],
      "gems": [
@@ -1143,7 +1147,7 @@
       {
        "lvl": "~38",
        "t": "Ascendancy 2",
-       "d": "Witchhunter: Judge, Jury, and Executioner (Decimating Strike: duży cios w potwory z pełnym życiem)."
+       "d": "Tactician: Suppressing Fire (szybsze unieruchomienie, pomaga zamrażać)."
       }
      ]
     },
@@ -1236,7 +1240,7 @@
       {
        "lvl": "~46",
        "t": "Kusza z dodatkowym bełtem",
-       "d": "Szukaj kuszy z implicitem „Loads an additional bolt” (w 1.0 mają go nowe bazy, Stout Crossbow usunięto). Tense/Dyad z wysokim DPS też są OK."
+       "d": "Szukaj Twin albo Gemini Crossbow z dodatkowym bełtem (Pohx). Dyad z wysokim DPS też jest OK."
       }
      ]
     },
@@ -1427,7 +1431,7 @@
       {
        "lvl": "~58",
        "t": "Spirit +40",
-       "d": "Z 100 Spirit masz Herald of Ice i Shard Scavenger (po 30). Resztę na Wind Dancer (Evasion i odrzut), jeśli go masz."
+       "d": "Ze 100 Spirit masz Herald of Ice, Shard Scavenger i Berserk. Wind Dancer według Pohxa potrzebuje dużo Spirit, więc dopiero z gearem."
       }
      ],
      "gems": [
@@ -1541,7 +1545,7 @@
       {
        "lvl": "~64",
        "t": "Endgame",
-       "d": "Ascendancy 3 i 4 (Obsessive Rituals, Ceremonial Ablution) z kolejnych prób. Sorcery Ward ma sens dopiero przy dużym Evasion. Drzewko → Endgame 85."
+       "d": "Ascendancy 3 i 4 z kolejnych prób. Pohx przechodzi tu na Witchhuntera (Zealous Inquisition, Sorcery Ward od ok. 80-90 lvl). Drzewko → Endgame 85."
       }
      ]
     }
@@ -1591,96 +1595,111 @@
   },
   {
    "t": "Kod PoB bez gemów",
-   "d": "Twój kod ma tylko drzewko, więc gemy i supporty są z poradników 1.0 (lundburgerr, ConquestCapped, Pohx). Tam, gdzie piszę „moja propozycja”, to mój wybór."
+   "d": "Kod PoB ma tylko drzewko. Gemy i supporty są ze strony Pohxa (patch 0.4), poziomy i kolejność moje, dopasowane do 1.0. Tam, gdzie piszę „moja propozycja”, to mój wybór."
   }
  ],
  "gemMain": "Permafrost Bolts (Weapon Set 1) i Fragmentation Rounds (Weapon Set 2)",
  "gems": [
   {
-   "name": "Akt 1",
+   "name": "Setup Pohxa",
    "groups": [
     {
-     "t": "Skille",
+     "t": "Skille (strona Pohxa, poziomy niepodane)",
      "items": [
       {
-       "lvl": "1",
+       "lvl": "",
        "t": "Permafrost Bolts",
-       "d": "Cold Attunement, Elemental Armament I (Weapon Set 1)"
+       "d": "Ice Bite, Elemental Armament (Weapon Set 1)"
       },
       {
-       "lvl": "1",
+       "lvl": "",
        "t": "Fragmentation Rounds",
-       "d": "Elemental Armament I, Magnified Area I (Weapon Set 2)"
-      },
-      {
-       "lvl": "1",
-       "t": "Frost Bomb",
-       "d": "Potent Exposure, na bossy; zostaje na lvl 1 do Aktu 2"
-      },
-      {
-       "lvl": "3",
-       "t": "Explosive Grenade",
-       "d": "Elemental Armament I; jeden granat, bez Multishot"
+       "d": "Elemental Armament, Concentrated Area (Weapon Set 2)"
       },
       {
        "lvl": "",
        "t": "Herald of Ice",
-       "d": "Magnified Area I (Spirit z Freythorn)"
+       "d": "Magnified Area, Elemental Armament"
+      },
+      {
+       "lvl": "",
+       "t": "Flash Grenade",
+       "d": "bez supportów"
+      },
+      {
+       "lvl": "",
+       "t": "Berserk, Shard Scavenger",
+       "d": "zawsze na Weapon Set 2 z Fragmentation Rounds"
+      },
+      {
+       "lvl": "",
+       "t": "Później",
+       "d": "Thunderstorm, Freezing Mark, Supporting Fire (Tactician)"
       }
      ]
     }
    ]
   },
   {
-   "name": "Akt 2",
+   "name": "Akt 1",
+   "groups": [
+    {
+     "t": "Mój plan",
+     "items": [
+      {
+       "lvl": "1",
+       "t": "Permafrost Bolts",
+       "d": "Elemental Armament I, Ice Bite I"
+      },
+      {
+       "lvl": "1",
+       "t": "Fragmentation Rounds",
+       "d": "Elemental Armament I, Concentrated Area"
+      },
+      {
+       "lvl": "1",
+       "t": "Explosive Grenade",
+       "d": "bossy, do czasu Flash Grenade (moja propozycja)"
+      },
+      {
+       "lvl": "3",
+       "t": "Flash Grenade",
+       "d": "z gemu z Red Vale"
+      },
+      {
+       "lvl": "",
+       "t": "Herald of Ice",
+       "d": "Magnified Area I, Elemental Armament I"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akty 2-4",
    "groups": [
     {
      "t": "Zmiany",
      "items": [
+      {
+       "lvl": "",
+       "t": "Supporting Fire",
+       "d": "z ascendancy Unleash Hell! (Akt 2)"
+      },
       {
        "lvl": "6",
        "t": "Freezing Mark",
-       "d": "szybsze zamrażanie bossów, więcej obrażeń"
+       "d": "gem z Traitor's Passage"
       },
       {
-       "lvl": "",
-       "t": "Permafrost Bolts",
-       "d": "Ice Bite I zamiast Elemental Armament I"
+       "lvl": "9",
+       "t": "Thunderstorm",
+       "d": "gem z Sandswept Marsh, jeśli jest na liście"
       },
-      {
-       "lvl": "5",
-       "t": "Frost Bomb",
-       "d": "podnieś gemem lvl 5 (lundburgerr)"
-      },
-      {
-       "lvl": "",
-       "t": "Fragmentation Rounds",
-       "d": "Martial Tempo albo Magnified Area II, gdy wypadną (moja propozycja)"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Akt 3-4",
-   "groups": [
-    {
-     "t": "Zmiany",
-     "items": [
       {
        "lvl": "",
        "t": "Shard Scavenger",
        "d": "Spirit z The Azak Bog, Weapon Set 2"
-      },
-      {
-       "lvl": "",
-       "t": "Fragmentation Rounds",
-       "d": "4. gniazdo z Lesser Jeweller's Orb (Akt 3)"
-      },
-      {
-       "lvl": "",
-       "t": "Permafrost Bolts",
-       "d": "4. gniazdo z Lesser Jeweller's Orb (Akt 4)"
       }
      ]
     }
@@ -1694,8 +1713,8 @@
      "items": [
       {
        "lvl": "",
-       "t": "Wind Dancer",
-       "d": "po +40 Spirit z Blighted Crypt, jeśli masz gem (Evasion + odrzut)"
+       "t": "Berserk",
+       "d": "Weapon Set 2, gdy starczy Spirit (+40 z Blighted Crypt)"
       },
       {
        "lvl": "14",
@@ -1720,11 +1739,7 @@
      5
     ],
     [
-     "Explosive Grenade",
-     5
-    ],
-    [
-     "Frost Bomb",
+     "Flash Grenade",
      5
     ]
    ]
@@ -1741,11 +1756,7 @@
      8
     ],
     [
-     "Explosive Grenade",
-     8
-    ],
-    [
-     "Frost Bomb",
+     "Flash Grenade",
      8
     ],
     [
@@ -1766,7 +1777,7 @@
      11
     ],
     [
-     "Explosive Grenade",
+     "Flash Grenade",
      11
     ],
     [
@@ -1774,7 +1785,7 @@
      11
     ],
     [
-     "Frost Bomb",
+     "Thunderstorm",
      11
     ]
    ]
@@ -1791,7 +1802,7 @@
      14
     ],
     [
-     "Explosive Grenade",
+     "Flash Grenade",
      14
     ],
     [
@@ -1799,7 +1810,7 @@
      14
     ],
     [
-     "Frost Bomb",
+     "Thunderstorm",
      14
     ]
    ]
@@ -1816,7 +1827,7 @@
      15
     ],
     [
-     "Explosive Grenade",
+     "Flash Grenade",
      15
     ],
     [
@@ -1824,7 +1835,7 @@
      15
     ],
     [
-     "Frost Bomb",
+     "Thunderstorm",
      15
     ]
    ]
@@ -1841,7 +1852,7 @@
      16
     ],
     [
-     "Explosive Grenade",
+     "Flash Grenade",
      16
     ],
     [
@@ -1849,7 +1860,7 @@
      16
     ],
     [
-     "Frost Bomb",
+     "Thunderstorm",
      16
     ]
    ]
@@ -1875,7 +1886,7 @@
     "każda kusza (Crossbow)"
    ]
   ],
-  "note": "Własny regex pod ten build (39 znaków), przetestowany na przykładowych itemach. ConquestCapped podaje dłuższy: ts: S|\\d+% i.+mov|d Ph|ds .+Da|ll P|k Sp (łapie też sockety i Attack Speed), ale go nie sprawdzałam."
+  "note": "Pohx nie podaje regexu, więc to mój (41 znaków), przetestowany na przykładowych itemach. Nie łapie samego Life/resów ani Spell."
  },
  "filter": {
   "name": "NeverSink's filter (FilterBlade)",
@@ -1899,6 +1910,6 @@
    "czyste Energy Shield"
   ],
   "alt": "Bez zmian: na pathofexile.com → konto → Item Filter Ladder → Path of Exile 2 → NeverSink (Semi-Strict) → Follow. Aktualizuje się sam, ale nie da się go dopasować do buildu.",
-  "note": "Maxroll blokuje mi odczyt poradnika, więc nie wiem, czy ma filtr pod ten build. Polecam standard: filtr NeverSinka przez FilterBlade."
+  "note": "Pohx nie podaje filtra na stronie. Polecam standard: filtr NeverSinka przez FilterBlade."
  }
 }

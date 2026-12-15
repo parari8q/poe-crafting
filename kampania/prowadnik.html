@@ -81,6 +81,7 @@ h1{font-size:clamp(26px,4.4vw,40px);line-height:1.05;letter-spacing:-.01em;margi
     <label><input type="checkbox" id="fBuild" checked> Checkpointy buildu</label>
     <label><input type="checkbox" id="fHint" checked> Gdzie szukać</label>
     <button class="btn" id="next">Następny krok</button>
+    <button class="btn" id="ovl" title="Małe okienko z trasą, zawsze na wierzchu nad grą (Chrome i Edge)">📌 Nakładka nad grą</button>
     <span class="sync" id="sync">Postęp zapisuje się w tej przeglądarce</span>
   </div>
 
@@ -681,6 +682,19 @@ if(D.regex&&D.regex.r){$('rxBox').hidden=false;$('rxCode').textContent=D.regex.r
 $('rules').innerHTML=(D.gemRules||[]).map(r=>`<div><dt>${esc(r.t)}</dt><dd>${esc(r.d)}</dd></div>`).join('');
 document.querySelector('.views').addEventListener('click',e=>{const b=e.target.closest('.vw');if(!b)return;view=b.dataset.v;persist();render();if(view==='tree'){fitNext=true}location.hash=view==='gems'?'gemy':view==='tree'?'drzewko':view==='gear'?'ekwipunek':'akt-'+(act+1)});
 $('toTree').addEventListener('click',()=>{tact=+$('toTree').dataset.i;view='tree';fitNext=true;persist();render();location.hash='drzewko';scrollTo({top:0})});
+// ---- nakładka nad grą: małe okienko zawsze na wierzchu, ten sam postęp ----
+$('ovl').addEventListener('click',async()=>{
+  const url='nakladka.html?g='+encodeURIComponent(D.id)+'&pip=1';let O={};try{O=JSON.parse(localStorage.getItem('poeoverlay')||'{}')}catch(e){}
+  if(window.documentPictureInPicture){try{
+    const pw=await documentPictureInPicture.requestWindow({width:O.w||380,height:O.h||620});pw.document.title='Nakładka · '+D.build;
+    const st=pw.document.createElement('style');st.textContent='html,body{margin:0;height:100%;background:#15120f}iframe{border:0;width:100%;height:100%;display:block}';pw.document.head.append(st);
+    const f=pw.document.createElement('iframe');f.src=url;pw.document.body.append(f);
+    pw.addEventListener('resize',()=>{try{const o=JSON.parse(localStorage.getItem('poeoverlay')||'{}');o.w=pw.innerWidth;o.h=pw.innerHeight;localStorage.setItem('poeoverlay',JSON.stringify(o))}catch(e){}});
+    $('sync').textContent='Nakładka otwarta. Nie zamykaj tej karty, bo zamknie się też nakładka.';return}catch(e){}}
+  if(!window.open(url,'poeoverlay','popup,width=380,height=620'))location.href=url;
+});
+// odhaczenia z nakładki od razu widać na stronie
+addEventListener('storage',e=>{if(e.key!==LS||!e.newValue)return;try{const L=JSON.parse(e.newValue);const before=done;done=L.done||{};for(const k in done)if(!before[k])tmAuto(k);render()}catch(x){}});
 function persist(){
   try{localStorage.setItem(LS,JSON.stringify({done,act,gact,tact,rI,view,rulesOpen}))}catch(e){}
   if(!docRef)return;clearTimeout(saveT);

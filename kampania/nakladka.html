@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nakładka kampanii</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cpath d=%22M16 2l12 7v14l-12 7-12-7V9z%22 fill=%22%23c9a24f%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Małe okienko nad grą: ciemne, zwarte, czytelne jednym rzutem oka. Ten sam postęp co strona prowadnika (localStorage). */
+:root{color-scheme:dark;--bg:#15120f;--panel:#1e1a15;--ink:#ece2cc;--mute:#a8997f;--gold:#d4ad5a;--line:#3a3127;--ice:#8cc4ef;--icebg:#16232e;--moss:#9ccc7a;--mossbg:#1b2616;--warn:#e79a5c;--fs:15px}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font:var(--fs)/1.4 "Alegreya Sans",system-ui,sans-serif;display:flex;flex-direction:column}
+button{font:inherit;color:inherit}
+.hd{flex:none;background:#0f0d0b;border-bottom:1px solid var(--line);padding:6px 8px;display:flex;flex-direction:column;gap:5px}
+.r1{display:flex;align-items:center;gap:6px}
+.build{flex:1;min-width:60px;font:600 12px Cinzel,Georgia,serif;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pct{font-weight:700;color:var(--gold);font-size:13px}
+.ib{border:1px solid var(--line);background:var(--panel);border-radius:6px;min-width:28px;height:26px;padding:0 7px;cursor:pointer;font-size:13px;line-height:1;display:inline-flex;align-items:center;justify-content:center;gap:4px;white-space:nowrap}
+.ib:hover{border-color:var(--gold)}
+.ib.on{border-color:var(--gold);color:var(--gold)}
+.ib.pin{border-color:var(--gold);color:var(--gold);font-weight:700}
+.r2{display:flex;align-items:center;gap:6px}
+.act{flex:1;text-align:center;font:700 15px Cinzel,Georgia,serif;color:var(--gold);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.act small{font:500 12px "Alegreya Sans",sans-serif;color:var(--mute);margin-left:6px}
+.bar{height:3px;background:var(--line);border-radius:2px;overflow:hidden}.bar i{display:block;height:100%;background:var(--gold);width:0}
+main{flex:1;overflow-y:auto;padding:6px 8px 40px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+ol{list-style:none;margin:0;padding:0}
+.st{display:grid;grid-template-columns:24px 1fr;gap:8px;padding:7px 6px;border-radius:8px;border:1px solid transparent}
+.st+.st{margin-top:2px}
+.st.cur{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 9%,transparent)}
+.chk{width:24px;height:24px;border-radius:50%;border:2px solid var(--gold);background:none;padding:0;cursor:pointer;margin-top:1px}
+.chk svg{width:100%;height:100%;display:none}
+.done .chk{background:var(--gold)}.done .chk svg{display:block}
+.loc{font:700 14px Cinzel,Georgia,serif;color:var(--ink);margin-right:6px}
+.chip{font-size:11px;border-radius:5px;padding:0 6px;white-space:nowrap;vertical-align:2px}
+.t-F{display:none}.t-B{background:var(--mossbg);color:var(--moss);font-weight:700}.t-O{background:color-mix(in srgb,var(--warn) 16%,transparent);color:var(--warn)}.t-P{background:var(--line);color:var(--mute)}.t-M{background:var(--icebg);color:var(--ice)}
+.do{margin:2px 0 0}
+.rw{display:block;margin-top:3px;font-weight:700;color:var(--moss)}
+.rw::before{content:"🎁 "}
+.hint{margin:3px 0 0;font-size:.9em;color:var(--mute)}
+.gm{margin-top:5px;border-left:3px solid var(--gold);background:#2a2213;border-radius:0 6px 6px 0;padding:4px 8px}
+.gm.k-support{border-left-color:var(--ice)}.gm.k-spirit{border-left-color:var(--moss)}.gm.k-jew{border-left-color:var(--warn)}
+.gm .gd{margin:0;font-weight:700;white-space:pre-line}
+.gm .gs{margin:1px 0 0;font-size:.82em;color:var(--mute)}
+.bd{margin-top:5px;border-left:3px solid var(--ice);background:var(--icebg);border-radius:0 6px 6px 0;padding:4px 8px}
+.bd p{margin:0}.bd b{color:var(--ice)}
+.bd .lv{font:700 11px "Alegreya Sans",sans-serif;color:var(--bg);background:var(--ice);border-radius:4px;padding:0 5px;margin-right:5px}
+.done .body{opacity:.45}
+.done .do,.done .hint,.done .gm,.done .bd,.done .rw{display:none}
+.hidedone .done{display:none}
+.nohint .hint{display:none}
+.goal{margin:2px 0 6px;padding:5px 8px;border:1px dashed var(--line);border-radius:8px;font-size:.9em}
+.goal b{color:var(--gold)}
+.goal span{white-space:nowrap}
+.fin{padding:18px 6px;text-align:center;color:var(--mute)}
+.pick{padding:12px}
+.pick h1{font:700 18px Cinzel,Georgia,serif;color:var(--gold);margin:0 0 4px}
+.pick p{color:var(--mute);margin:0 0 10px;font-size:14px}
+.pick a{display:block;padding:8px 10px;margin-bottom:6px;border:1px solid var(--line);border-radius:8px;color:var(--ink);text-decoration:none;background:var(--panel)}
+.pick a:hover{border-color:var(--gold)}
+.pick a small{display:block;color:var(--mute)}
+.help{font-size:13px;color:var(--mute);padding:6px 8px;border-top:1px solid var(--line);background:#0f0d0b;flex:none}
+.help b{color:var(--ink)}
+.chk:focus-visible,.ib:focus-visible{outline:2px solid var(--ice);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="hd" id="hd" hidden>
+  <div class="r1">
+    <span class="build" id="build"></span><span class="pct" id="pct"></span>
+    <button class="ib" id="fs-" title="Mniejsza czcionka" aria-label="Mniejsza czcionka">A−</button><button class="ib" id="fs+" title="Większa czcionka" aria-label="Większa czcionka">A+</button>
+    <button class="ib" id="hintB" title="Pokaż, gdzie szukać" aria-label="Pokaż, gdzie szukać">📍</button>
+    <button class="ib" id="doneB" title="Ukryj zrobione kroki" aria-label="Ukryj zrobione kroki">✓</button>
+    <button class="ib pin" id="pinB" title="Otwórz jako małe okienko zawsze na wierzchu (nad grą)">📌 Nad grą</button>
+  </div>
+  <div class="r2">
+    <button class="ib" id="prev" aria-label="Poprzedni akt">‹</button>
+    <div class="act" id="act"></div>
+    <button class="ib" id="nextA" aria-label="Następny akt">›</button>
+  </div>
+  <div class="bar"><i id="barI"></i></div>
+</div>
+<main id="main"></main>
+<div class="help" id="help" hidden></div>
+<script>
+(async()=>{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const Q=new URLSearchParams(location.search),inPip=Q.has('pip');
+const OV='poeoverlay';
+let O={};try{O=JSON.parse(localStorage.getItem(OV)||'{}')}catch(e){}
+const saveO=()=>{try{localStorage.setItem(OV,JSON.stringify(O))}catch(e){}};
+const gid=Q.get('g')||O.last;
+
+// ---- bez wybranego prowadnika: lista do wyboru ----
+async function picker(msg){
+  let L=[];try{L=await (await fetch('guides/index.json',{cache:'no-cache'})).json()}catch(e){}
+  $('main').innerHTML=`<div class="pick"><h1>Nakładka kampanii</h1><p>${esc(msg||'Wybierz prowadnik. Postęp jest wspólny ze stroną prowadnika.')}</p>${L.map(g=>`<a href="?g=${encodeURIComponent(g.id)}${inPip?'&pip=1':''}">${esc(g.build)}<small>${esc(g.game)} · ${esc(g.patch)}</small></a>`).join('')}</div>`;
+}
+if(!gid){picker();return}
+let D;
+try{const r=await fetch('guides/'+encodeURIComponent(gid)+'.json',{cache:'no-cache'});if(!r.ok)throw 0;D=await r.json()}
+catch(e){picker('Nie znalazłam tego prowadnika. Wybierz inny.');return}
+O.last=D.id;saveO();
+document.title='Nakładka · '+D.build;
+
+// te same klucze kroków co na stronie prowadnika, więc odhaczenia są wspólne
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-');
+D.acts.forEach((a,i)=>a.steps.forEach(s=>s.key='a'+i+'-'+slug(s.loc)));
+const LS='poeguide:'+D.id,TYPE={B:'Bonus stały',O:'Opcjonalne',P:'Pomiń',M:'Miasto'};
+const cnt=s=>s.type!=='O'&&s.type!=='P';
+const counted=D.acts.flatMap(a=>a.steps).filter(cnt);
+const load=()=>{try{return JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){return {}}};
+let done=load().done||{};
+const nextStep=()=>counted.find(s=>!done[s.key]);
+const actOf=s=>D.acts.findIndex(a=>a.steps.includes(s));
+let act=nextStep()?actOf(nextStep()):D.acts.length-1,follow=true;
+let fs=O.fs||15,hideDone=!!O.hideDone,hints=!!O.hints;
+
+function persist(){ // dopisujemy tylko "done", resztę stanu strony prowadnika zostawiamy
+  const L=load();L.done=done;try{localStorage.setItem(LS,JSON.stringify(L))}catch(e){}
+}
+function render(keepScroll){
+  document.documentElement.style.setProperty('--fs',fs+'px');
+  const a=D.acts[act],nx=nextStep(),c=a.steps.filter(cnt),d=c.filter(s=>done[s.key]).length;
+  const tot=counted.filter(s=>done[s.key]).length;
+  $('build').textContent=D.build;$('pct').textContent=Math.round(tot/counted.length*100)+'%';
+  $('act').innerHTML=`${esc(a.name)}<small>${d}/${c.length}${a.lvl?' · lvl '+esc(a.lvl):''}</small>`;
+  $('barI').style.width=(c.length?d/c.length*100:0)+'%';
+  $('prev').disabled=act===0;$('nextA').disabled=act===D.acts.length-1;
+  $('doneB').classList.toggle('on',hideDone);$('hintB').classList.toggle('on',hints);
+  const gl=D.goals&&D.goals[String(act)];
+  const goal=gl&&gl.items&&gl.items.length?`<div class="goal">🎯 Gemy na koniec aktu: ${gl.items.map(x=>`<span>${esc(x[0])} <b>${x[1]}</b></span>`).join(', ')}</div>`:'';
+  const rows=a.steps.filter(s=>cnt(s)||s.gems||s.build).map(s=>`<li class="st${done[s.key]?' done':''}${nx&&nx.key===s.key?' cur':''}" id="s-${s.key}">
+    <button class="chk" data-k="${s.key}" aria-pressed="${!!done[s.key]}" aria-label="Zrobione: ${esc(s.loc)}"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="var(--bg)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <div class="body"><span class="loc">${esc(s.loc)}</span>${TYPE[s.type]?`<span class="chip t-${s.type}">${TYPE[s.type]}</span>`:''}
+    <p class="do">${esc(s.do)}</p>${s.reward?`<span class="rw">${esc(s.reward)}</span>`:''}${s.hint?`<p class="hint">📍 ${esc(s.hint)}</p>`:''}
+    ${(s.gems||[]).map(g=>`<div class="gm k-${esc(g.kind)}"><p class="gd">💎 ${esc(g.do)}</p><p class="gs">${esc(g.src)}</p></div>`).join('')}
+    ${(s.build||[]).map(b=>`<div class="bd"><p><span class="lv">lvl ${esc(b.lvl)}</span><b>${esc(b.t)}</b></p><p>${esc(b.d)}</p></div>`).join('')}</div></li>`);
+  const all=d===c.length&&c.length;
+  const m=$('main'),top=m.scrollTop;
+  m.innerHTML=goal+`<ol class="${hideDone?'hidedone':''}${hints?'':' nohint'}">${rows.join('')}</ol>`+(all?`<div class="fin">Akt zrobiony ✓${act<D.acts.length-1?' <button class="ib" id="go">Dalej: '+esc(D.acts[act+1].name)+'</button>':''}</div>`:'');
+  if(keepScroll)m.scrollTop=top;else{const el=document.querySelector('.st.cur');if(el)el.scrollIntoView({block:'start'});else m.scrollTop=0}
+}
+function toggle(k){
+  if(done[k])delete done[k];else done[k]=true;persist();
+  const nx=nextStep();
+  if(follow&&nx&&done[k]){const na=actOf(nx);if(na!==act){act=na;render();return}} // ostatni krok aktu → sam przechodzi dalej
+  render(true);
+  const el=document.querySelector('.st.cur');if(el&&done[k]){const r=el.getBoundingClientRect(),mr=$('main').getBoundingClientRect();if(r.top<mr.top||r.bottom>mr.bottom)el.scrollIntoView({block:'start',behavior:'smooth'})}
+}
+$('main').addEventListener('click',e=>{const b=e.target.closest('.chk');if(b){toggle(b.dataset.k);return}if(e.target.id==='go'){act++;follow=true;render()}});
+$('prev').addEventListener('click',()=>{if(act>0){act--;follow=false;render()}});
+$('nextA').addEventListener('click',()=>{if(act<D.acts.length-1){act++;follow=false;render()}});
+$('doneB').addEventListener('click',()=>{hideDone=!hideDone;O.hideDone=hideDone;saveO();render()});
+$('hintB').addEventListener('click',()=>{hints=!hints;O.hints=hints;saveO();render(true)});
+$('fs-').addEventListener('click',()=>{fs=Math.max(11,fs-1);O.fs=fs;saveO();render(true)});
+$('fs+').addEventListener('click',()=>{fs=Math.min(22,fs+1);O.fs=fs;saveO();render(true)});
+// skróty, gdy okienko ma fokus: Spacja/Enter odhacza bieżący krok, Backspace cofa ostatni, strzałki zmieniają akt
+let lastK=null;
+document.addEventListener('keydown',e=>{
+  if(e.target.closest&&e.target.closest('button')&&(e.key===' '||e.key==='Enter'))return;
+  if(e.key===' '||e.key==='Enter'){const n=nextStep();if(n){e.preventDefault();lastK=n.key;toggle(n.key)}}
+  else if(e.key==='Backspace'&&lastK&&done[lastK]){e.preventDefault();toggle(lastK);lastK=null}
+  else if(e.key==='ArrowLeft')$('prev').click();else if(e.key==='ArrowRight')$('nextA').click();
+});
+// zmiany z karty prowadnika (albo drugiego okienka) od razu widać tutaj
+addEventListener('storage',e=>{
+  if(e.key===LS){done=load().done||{};if(follow){const n=nextStep();if(n)act=actOf(n)}render(true)}
+});
+
+// ---- okienko zawsze na wierzchu (Document Picture-in-Picture, Chrome i Edge) ----
+const pinB=$('pinB');
+if(inPip)pinB.hidden=true;
+pinB.addEventListener('click',async()=>{
+  const url=location.pathname+'?g='+encodeURIComponent(D.id)+'&pip=1';
+  const w=O.w||380,h=O.h||620;
+  if(window.documentPictureInPicture){
+    try{
+      const pw=await documentPictureInPicture.requestWindow({width:w,height:h});
+      pw.document.title='Nakładka · '+D.build;
+      const st=pw.document.createElement('style');st.textContent='html,body{margin:0;height:100%;background:#15120f}iframe{border:0;width:100%;height:100%;display:block}';
+      pw.document.head.append(st);
+      const f=pw.document.createElement('iframe');f.src=url;pw.document.body.append(f);
+      pw.addEventListener('resize',()=>{O.w=pw.innerWidth;O.h=pw.innerHeight;saveO()});
+      showHelp('Okienko nad grą jest otwarte. Przeciągnij je w róg ekranu. Ta karta musi zostać otwarta (może być w tle), bo jej zamknięcie zamyka też okienko.');
+      return;
+    }catch(e){}
+  }
+  const pw=window.open(url,'poeoverlay',`popup,width=${w},height=${h}`);
+  showHelp(pw?'Twoja przeglądarka nie umie trzymać okienka zawsze na wierzchu, więc otworzyłam zwykłe małe okno. Okienko na wierzchu działa w Chrome i Edge.':'Przeglądarka zablokowała okienko. Pozwól na wyskakujące okna dla tej strony.');
+});
+function showHelp(t){$('help').innerHTML=t+' <button class="ib" id="helpX">OK</button>';$('help').hidden=false;$('helpX').onclick=()=>$('help').hidden=true}
+if(!inPip&&!window.documentPictureInPicture)pinB.title='Otwórz jako małe okienko (na wierzchu działa w Chrome i Edge)';
+
+$('hd').hidden=false;
+render();
+})();
+</script>
+</body>
+</html>
